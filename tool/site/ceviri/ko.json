@@ -7930,5 +7930,573 @@
  "f635a77ce60da7f5": {
   "tr": "<a class=\"btn ghost\" href=\"kilavuzlar.html\">Kullanım kılavuzunu indir (PDF, 15 dil)</a>",
   "c": "<a class=\"btn ghost\" href=\"kilavuzlar.html\">사용 설명서 다운로드(PDF, 15개 언어)</a>"
+ },
+ "26fbf2fe0605b4d9": {
+  "tr": "<a class=\"btn primary\" href=\"kurum-yardim.html#ekip\">Kılavuzu okuyun</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a><a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"kurum-yardim.html#ekip\">설명서 읽기</a><a class=\"btn ghost\" href=\"#ekranlar\">화면 보기</a><a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "00180188e08468d1": {
+  "tr": "Benzerlerinden farkı ne?",
+  "c": "비슷한 제품과 무엇이 다른가요?"
+ },
+ "7b3f24342992b377": {
+  "tr": "Benzer çözümlerle yan yana koyduk. Bizde olmayanları da yazdık, kararı siz verin.",
+  "c": "비슷한 제품과 나란히 비교했습니다. 저희에게 없는 기능도 적었으니 직접 판단하세요."
+ },
+ "4acf9d7bb06c35a5": {
+  "tr": "İnternetteki İK programları",
+  "c": "인터넷 인사 프로그램"
+ },
+ "8c6d042374c0a406": {
+  "tr": "Bordro programları",
+  "c": "급여 프로그램"
+ },
+ "2c8712ade5d47024": {
+  "tr": "Excel listesi",
+  "c": "Excel 목록"
+ },
+ "28bd5ace77210a20": {
+  "tr": "Kayıtlar kendi bilgisayarınızda durur, günlük işte internet gerekmez",
+  "c": "기록은 내 컴퓨터에 남고, 일상 업무에 인터넷이 필요 없음"
+ },
+ "60aa22787265fa74": {
+  "tr": "Özlük dosyası, izin ve puantaj aynı kayıtta",
+  "c": "인사 파일, 휴가, 근태를 한 기록에"
+ },
+ "1765d90e50e5c7dd": {
+  "tr": "Memur, sözleşmeli ve işçiye ayrı izin kuralı",
+  "c": "공무원, 계약직, 근로자별 휴가 규칙"
+ },
+ "6dc6b2d41dc10e05": {
+  "tr": "Ücret çalışan sayısına göre artmaz",
+  "c": "직원 수에 따라 요금이 오르지 않음"
+ },
+ "d5f2226d8b0baab4": {
+  "tr": "İlan, başvuru ve aday takibi",
+  "c": "채용 공고, 지원, 후보자 관리"
+ },
+ "9de83de714b5b719": {
+  "tr": "Rapor ve bilgi notunun metni hazır gelir",
+  "c": "보고서와 보고 메모 문구를 자동으로 준비"
+ },
+ "54d2f2eda6166867": {
+  "tr": "Belgeler Word, PDF ve Excel olarak alınır",
+  "c": "문서를 Word, PDF, Excel로 저장"
+ },
+ "72bfcd1640f694c2": {
+  "tr": "15 dilde kullanım",
+  "c": "15개 언어로 사용"
+ },
+ "7a463e7224152450": {
+  "tr": "Bordro ve sigorta bildirgesi",
+  "c": "급여와 사회보험 신고"
+ },
+ "2d356b2a29ebf6cb": {
+  "tr": "Telefon uygulaması, kurum dışından erişim",
+  "c": "휴대전화 앱, 기관 밖에서 접속"
+ },
+ "9f9d112b102f175f": {
+  "tr": "<span class=\"leg\"><i class=\"y\">Var</i>Var</span><span class=\"leg\"><i class=\"p\">Kısmen</i>Kısmen</span><span class=\"leg\"><i class=\"n\">Yok</i>Yok</span>",
+  "c": "<span class=\"leg\"><i class=\"y\">있음</i>있음</span><span class=\"leg\"><i class=\"p\">일부</i>일부</span><span class=\"leg\"><i class=\"n\">없음</i>없음</span>"
+ },
+ "586b50eaa3171eef": {
+  "tr": "Karşılaştırma, Aralık 2026’da benzer ürünlerin kendi sayfalarında yazanlara dayanır; ürünler denenmedi. “Kısmen”, bazı ürünlerde var ya da sınırlı demektir.",
+  "c": "이 비교는 2026년 12월에 비슷한 제품의 자체 페이지 내용을 바탕으로 작성했으며, 제품을 직접 써 보지는 않았습니다. “일부”는 일부 제품에만 있거나 제한적이라는 뜻입니다."
+ },
+ "33e804b49dbb81f8": {
+  "tr": "Bu program size uyar",
+  "c": "이 프로그램이 맞는 경우"
+ },
+ "a88cb96910ebaedd": {
+  "tr": "Personel dosyalarının kurumdan çıkmasını istemiyorsanız.",
+  "c": "인사 파일이 기관 밖으로 나가지 않기를 원할 때."
+ },
+ "d4dd9d74cec8ffa8": {
+  "tr": "Memur, işçi ve sözleşmeli aynı yerde çalışıyorsa.",
+  "c": "공무원, 근로자, 계약직이 함께 일할 때."
+ },
+ "d7dd3b83789a826d": {
+  "tr": "Her ay aynı raporu elle hazırlıyorsanız.",
+  "c": "매달 같은 보고서를 손으로 작성할 때."
+ },
+ "2bd6e067cf0c9e76": {
+  "tr": "Başka bir çözüm daha uygun",
+  "c": "다른 제품이 더 맞는 경우"
+ },
+ "bfdfc06f9b475a9d": {
+  "tr": "Bordro ve sigorta bildirgesini de aynı programda hazırlayacaksanız.",
+  "c": "급여와 사회보험 신고도 같은 프로그램에서 하려 할 때."
+ },
+ "ba7eede01db8da65": {
+  "tr": "Çalışanlar izinlerini evden, telefon uygulamasıyla isteyecekse.",
+  "c": "직원이 집에서 휴대전화 앱으로 휴가를 신청할 때."
+ },
+ "4f7d033806647d3a": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Ekip\" data-ok=\"✓\" data-paylas=\"ekip.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Ekip\" data-ok=\"✓\" data-paylas=\"ekip.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "5130c6156863e31c": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a><a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#fiyat\">가격과 라이선스</a><a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "d6bfe138f0c5bfda": {
+  "tr": "İnternetteki kütüphane programları",
+  "c": "인터넷 도서관 프로그램"
+ },
+ "a46d449e7d17b210": {
+  "tr": "Sunucuya kurulan büyük sistemler",
+  "c": "서버에 설치하는 대형 시스템"
+ },
+ "7af848506b539cf0": {
+  "tr": "Excel ya da defter",
+  "c": "Excel 또는 장부"
+ },
+ "6c3e30df2644cf74": {
+  "tr": "Sunucu kurmadan, aynı gün başlama",
+  "c": "서버 없이 당일 시작"
+ },
+ "f034ad127a942a84": {
+  "tr": "Telefonu barkod okuyucu olarak kullanma",
+  "c": "휴대전화를 바코드 리더로 사용"
+ },
+ "afbe57008b421344": {
+  "tr": "Gecikenler listesi, ayırtma ve hatırlatma",
+  "c": "연체 목록, 예약, 알림"
+ },
+ "3fb5a141b929f571": {
+  "tr": "Rafı okutarak sayım",
+  "c": "서가를 스캔해 장서 점검"
+ },
+ "a209d69efe43514a": {
+  "tr": "Belge ve kartlarda kurumun adı, logosu ve rengi",
+  "c": "문서와 카드에 기관 이름, 로고, 색상"
+ },
+ "76f0764d89532bff": {
+  "tr": "Okuyucunun kendi sayfası",
+  "c": "이용자 전용 페이지"
+ },
+ "3e5ae7120e8f7474": {
+  "tr": "Temel sürümü süresiz ücretsiz",
+  "c": "기본 버전은 기간 제한 없이 무료"
+ },
+ "7c852b22ef440fa8": {
+  "tr": "Herkese açık internet kataloğu",
+  "c": "모두에게 공개되는 인터넷 목록"
+ },
+ "7df94601f50aee2a": {
+  "tr": "Çok şubeli yapı ve RFID kapı",
+  "c": "여러 분관과 RFID 게이트"
+ },
+ "b89bdb23586e2ec2": {
+  "tr": "Kütüphaneyi bir iki görevli yürütüyorsa.",
+  "c": "한두 명이 도서관을 운영할 때."
+ },
+ "d1a38d4532cba6b5": {
+  "tr": "Yeni cihaz almadan, telefonunuzla başlamak istiyorsanız.",
+  "c": "새 기기 없이 휴대전화로 시작하고 싶을 때."
+ },
+ "aa20a184032d3776": {
+  "tr": "Belge ve kartlarda kendi adınız yazsın istiyorsanız.",
+  "c": "문서와 카드에 우리 이름을 넣고 싶을 때."
+ },
+ "cfe80249a79ae391": {
+  "tr": "Kataloğunuz internetten herkese açık olacaksa.",
+  "c": "목록을 인터넷에 모두에게 공개해야 할 때."
+ },
+ "904a19095a5c799a": {
+  "tr": "Çok şubeniz ya da RFID kapınız varsa.",
+  "c": "분관이 많거나 RFID 게이트가 있을 때."
+ },
+ "64195a35ee029189": {
+  "tr": "Türkiye’de MEB’e bağlı bir okulsanız. Ödünç işlemleri Bakanlığın sisteminde yapılır.",
+  "c": "튀르키예 교육부 소속 학교일 때. 대출은 교육부 시스템에서 처리합니다."
+ },
+ "1c8af9c3f098bf83": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Kitabe\" data-ok=\"✓\" data-paylas=\"kitabe.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Kitabe\" data-ok=\"✓\" data-paylas=\"kitabe.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "b75dafa9f64ede3c": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a><a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#fiyat\">가격과 라이선스</a><a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "fc3103390c8727aa": {
+  "tr": "İnternetteki okul programları",
+  "c": "인터넷 학교 프로그램"
+ },
+ "5e059e0574de3fb8": {
+  "tr": "Sunucuya kurulan açık kaynak sistemler",
+  "c": "서버에 설치하는 오픈소스 시스템"
+ },
+ "711b678c620c9533": {
+  "tr": "Excel ve klasörler",
+  "c": "Excel과 폴더"
+ },
+ "9ffd86204ca51a62": {
+  "tr": "Kendi not düzeniniz ve geçme kuralınız",
+  "c": "자체 성적 체계와 합격 기준"
+ },
+ "33c4c9b0a48154c8": {
+  "tr": "Transkript ve karne kurumunuzun başlığıyla",
+  "c": "기관 이름이 들어간 성적증명서와 성적표"
+ },
+ "c9bf0d535619cca3": {
+  "tr": "Disiplin, zimmet, yatakhane ve nöbet aynı dosyada",
+  "c": "징계, 지급품, 기숙사, 당번을 한 파일에"
+ },
+ "5393e8f5f98b99c7": {
+  "tr": "Ders programı ve sınav oturma planı",
+  "c": "시간표와 시험 좌석 배치"
+ },
+ "29ac29bd3710eeaa": {
+  "tr": "Dosyaya kimin baktığı kaydedilir",
+  "c": "누가 파일을 봤는지 기록"
+ },
+ "d0bed64e75dfddbb": {
+  "tr": "Ücret öğrenci sayısına göre artmaz",
+  "c": "학생 수에 따라 요금이 오르지 않음"
+ },
+ "9f2617ed6a13bb4a": {
+  "tr": "Veli sayfası ya da telefon uygulaması",
+  "c": "학부모 페이지 또는 휴대전화 앱"
+ },
+ "7f533dd9f10c0d4d": {
+  "tr": "Öğrenim ücreti, servis ve yemekhane takibi",
+  "c": "수업료, 통학 버스, 급식 관리"
+ },
+ "0b14db9a2a068bbb": {
+  "tr": "Eski yılların öğrenci dosyaları da aynı yerde dursun istiyorsanız.",
+  "c": "지난 해의 학생 파일도 한곳에 두고 싶을 때."
+ },
+ "c7b394ae00cea783": {
+  "tr": "Yatılı eğitim, kurs ya da meslek eğitimi veriyorsanız.",
+  "c": "기숙 교육, 강좌, 직업 교육을 운영할 때."
+ },
+ "4b207ba129fa0e17": {
+  "tr": "Not düzeniniz hazır programlara uymuyorsa.",
+  "c": "기성 프로그램이 우리 성적 체계에 맞지 않을 때."
+ },
+ "8af040a5428f6add": {
+  "tr": "Veliler not ve devamsızlığı telefondan izleyecekse.",
+  "c": "학부모가 휴대전화로 성적과 결석을 확인해야 할 때."
+ },
+ "77831784e48ffb41": {
+  "tr": "Öğrenim ücretini de aynı programda toplayacaksanız.",
+  "c": "수업료도 같은 프로그램에서 받을 때."
+ },
+ "0de4a0c8b2e95877": {
+  "tr": "Kaydın resmî sisteme girilmesi zorunluysa. Künye onun yerine geçmez.",
+  "c": "공식 시스템 입력이 의무일 때. Künye는 이를 대신하지 않습니다."
+ },
+ "67e350b6f2171f0c": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Künye\" data-ok=\"✓\" data-paylas=\"kunye.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Künye\" data-ok=\"✓\" data-paylas=\"kunye.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "898c83450fccf972": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a><a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#ekranlar\">화면 보기</a><a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "bc621765eb408823": {
+  "tr": "İnternetteki ziyaretçi sistemleri",
+  "c": "인터넷 방문자 시스템"
+ },
+ "a6c72a344ba43dab": {
+  "tr": "Turnikeli geçiş sistemleri",
+  "c": "회전문 출입 시스템"
+ },
+ "99d2c1ccbdbd1b23": {
+  "tr": "Ziyaretçi defteri",
+  "c": "방문자 명부"
+ },
+ "7d4f209d1ec7a302": {
+  "tr": "Özel cihaz almadan başlama",
+  "c": "전용 기기 없이 시작"
+ },
+ "270d583affc25a4c": {
+  "tr": "O anda içeride kim var, tek ekranda",
+  "c": "지금 안에 누가 있는지 한 화면에"
+ },
+ "38772fdf0bb4e992": {
+  "tr": "Ziyaretçi, öncekinin bilgisini görmez",
+  "c": "방문자가 앞사람 정보를 보지 못함"
+ },
+ "23238d93a69e93e7": {
+  "tr": "Kart, emanet dolabı ve park yeri birlikte",
+  "c": "카드, 보관함, 주차 자리를 함께 관리"
+ },
+ "d9bcf00579b1bb4d": {
+  "tr": "Nöbet devir tutanağı ve tahliye yoklaması",
+  "c": "근무 인계서와 대피 인원 확인"
+ },
+ "f6f642f5b4f50fc8": {
+  "tr": "Fotoğraf, kimlik görüntüsü ve biyometri tutulmaz",
+  "c": "사진, 신분증 이미지, 생체 정보를 저장하지 않음"
+ },
+ "009a8c4dd09a4820": {
+  "tr": "Ziyaretçi tabletten kendi kaydını yapar",
+  "c": "방문자가 태블릿으로 직접 등록"
+ },
+ "fababa76f29f3e27": {
+  "tr": "Turnike ve kapı kilidiyle bağlantı",
+  "c": "회전문과 문 잠금장치 연동"
+ },
+ "c335e0fac510b1ae": {
+  "tr": "Defteri bırakmak ama cihaz almak istemiyorsanız.",
+  "c": "기기를 사지 않고 명부를 없애고 싶을 때."
+ },
+ "4a6885a4764f04b1": {
+  "tr": "Gelenlerin bilgisi kurumunuzda kalsın istiyorsanız.",
+  "c": "방문자 정보가 기관 안에 남기를 원할 때."
+ },
+ "9d53fff761167173": {
+  "tr": "Kapıda görevliler nöbet değiştiriyorsa.",
+  "c": "출입구 담당자가 교대로 근무할 때."
+ },
+ "74319df636bf97b2": {
+  "tr": "Ziyaretçi, görevli olmadan tabletten kendi girecekse.",
+  "c": "담당자 없이 방문자가 태블릿으로 등록할 때."
+ },
+ "2cd6cd6f801e4487": {
+  "tr": "Kapıyı turnike ya da elektronik kilit açacaksa.",
+  "c": "회전문이나 전자 잠금장치가 문을 열어야 할 때."
+ },
+ "c272d2b20d3f3bfc": {
+  "tr": "Otelde konaklayanların resmî bildirimi için arıyorsanız.",
+  "c": "호텔 투숙객의 공식 신고가 필요할 때."
+ },
+ "8634526acf7225b0": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Mihman\" data-ok=\"✓\" data-paylas=\"mihman.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Mihman\" data-ok=\"✓\" data-paylas=\"mihman.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "9cc59a7bd4ede1d8": {
+  "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#kilavuz\">Kullanım kılavuzu</a> <a class=\"btn ghost\" href=\"#sinavlar\">Hangi sınavlar?</a> <a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Ekran görüntüleri</a>",
+  "c": "<a class=\"btn primary\" href=\"#indir\">무료 다운로드</a> <a class=\"btn ghost\" href=\"#kilavuz\">사용 설명서</a> <a class=\"btn ghost\" href=\"#sinavlar\">어떤 시험?</a> <a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a> <a class=\"btn ghost\" href=\"#videolar\">동영상 보기</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">스크린샷</a>"
+ },
+ "6846baf233bb3ac6": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Kolluk\" data-ok=\"✓\" data-paylas=\"netice-kolluk.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Kolluk\" data-ok=\"✓\" data-paylas=\"netice-kolluk.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "628866a772207bd5": {
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">30 saniyede izleyin</a> <a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">무료 다운로드</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">30초 만에 보기</a> <a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "d9eb7b9a3bb162f4": {
+  "tr": "Sonuçların bulutta kendiliğinden eşitlenmesi",
+  "c": "결과 클라우드 자동 동기화"
+ },
+ "dbec785759113998": {
+  "tr": "Yayınevinin video çözümleri",
+  "c": "출판사의 동영상 풀이"
+ },
+ "677e95630349b3b4": {
+  "tr": "Bu uygulama size uyar",
+  "c": "이 앱이 맞는 경우"
+ },
+ "f48372900ba6ebc9": {
+  "tr": "Formu kendi yazıcınızdan basıp telefonla okutacaksanız.",
+  "c": "답안지를 직접 인쇄해 휴대전화로 읽을 때."
+ },
+ "4f1b826bb48c84ab": {
+  "tr": "Soruyu hazırlamaktan karneye kadar tek uygulama istiyorsanız.",
+  "c": "문제 작성부터 성적표까지 앱 하나로 하고 싶을 때."
+ },
+ "67bd62c2d28d33b2": {
+  "tr": "Öğrenci bilgisi cihazınızda kalsın istiyorsanız.",
+  "c": "학생 정보가 내 기기에 남기를 원할 때."
+ },
+ "7f8c1a9fb121bb17": {
+  "tr": "Bütün okul sonuçları tek bulut hesabından izleyecekse.",
+  "c": "학교 전체가 하나의 클라우드 계정으로 결과를 볼 때."
+ },
+ "044840a0b5b1c6f7": {
+  "tr": "Yalnız bir yayınevinin denemelerini okutup video çözümünü izletecekseniz.",
+  "c": "한 출판사의 모의고사만 읽고 동영상 풀이를 보여 줄 때."
+ },
+ "ea417ebe1f267315": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice\" data-ok=\"✓\" data-paylas=\"netice.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice\" data-ok=\"✓\" data-paylas=\"netice.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "1f660a1f6fc31431": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a><a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#ekranlar\">화면 보기</a><a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "93930e5ab3f95022": {
+  "tr": "İnternetteki vardiya programları",
+  "c": "인터넷 근무표 프로그램"
+ },
+ "d8190d2bab66ba6e": {
+  "tr": "Telefondaki nöbet uygulamaları",
+  "c": "휴대전화 당직 앱"
+ },
+ "554a1eb198d56b9d": {
+  "tr": "Excel çizelgesi",
+  "c": "Excel 근무표"
+ },
+ "217849ddc085345e": {
+  "tr": "Kayıtlar kendi cihazınızda durur, günlük işte internet gerekmez",
+  "c": "기록은 내 기기에 남고, 일상 업무에 인터넷이 필요 없음"
+ },
+ "e739d9118184d926": {
+  "tr": "Nöbetleri kurala göre kendiliğinden dağıtma",
+  "c": "규칙에 따라 당직 자동 배정"
+ },
+ "e0f081a7f6fa6806": {
+  "tr": "Önceki aylardaki payı sayıp dengeleme",
+  "c": "지난달들의 몫을 세어 균형 맞추기"
+ },
+ "d80181d26f4bd820": {
+  "tr": "Boş kalan yerin nedenini kişi kişi gösterme",
+  "c": "빈자리의 이유를 사람별로 표시"
+ },
+ "add68708029ceb2b": {
+  "tr": "Onaylı, imza yerli çizelge ve değişiklik geçmişi",
+  "c": "승인, 서명란, 변경 기록이 있는 근무표"
+ },
+ "dfc77bec14fde273": {
+  "tr": "Personelin mazeret ve değişim isteği",
+  "c": "직원의 사유와 교대 요청"
+ },
+ "34eb58b0e382190f": {
+  "tr": "Telefon uygulaması ve anında bildirim",
+  "c": "휴대전화 앱과 즉시 알림"
+ },
+ "6352c3cede2c3cd5": {
+  "tr": "Giriş çıkış saati takibi ve bordro",
+  "c": "출퇴근 기록과 급여"
+ },
+ "896c06b48cc0bb21": {
+  "tr": "Nöbet dağılımı her ay tartışma çıkarıyorsa.",
+  "c": "당직 배분이 매달 다툼을 일으킬 때."
+ },
+ "31019ad5a9b25681": {
+  "tr": "Eski Excel çizelgelerinizdeki sayılar da hesaba katılsın istiyorsanız.",
+  "c": "예전 Excel 근무표의 횟수도 반영하고 싶을 때."
+ },
+ "8c4495848a08a4d5": {
+  "tr": "Çizelge onaylanıp imzalanacaksa.",
+  "c": "근무표를 승인하고 서명해야 할 때."
+ },
+ "07c0d86fcebe5caa": {
+  "tr": "Çizelgeyi telefondan yazmak istiyorsanız.",
+  "c": "휴대전화로 근무표를 짜고 싶을 때."
+ },
+ "3b3e48ae89679570": {
+  "tr": "Değişiklikler personelin telefonuna anında bildirilsin istiyorsanız.",
+  "c": "변경 사항을 직원 휴대전화로 바로 알려야 할 때."
+ },
+ "5425830ee7ef97a3": {
+  "tr": "Giriş çıkış saatlerini ve bordroyu da aynı programda tutacaksanız.",
+  "c": "출퇴근 시간과 급여도 같은 프로그램에서 관리할 때."
+ },
+ "88c09dab1734171f": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Nizam\" data-ok=\"✓\" data-paylas=\"nizam.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Nizam\" data-ok=\"✓\" data-paylas=\"nizam.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "812e152ea5f55d48": {
+  "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"#ozellikler\">Neler var?</a> <a class=\"btn ghost\" href=\"#karsilastirma\">Karşılaştırmayı gör</a>",
+  "c": "<a class=\"btn primary\" href=\"#indir\">무료 다운로드</a> <a class=\"btn ghost\" href=\"#videolar\">동영상 보기</a> <a class=\"btn ghost\" href=\"#ozellikler\">무엇이 들어 있나요?</a> <a class=\"btn ghost\" href=\"#karsilastirma\">비교 보기</a>"
+ },
+ "6e58431a55ff81f0": {
+  "tr": "15 dilde arayüz",
+  "c": "15개 언어 인터페이스"
+ },
+ "3d3b9954a6c7bce5": {
+  "tr": "<button class=\"btn primary\" data-baslik=\"Netice Sınav\" data-ok=\"✓\" data-paylas=\"sinav.html#karsilastirma\" type=\"button\">Paylaş</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">Yazdır ya da PDF kaydet</button>",
+  "c": "<button class=\"btn primary\" data-baslik=\"Netice Sınav\" data-ok=\"✓\" data-paylas=\"sinav.html#karsilastirma\" type=\"button\">공유</button><button class=\"btn ghost\" data-yazdir=\"karsilastirma\" type=\"button\">인쇄 또는 PDF로 저장</button>"
+ },
+ "474eee76d12b7c3c": {
+  "tr": "Paylaş",
+  "c": "공유"
+ },
+ "e88523e78ec56c5b": {
+  "tr": "<button aria-pressed=\"true\" class=\"chip sv-sekme secili\" data-video=\"kolluk_tanitim\" type=\"button\">Netice Kolluk tanıtımı</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_30sn\" type=\"button\">30 sn tanıtım</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_baslarken\" type=\"button\"><span class=\"sv-no\">1</span>Başlarken</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_duyuru\" type=\"button\"><span class=\"sv-no\">2</span>Duyurular ve hızlı cevap</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_vaka\" type=\"button\"><span class=\"sv-no\">3</span>Suç ve vaka rehberi</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kutuphane\" type=\"button\"><span class=\"sv-no\">4</span>Mevzuat kütüphanesi</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_mevzuat\" type=\"button\"><span class=\"sv-no\">5</span>Ders anlatımları ve sözlük</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_tutanak\" type=\"button\"><span class=\"sv-no\">6</span>Tutanaklar</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_araclar\" type=\"button\"><span class=\"sv-no\">7</span>Kontrol listeleri ve süreler</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_senaryo\" type=\"button\"><span class=\"sv-no\">8</span>Senaryolar ve saha becerileri</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_hatalar\" type=\"button\"><span class=\"sv-no\">9</span>Sık hatalar ve hap bilgiler</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sinav\" type=\"button\"><span class=\"sv-no\">10</span>Sınava hazırlık</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sartlar\" type=\"button\"><span class=\"sv-no\">11</span>Başvuru şartları</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kariyer\" type=\"button\"><span class=\"sv-no\">12</span>Parkur, mülakat ve kariyer</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_ayarlar\" type=\"button\"><span class=\"sv-no\">13</span>Profil, ayarlar ve yardım</button>",
+  "c": "<button aria-pressed=\"true\" class=\"chip sv-sekme secili\" data-video=\"kolluk_tanitim\" type=\"button\">Netice Kolluk 소개</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_30sn\" type=\"button\">30초 소개</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_baslarken\" type=\"button\"><span class=\"sv-no\">1</span>시작하기</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_duyuru\" type=\"button\"><span class=\"sv-no\">2</span>공지와 빠른 답변</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_vaka\" type=\"button\"><span class=\"sv-no\">3</span>범죄와 사건 안내</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kutuphane\" type=\"button\"><span class=\"sv-no\">4</span>법령 자료실</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_mevzuat\" type=\"button\"><span class=\"sv-no\">5</span>강의와 용어집</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_tutanak\" type=\"button\"><span class=\"sv-no\">6</span>조서</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_araclar\" type=\"button\"><span class=\"sv-no\">7</span>점검표와 기한</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_senaryo\" type=\"button\"><span class=\"sv-no\">8</span>시나리오와 현장 기술</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_hatalar\" type=\"button\"><span class=\"sv-no\">9</span>자주 하는 실수와 핵심 정보</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sinav\" type=\"button\"><span class=\"sv-no\">10</span>시험 준비</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sartlar\" type=\"button\"><span class=\"sv-no\">11</span>지원 자격</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kariyer\" type=\"button\"><span class=\"sv-no\">12</span>체력 코스, 면접, 경력</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_ayarlar\" type=\"button\"><span class=\"sv-no\">13</span>프로필, 설정, 도움말</button>"
+ },
+ "8704b16ffb9242f8": {
+  "tr": "Bu uygulama sana uyar",
+  "c": "이 앱이 맞는 경우"
+ },
+ "d29a4a720c625268": {
+  "tr": "Görevde ve sınavda madde dayanağına çabuk ulaşmak istiyorsan.",
+  "c": "근무와 시험에서 법 조항 근거를 빨리 찾고 싶을 때."
+ },
+ "d451eaed0d9fd2db": {
+  "tr": "Birden çok kolluk sınavına birlikte hazırlanıyorsan.",
+  "c": "여러 경찰 관련 시험을 함께 준비할 때."
+ },
+ "70f466db8816b7a1": {
+  "tr": "İnternetsiz ve hesap açmadan çalışmak istiyorsan.",
+  "c": "인터넷과 계정 없이 공부하고 싶을 때."
+ },
+ "be675bbe8944fad9": {
+  "tr": "Konuyu öğretmenden, videoyla dinlemek istiyorsan.",
+  "c": "선생님 설명을 동영상으로 듣고 싶을 때."
+ },
+ "b9fa3886877fb63e": {
+  "tr": "Yalnız kâğıt üzerinde çalışmayı seviyorsan.",
+  "c": "종이로만 공부하는 것을 좋아할 때."
+ },
+ "d84812801a4bf632": {
+  "tr": "Hukuki görüş arıyorsan. Uygulama bunun yerine geçmez.",
+  "c": "법률 자문이 필요할 때. 앱은 이를 대신하지 않습니다."
+ },
+ "5882aa460a5e1ad4": {
+  "tr": "Benzer çözümlerle yan yana koyduk. Bizde olmayanları da yazdık, kararı sen ver.",
+  "c": "비슷한 제품과 나란히 비교했습니다. 저희에게 없는 기능도 적었으니 직접 판단해 보세요."
+ },
+ "9282aa919ebd7044": {
+  "tr": "Video ders uygulamaları",
+  "c": "동영상 강의 앱"
+ },
+ "6e24430db3e1175c": {
+  "tr": "Basılı soru bankaları",
+  "c": "종이 문제집"
+ },
+ "2f4e38137a43839c": {
+  "tr": "Yerli ve yabancı sınavlar aynı uygulamada",
+  "c": "튀르키예 시험과 해외 시험을 앱 하나에"
+ },
+ "03b0279f1b24f7dc": {
+  "tr": "Konular, sorular ve denemeler ücretsiz",
+  "c": "단원, 문제, 모의고사 무료"
+ },
+ "a64c44c774d9238b": {
+  "tr": "Hesap açmadan başlama",
+  "c": "계정 없이 시작"
+ },
+ "e3aa535274dc2bde": {
+  "tr": "Yanlışların kendiliğinden tekrar listene düşmesi",
+  "c": "틀린 문제가 자동으로 복습 목록에 추가"
+ },
+ "6e6b2f1b1c9aee70": {
+  "tr": "Çalışma verilerin cihazında kalır",
+  "c": "학습 데이터가 내 기기에 남음"
+ },
+ "f9c5cf84a68be212": {
+  "tr": "Arkadaşlarınla düello ve canlı yarışma",
+  "c": "친구와 대결 및 실시간 대회"
+ },
+ "45b6731da0994913": {
+  "tr": "Öğretmenden video ders ve canlı ders",
+  "c": "선생님의 동영상 강의와 실시간 수업"
+ },
+ "73c677eda1297892": {
+  "tr": "Yayınevi denemeleri ve kişisel koçluk",
+  "c": "출판사 모의고사와 개인 코칭"
+ },
+ "e9e4ba1baa74a5dc": {
+  "tr": "Ücretsiz sürümde reklam olmaması",
+  "c": "무료 버전에 광고 없음"
+ },
+ "61e4860370cc6c9f": {
+  "tr": "Birden çok sınava aynı anda hazırlanıyorsan.",
+  "c": "여러 시험을 동시에 준비할 때."
+ },
+ "7abcc88fc9d0d157": {
+  "tr": "Her gün birkaç dakika, düzenli çalışmak istiyorsan.",
+  "c": "하루 몇 분씩 꾸준히 공부하고 싶을 때."
+ },
+ "ad92eb83feb2bdf8": {
+  "tr": "Seni takip eden bir koç arıyorsan.",
+  "c": "진도를 챙겨 줄 코치를 찾을 때."
  }
 }

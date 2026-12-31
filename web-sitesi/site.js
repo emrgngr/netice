@@ -188,6 +188,29 @@
   });
 })();
 
+// Bölümü tek başına yazdırma ya da PDF kaydetme (data-yazdir="<bölüm id>"): bölümün dışında kalanlar baskıda gizlenir.
+(function () {
+  document.querySelectorAll('[data-yazdir]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var hedef = document.getElementById(b.getAttribute('data-yazdir')), gizli = [];
+      if (!hedef) return;
+      for (var e = hedef; e && e !== document.body; e = e.parentElement) {
+        Array.prototype.forEach.call(e.parentElement.children, function (k) {
+          if (k !== e) { k.classList.add('baski-gizli'); gizli.push(k); }
+        });
+      }
+      document.documentElement.classList.add('bolum-baski');
+      var geri = function () {
+        window.removeEventListener('afterprint', geri);
+        document.documentElement.classList.remove('bolum-baski');
+        gizli.forEach(function (k) { k.classList.remove('baski-gizli'); });
+      };
+      window.addEventListener('afterprint', geri);
+      window.print();
+    });
+  });
+})();
+
 // Sosyal medya hesapları: Reklam yönetimi > Ayarlar'da girilen adresler (/sosyal.json).
 (function () {
   var kutu = document.querySelector('[data-sosyal]');
