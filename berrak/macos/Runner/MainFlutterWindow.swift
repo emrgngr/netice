@@ -7,6 +7,10 @@ class MainFlutterWindow: NSWindow {
     let windowFrame = self.frame
     self.contentViewController = flutterViewController
     self.setFrame(windowFrame, display: true)
+    let area = (self.screen ?? NSScreen.main)?.visibleFrame.size ?? NSSize(width: 1280, height: 800)
+    self.setContentSize(NSSize(width: min(1280, area.width), height: min(820, area.height - 30)))
+    self.minSize = NSSize(width: 640, height: 480)
+    self.center()
 
     RegisterGeneratedPlugins(registry: flutterViewController)
 

@@ -198,7 +198,7 @@ void main() {
   }
 
   const names = ['ana', 'onbellek', 'dosyalar', 'kutu', 'rapor', 'ayarlar'];
-  for (final (mode, size) in [('gunduz', const Size(1360, 860)), ('gece', const Size(1360, 860)), ('gunduz', const Size(820, 640))]) {
+  for (final (mode, size) in [('gunduz', const Size(1360, 860)), ('gece', const Size(1360, 860)), ('gunduz', const Size(660, 520))]) {
     for (var i = 0; i < names.length; i++) {
       final n = 'pc_${names[i]}_$mode${size.width < 1000 ? '_dar' : ''}';
       testWidgets(n, (t) async {
