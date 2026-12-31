@@ -2,10 +2,12 @@
 //   node tool/tanitim/video.js <tanitim|bilgisayar|telefon> <yatay|dikey> <ekranlar> <sesler> <acilis kareleri> <çıktı.mp4> [--kare=sn,sn]
 // ekranlar: tool/tanitim/ekranlar_test.dart, sesler: berrak-ses.yml (berrak-sesleri sürümü),
 // acilis: tool/acilis_video_test.dart EN/BOY/GECE. --kare: video yerine tek kareler (denetim).
+//   --goruntu=<eski.mp4>: yalnız sesi yeniler. --tarz=neseli|umut|merak ya da --muzik=<dosya>: fon müziği.
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), os = require('os');
 const { execFileSync, spawn } = require('child_process');
 const [tur, yon, E, S, A, cikti] = process.argv.slice(2).map((x, i) => (i > 1 && !x.startsWith('--') ? path.resolve(x) : x));
-const kareler = (process.argv.find((x) => x.startsWith('--kare=')) || '').slice(7), kok = path.resolve(__dirname, '../..');
+const secenek = (ad) => (process.argv.find((x) => x.startsWith(`--${ad}=`)) || '').slice(ad.length + 3);
+const kareler = secenek('kare'), kok = path.resolve(__dirname, '../..');
 const dikey = yon === 'dikey', W = dikey ? 1080 : 1920, H = dikey ? 1920 : 1080, FPS = 30;
 const N = JSON.parse(fs.readFileSync(path.join(E, 'nokta.json'))), metin = JSON.parse(fs.readFileSync(path.join(__dirname, 'senaryo.json')))[tur];
 const sure = (f) => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]);
@@ -117,7 +119,17 @@ function sayfa({ plan, W, H, dikey, yol, acilis, simge }) {
   };
 }
 
+// Ses: anlatım + konuşurken kısılan özgün fon müziği (muzik.py), -14 LUFS. Son akor videoyla birlikte söner.
+function sesle(goruntu) {
+  const ses = plan.flatMap((s) => ['-i', path.join(S, s.id + '.mp3')]); let m = secenek('muzik'); const gecici = !m;
+  if (gecici) { m = path.join(os.tmpdir(), `fon_${process.pid}.wav`); execFileSync('python3', [path.join(__dirname, 'muzik.py'), m, TOPLAM.toFixed(3), secenek('tarz') || 'umut'], { stdio: 'inherit' }); }
+  const fl = plan.map((s, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(s.ses0 * 1000)}:all=1[a${i}]`).join(';') + `;${plan.map((_, i) => `[a${i}]`).join('')}amix=inputs=${plan.length}:normalize=0,apad,atrim=0:${TOPLAM},asplit[v1][v2];[1:a]aresample=48000,volume=0.6,apad,atrim=0:${TOPLAM}[m];[m][v1]sidechaincompress=threshold=0.03:ratio=5:attack=60:release=450[md];[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[o]`;
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...goruntu, '-i', m, ...ses, '-filter_complex', fl, '-map', '0:v', '-map', '[o]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(TOPLAM), '-movflags', '+faststart', cikti], { stdio: 'inherit' });
+  if (gecici) fs.unlinkSync(m);
+}
+
 (async () => {
+  if (secenek('goruntu')) { sesle(['-i', secenek('goruntu')]); console.log(cikti, TOPLAM.toFixed(1) + ' sn'); return; }
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'berrak')); fs.symlinkSync(A, path.join(E, 'acilis_' + process.pid));
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] }), bag = path.join(E, 'acilis_' + process.pid);
   const ac = async () => { const p = await b.newPage({ viewport: { width: W, height: H } }), f = path.join(tmp, 'v.html'); p.on('pageerror', (e) => { console.error(e); process.exit(1); }); fs.writeFileSync(f, html); await p.goto('file://' + f);
@@ -133,10 +145,7 @@ function sayfa({ plan, W, H, dikey, yol, acilis, simge }) {
       ff.stdin.end(); await new Promise((r, x) => ff.on('close', (c) => (c ? x(new Error('ffmpeg ' + c)) : r()))); await p.close();
     }));
     fs.writeFileSync(path.join(tmp, 'l.txt'), Array.from({ length: PAR }, (_, i) => `file '${i}.mp4'`).join('\n'));
-    // Ses: anlatım + kısılan fon müziği, -14 LUFS.
-    const ses = plan.flatMap((s) => ['-i', path.join(S, s.id + '.mp3')]), m = path.resolve(kok, '../tool/video/fon_muzik.mp3');
-    const fl = plan.map((s, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(s.ses0 * 1000)}:all=1[a${i}]`).join(';') + `;${plan.map((_, i) => `[a${i}]`).join('')}amix=inputs=${plan.length}:normalize=0,apad,atrim=0:${TOPLAM},asplit[v1][v2];[1:a]aresample=48000,volume=0.32,atrim=0:${TOPLAM},afade=t=in:d=1,afade=t=out:st=${TOPLAM - 1.8}:d=1.8[m];[m][v1]sidechaincompress=threshold=0.03:ratio=6:attack=80:release=500[md];[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[o]`;
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-i', path.join(tmp, 'l.txt'), '-stream_loop', '-1', '-i', m, ...ses, '-filter_complex', fl, '-map', '0:v', '-map', '[o]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(TOPLAM), '-movflags', '+faststart', cikti], { stdio: 'inherit' });
+    sesle(['-f', 'concat', '-i', path.join(tmp, 'l.txt')]);
     console.log(cikti, TOPLAM.toFixed(1) + ' sn');
   } finally { await b.close(); fs.rmSync(tmp, { recursive: true, force: true }); fs.unlinkSync(bag); }
 })();

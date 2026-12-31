@@ -1477,3 +1477,20 @@ footer .f-k-is, footer .f-k-ad, footer nav a { min-width: 0; overflow-wrap: anyw
 .oneri .yf-tamam p { margin: 0; color: #fff; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .oneri .yf-hata { color: #FCA5A5; } }
 @media (max-width: 560px) { .oneri .yf-iki { grid-template-columns: minmax(0, 1fr); } }
+
+/* Netice Berrak (berrak.html) */
+.br-hero { background: radial-gradient(900px 480px at 88% -12%, rgba(94,234,190,.22), transparent 60%), linear-gradient(160deg, #0F6B4F 0%, #0A4636 52%, #0B1E33 100%); }
+.br-hero .lead, .br-son .lead, .br-son .ku-iki p { color: #DCEFE7; }
+.band.dark.br-son { background: linear-gradient(160deg, #0F6B4F 0%, #0A4636 60%, #0B1E33 100%) !important; }
+.br-hero .hub-gorsel { min-width: 0; }
+.br-video { max-width: 1000px; margin: 0 auto; }
+#m-uygulamalar .m-urunler { grid-template-columns: repeat(5, 1fr); }
+html.nav-cekmece #m-uygulamalar .m-urunler { grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+  .cmp-wrap:has(.br-cmp) { border: 0; background: none; box-shadow: none; overflow: visible; }
+  table.br-cmp { min-width: 0; } .br-cmp, .br-cmp tbody { display: block; } .br-cmp thead { display: none; }
+  .br-cmp tr { display: block; margin-bottom: 14px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .br-cmp tbody th { display: block; padding: 0 0 8px; border: 0; font-size: 1.05rem; font-weight: 800; }
+  .br-cmp td { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 10px; border: 0; text-align: start; border-radius: 10px; }
+  .br-cmp td::before { content: attr(data-label); } .br-cmp td.me { font-weight: 800; }
+}
