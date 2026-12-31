@@ -1494,3 +1494,33 @@ html.nav-cekmece #m-uygulamalar .m-urunler { grid-template-columns: 1fr; }
   .br-cmp td { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 10px; border: 0; text-align: start; border-radius: 10px; }
   .br-cmp td::before { content: attr(data-label); } .br-cmp td.me { font-weight: 800; }
 }
+
+/* Ürün karşılaştırması (tool/site/karsilastirma.py): kartlar, paylaş ve yazdır */
+.kars-kart { margin-top: 26px; }
+.kars-kart h3 { margin-top: 0; }
+.kars-kart ul { margin: 10px 0 0; padding-inline-start: 20px; display: grid; gap: 8px; }
+.kars-uyar { border-color: color-mix(in srgb, var(--mint) 55%, transparent); }
+.kars-dugme { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.kars-baski { display: none; }
+.kars .cmp tbody th { min-width: 210px; }
+@media (max-width: 640px) { .kars .cmp th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--surface); min-width: 150px; max-width: 170px; } .kars table.cmp { min-width: 560px; } }
+@media print {
+  .baski-gizli, html.bolum-baski .kars-dugme, html.bolum-baski .kars .eyebrow { display: none !important; }
+  html.bolum-baski { --bg: #fff; --surface: #fff; --fg: #111; --muted: #444; --line: #ccc; --chip: #eee; color-scheme: light; }
+  html.bolum-baski body, html.bolum-baski .kars { background: #fff !important; color: #111; padding: 0; margin: 0; }
+  html.bolum-baski .kars * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none !important; animation: none !important; }
+  html.bolum-baski .table-wrap { overflow: visible; }
+  html.bolum-baski table.cmp { min-width: 0 !important; width: 100%; font-size: 9pt; }
+  html.bolum-baski .cmp tbody th { font-size: 9pt; }
+  html.bolum-baski .kars h2 { font-size: 17pt; margin: 0; }
+  html.bolum-baski .kars .lead { font-size: 10pt; margin: 4px 0 0; }
+  html.bolum-baski .kars .head { margin: 0 0 10px; }
+  html.bolum-baski .cmp-note { margin: 8px 0 0; font-size: 8.5pt; }
+  html.bolum-baski .kars-kart { font-size: 9.5pt; }
+  html.bolum-baski .cmp th, html.bolum-baski .cmp td { padding: 3px 7px; }
+  html.bolum-baski .cmp i { width: 18px; height: 18px; }
+  html.bolum-baski .cmp tr, html.bolum-baski .kars-kart .card { break-inside: avoid; }
+  html.bolum-baski .kars-kart { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  html.bolum-baski .kars-kart .card { padding: 10px 12px; }
+  html.bolum-baski .kars-baski { display: block; margin-top: 14px; font-weight: 700; }
+}
