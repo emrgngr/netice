@@ -10,3 +10,8 @@ Bilgisayar (Windows, Mac) ve telefon (Android, iPhone) temizlik uygulaması.
 - Ekran önizlemesi: `flutter test tool/onizleme_test.dart --dart-define=CIKTI=/tmp/berrak`
 - Simge ve çizim: `tool/icon/` (Node + Playwright, Python + Pillow).
 - Kurulum dosyaları: `.github/workflows/berrak-surum.yml`.
+
+## Kılavuz ve tanıtım videoları
+
+- Kılavuz (PDF): `node tool/kilavuz/kilavuz.js` (ekran görüntülerini `tool/onizleme_test.dart` üretir).
+- Videolar: metin `tool/tanitim/senaryo.json`, ses `berrak-ses.yml` iş akışı, ekranlar `tool/tanitim/ekranlar_test.dart`, film `node tool/tanitim/video.js`. Ayrıntılı kullanım dosyaların başında yazar.
