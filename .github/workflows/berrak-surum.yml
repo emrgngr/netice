@@ -1,0 +1,205 @@
+name: Netice Berrak sürüm paketi
+
+# Android (APK + AAB), Windows (kurulum, klasör, MSIX), Mac (DMG) hazırlar ve
+# iPhone derlemesini denetler. Dosyalar 'berrak-son-surum' sürüm sayfasına konur.
+on:
+  workflow_dispatch:
+  # Sürüm numarası (berrak/pubspec.yaml) ya da bu dosya değişince de çalışır.
+  push:
+    branches: ['claude/**', ilk-surum]
+    paths: ['berrak/pubspec.yaml', '.github/workflows/berrak-surum.yml']
+
+defaults:
+  run:
+    working-directory: berrak
+
+jobs:
+  test:
+    name: Testler (${{ matrix.os }})
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  android:
+    name: Android (APK + AAB)
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Yükleme anahtarını hazırla
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > android/app/upload-keystore.jks
+            printf 'storeFile=upload-keystore.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+              "$KEYSTORE_PASSWORD" "${KEY_ALIAS:-netice}" "$KEYSTORE_PASSWORD" > android/key.properties
+          else
+            echo "::warning::ANDROID_KEYSTORE_BASE64 yok; deneme anahtarıyla imzalanıyor."
+          fi
+      - run: flutter build apk --release --build-number=${{ github.run_number }}
+      - run: flutter build appbundle --release --build-number=${{ github.run_number }}
+      - uses: actions/upload-artifact@v5
+        with:
+          name: android
+          path: |
+            berrak/build/app/outputs/flutter-apk/app-release.apk
+            berrak/build/app/outputs/bundle/release/app-release.aab
+
+  windows:
+    name: Windows (kurulum + MSIX)
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - name: Visual C++ kitaplıklarını programın yanına koy
+        shell: pwsh
+        run: |
+          foreach ($d in 'msvcp140.dll','vcruntime140.dll','vcruntime140_1.dll') {
+            Copy-Item "$env:WINDIR\System32\$d" build/windows/x64/runner/Release/
+          }
+      # Program gerçekten açılıyor mu? Görüntüsü de saklanır.
+      - name: Açılış denetimi
+        shell: pwsh
+        run: |
+          $p = Start-Process build/windows/x64/runner/Release/berrak.exe -PassThru
+          Start-Sleep 20
+          Add-Type -AssemblyName System.Windows.Forms,System.Drawing
+          $r = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $b = New-Object System.Drawing.Bitmap $r.Width,$r.Height
+          [System.Drawing.Graphics]::FromImage($b).CopyFromScreen(0,0,0,0,$b.Size)
+          $b.Save("$pwd/build/acilis.png")
+          if ($p.HasExited) { Write-Error "Program kapandı: $($p.ExitCode)"; exit 1 }
+          Stop-Process -Id $p.Id
+      - uses: actions/upload-artifact@v5
+        with:
+          name: acilis
+          path: berrak/build/acilis.png
+      - name: Kurulum programı
+        shell: pwsh
+        run: |
+          if (-not (Get-Command iscc -ErrorAction SilentlyContinue)) { choco install innosetup -y --no-progress }
+          $iscc = (Get-Command iscc -ErrorAction SilentlyContinue).Source
+          if (-not $iscc) { $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" }
+          $v = (Select-String -Path pubspec.yaml -Pattern '^version:\s*([0-9.]+)').Matches[0].Groups[1].Value
+          & $iscc "/DAppVersion=$v" windows/installer/netice_berrak.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Klasör ZIP
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath build/installer/Netice-Berrak-Windows-Klasor.zip
+      - name: Microsoft Store paketi (MSIX)
+        shell: pwsh
+        run: |
+          $v = (Select-String -Path pubspec.yaml -Pattern '^version:\s*([0-9]+)\.([0-9]+)\.([0-9]+)').Matches[0].Groups
+          dart run msix:create --store --build-windows false --version "$($v[1].Value).$($v[2].Value).$($v[3].Value).0"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item build/windows/x64/runner/Release/*.msix build/installer/Netice-Berrak-MicrosoftStore.msix
+      - uses: actions/upload-artifact@v5
+        with:
+          name: windows
+          path: berrak/build/installer/
+          compression-level: 0
+
+  macos:
+    name: Mac (DMG)
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build macos --release --build-number=${{ github.run_number }}
+      # Apple geliştirici imzası yok: yerel (ad-hoc) imza. İlk açılışta
+      # Sistem Ayarları > Gizlilik ve Güvenlik > "Yine de Aç" gerekir.
+      - name: DMG
+        run: |
+          mkdir -p build/dmg
+          cp -R "build/macos/Build/Products/Release/Netice Berrak.app" build/dmg/
+          ln -s /Applications build/dmg/Uygulamalar
+          codesign --force --deep --sign - "build/dmg/Netice Berrak.app"
+          hdiutil create -volname "Netice Berrak" -srcfolder build/dmg -ov -format UDZO build/Netice-Berrak-Mac.dmg
+      - uses: actions/upload-artifact@v5
+        with:
+          name: mac
+          path: berrak/build/Netice-Berrak-Mac.dmg
+          compression-level: 0
+
+  ios:
+    name: iPhone (imzasız derleme)
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign --build-number=${{ github.run_number }}
+
+  paket:
+    name: Sürüm sayfasına yükle
+    needs: [android, windows, macos]
+    # Mac koşucusu kapasite yüzünden iptal olsa da hazır paketler yüklenir.
+    if: ${{ !cancelled() && needs.android.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: d
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          N: ${{ github.run_number }}
+        run: |
+          mkdir -p out
+          cp d/android/flutter-apk/app-release.apk out/Netice-Berrak-Android.apk
+          cp d/android/bundle/release/app-release.aab out/Netice-Berrak-GooglePlay.aab
+          [ -d d/windows ] && cp d/windows/* out/ || true
+          [ -f d/mac/Netice-Berrak-Mac.dmg ] && cp d/mac/Netice-Berrak-Mac.dmg out/ || true
+          cp d/acilis/acilis.png out/Windows-Acilis.png || true
+          ls -la out
+          gh release view berrak-son-surum -R "$R" >/dev/null 2>&1 || \
+            gh release create berrak-son-surum -R "$R" --target "${{ github.sha }}" --prerelease --title "Netice Berrak deneme sürümü" --notes "Netice Berrak deneme dosyaları."
+          gh release edit berrak-son-surum -R "$R" --notes "Derleme $N · ${{ github.ref_name }} · ${{ github.sha }}"
+          gh release upload berrak-son-surum -R "$R" --clobber out/*
