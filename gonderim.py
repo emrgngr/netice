@@ -25,6 +25,8 @@ for k in P:
     print('  sürüm', V['attributes']['versionString'], V['attributes']['appStoreState'], V['attributes']['releaseType'], 'paket', ((pk.get('data') or {}).get('attributes') or {}).get('version'))
     istenen = [('appStoreVersion', 'appStoreVersions', V['id'])]
     for g in al(f'/apps/{A}/subscriptionGroups'):
+        ab = al(f"/subscriptionGroups/{g['id']}/subscriptions")
+        if ab and all(x['attributes']['state'] == 'APPROVED' for x in ab): print('  abonelik zaten onaylı, güncellemeye eklenmez'); continue
         gv = al(f"/subscriptionGroups/{g['id']}/versions"); print('  grup sürümü', [(x['id'], x['attributes']) for x in gv])
         istenen += [('subscriptionGroupVersion', 'subscriptionGroupVersions', x['id']) for x in gv[:1]]
         for s in al(f"/subscriptionGroups/{g['id']}/subscriptions"):
@@ -45,7 +47,7 @@ for k in P:
     print('  gönderim', s['id'], s['attributes']['state'], 'kalemler', var)
     if IS == 'gonder':
         adlar = {x[0] for x in var}
-        if s['attributes']['state'] != 'READY_FOR_REVIEW' or not {'appStoreVersion', 'subscriptionVersion'} <= adlar: print('  GÖNDERİLMEDİ, eksik'); continue
+        if s['attributes']['state'] != 'READY_FOR_REVIEW' or not {x[0] for x in istenen if x[0] != 'subscriptionGroupVersion'} <= adlar: print('  GÖNDERİLMEDİ, eksik'); continue
         r = m.call('PATCH', f"/reviewSubmissions/{s['id']}", {'data': {'type': 'reviewSubmissions', 'id': s['id'], 'attributes': {'submitted': True}}}, fatal=False)
         print('  GÖNDERİLDİ' if r else '  HATA', r and r['data']['attributes']['state'])
     if IS == 'iptal' and s['attributes']['state'] in ('WAITING_FOR_REVIEW', 'UNRESOLVED_ISSUES'):

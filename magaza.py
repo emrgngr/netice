@@ -86,13 +86,22 @@ for k in PROG:
         else: yaz('POST', 'appInfoLocalizations', dict(a, locale=loc), {'appInfo': r_('appInfos', I)}, ne=f'ad {loc}')
     yaz('PATCH', 'appInfos', None, {'primaryCategory': r_('appCategories', M['category'].split('.')[-1].upper())}, id=I, ne='bölüm')
     # Sürüm, metinler, görüntüler
-    V = al(f'/apps/{A}/appStoreVersions?filter[platform]=MAC_OS&limit=5')[0]
+    L = al(f'/apps/{A}/appStoreVersions?filter[platform]=MAC_OS&limit=20'); V = L[0]
+    # Güncelleme: yayında bir sürüm varsa ve en yenisi oysa, yeni sürüm açılır. İncelemedekine dokunulmaz.
+    gun = any(v['attributes']['appStoreState'] in ('READY_FOR_SALE', 'REPLACED_WITH_NEW_VERSION') for v in L)
+    say = lambda t: [int(x) for x in t.split('.')]
+    if V['attributes']['appStoreState'] == 'READY_FOR_SALE':
+        if say(SURUM[k]) <= say(V['attributes']['versionString']): hata.append(k + ' yeni sürüm numarası yayındakinden büyük değil'); continue
+        V = yaz('POST', 'appStoreVersions', {'platform': 'MAC_OS', 'versionString': SURUM[k], 'releaseType': 'AFTER_APPROVAL', 'copyright': '2026 Emine Ebru GÜNGÖR'}, {'app': r_('apps', A)}, ne='yeni sürüm ' + SURUM[k])
+        if not V: continue
+    if gun and not all(X[d].get('yeni') for d in DIL): hata.append(k + ' yenilikler metni yok'); continue
     if V['attributes']['appStoreState'] not in ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY'):
         hata.append(k + ' sürümü düzenlenemiyor'); continue
     V = V['id']; yaz('PATCH', 'appStoreVersions', {'versionString': SURUM[k], 'copyright': '2026 Emine Ebru GÜNGÖR'}, id=V, ne='sürüm ' + SURUM[k])
     var = {l['attributes']['locale']: l['id'] for l in al(f'/appStoreVersions/{V}/appStoreVersionLocalizations?limit=50')}
     for d, loc in DIL.items():
         a = {'description': X[d]['desc'], 'keywords': X[d]['keywords'], 'promotionalText': X[d]['promo'], 'supportUrl': 'https://www.neticeoptik.com', 'marketingUrl': 'https://www.neticeoptik.com'}
+        if gun: a['whatsNew'] = X[d]['yeni']
         if loc not in var:
             r = yaz('POST', 'appStoreVersionLocalizations', dict(a, locale=loc), {'appStoreVersion': r_('appStoreVersions', V)}, ne=f'metin {loc}')
             if not r: continue
@@ -100,8 +109,15 @@ for k in PROG:
         else: yaz('PATCH', 'appStoreVersionLocalizations', a, id=var[loc], ne=f'metin {loc}')
         s = [x for x in al(f'/appStoreVersionLocalizations/{var[loc]}/appScreenshotSets') if x['attributes']['screenshotDisplayType'] == 'APP_DESKTOP']
         s = s[0] if s else yaz('POST', 'appScreenshotSets', {'screenshotDisplayType': 'APP_DESKTOP'}, {'appStoreVersionLocalization': r_('appStoreVersionLocalizations', var[loc])})
-        if s and not al(f"/appScreenshotSets/{s['id']}/appScreenshots"):
-            for f in sorted(glob.glob(f'{AD}/ekran/{k}/{d}/*.png')): yukle('appScreenshots', {'appScreenshotSet': r_('appScreenshotSets', s['id'])}, f, f'görüntü {loc} {os.path.basename(f)}')
+        dos = sorted(glob.glob(f'{AD}/ekran/{k}/{d}/*.png'))
+        if not s or not dos: hata.append(f'{k} {loc} görüntüsü yok'); continue
+        eski = al(f"/appScreenshotSets/{s['id']}/appScreenshots")
+        if eski and [e['attributes'].get('sourceFileChecksum') for e in eski] != [hashlib.md5(open(f, 'rb').read()).hexdigest() for f in dos]:
+            for e in eski: m.call('DELETE', f"/appScreenshots/{e['id']}", fatal=False)
+            eski = al(f"/appScreenshotSets/{s['id']}/appScreenshots")
+            if eski: hata.append(f'{k} {loc} eski görüntüler silinemedi'); continue
+        if not eski:
+            for f in dos: yukle('appScreenshots', {'appScreenshotSet': r_('appScreenshotSets', s['id'])}, f, f'görüntü {loc} {os.path.basename(f)}')
     d = m.call('GET', f'/appStoreVersions/{V}/appStoreReviewDetail', fatal=False)
     a = dict(ILET, demoAccountRequired=False, notes=X['not'])
     if d and d.get('data'): yaz('PATCH', 'appStoreReviewDetails', a, id=d['data']['id'], ne='denetçi notu')
