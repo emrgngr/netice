@@ -1,24 +1,88 @@
 {
  "sahneler": [
   {
-   "id": "ekip_t1",
-   "metin": "Kim görevde, kim izinli, hangi izin onay bekliyor? Netice Ekip tek ekranda gösterir."
+   "id": "ekip_e1",
+   "metin": "Bu videoda Netice Ekip’i baştan sona öğreneceksiniz. İlk sayfa kaç kişinin görevde olduğunu, bugün izinli olanları ve onay bekleyen izinleri gösterir. Soldaki menü bölümleri açar. Üstteki kutuya ad ya da sicil numarası yazıp dosyaya hemen ulaşırsınız."
   },
   {
-   "id": "ekip_t2",
-   "metin": "İşe girişten bugüne bütün kayıtlar tek dosyada. Hizmet süresini ve kalan izni program hesaplar."
+   "id": "ekip_e2",
+   "metin": "Önce ayarları açın. İş yerinizin adını, logosunu ve türünü seçin: özel şirket, fabrika, mağaza ya da kamu kurumu. Tür, hangi bölümlerin açık geleceğini ve izin düzenini belirler. İzin kuralları sayfasındaki süreler örnektir. Süreleri ve resmî tatilleri kendi mevzuatınızla karşılaştırın."
   },
   {
-   "id": "ekip_t3",
-   "metin": "İzni onaylayın, puantaj kendiliğinden dolsun."
+   "id": "ekip_e3",
+   "metin": "Personeli yeniden yazmanız gerekmez. “Excel’den aktar” düğmesine basın. Dosyanızı seçin. Program hiçbir şey kaydetmeden kaç kaydın ekleneceğini ve hatalı satırları gösterir. Sonuç doğruysa kaydedin."
   },
   {
-   "id": "ekip_t4",
-   "metin": "Sayılar, grafikler ve bilgi notu kayıtlarınızdan hazırlanır. Word, PDF ya da Excel olarak alın."
+   "id": "ekip_e4",
+   "metin": "Her çalışanın tek dosyası vardır. Kimlik, görev, izin, eğitim ve belgeler burada durur. Soldaki listeden bölüm seçin. Yaş, hizmet süresi ve kalan yıllık izin gibi bilgileri program hesaplar."
   },
   {
-   "id": "ekip_t6",
-   "metin": "Özel şirketler ve resmî kurumlar için. Kendi adınız, kendi logonuz ve on beş dil. Netice Ekip."
+   "id": "ekip_e5",
+   "metin": "Listede kişileri işaretleyin, toplu iş düğmeleri açılır. Hepsine birden kayıt ekleyebilir, birimlerini değiştirebilir, belge ve liste alabilirsiniz."
+  },
+  {
+   "id": "ekip_e6",
+   "metin": "İzinler sayfası kimin ne zaman izinli olduğunu takvimde gösterir. “İzin gir” deyince program tatil günlerini düşer ve geriye kaç gün kalacağını yazar. Bekleyen istekler bu sekmededir. Onayladığınız izin kişinin dosyasına ve puantaja kendiliğinden geçer. Kalan izinler sekmesinde herkesin hakkını ve kalan gününü görürsünüz."
+  },
+  {
+   "id": "ekip_e17",
+   "metin": "Takvim sayfası izinleri, son günleri, süreç işlerini ve doğum günlerini bir arada gösterir. Görmek istemediğiniz türün işaretini kaldırın. Takvim dosyasını alıp Outlook’a aktarabilirsiniz."
+  },
+  {
+   "id": "ekip_e7",
+   "metin": "Aylık puantaj izin kayıtlarından ve tatil günlerinden kendiliğinden dolar. Siz yalnız farklı olan günleri değiştirirsiniz. Ay bitince listeyi Excel olarak alın ve “Ayı kapat” deyin. Sonradan girilen izin kapanan ayı değiştirmez."
+  },
+  {
+   "id": "ekip_e18",
+   "metin": "Turnikeden ya da kart okuyucudan aldığınız dosyayı “Dosya yükle” düğmesiyle yükleyin. Program geç kalanları ve erken çıkanları gösterir. Eksik okutmaları bu sekmede düzeltirsiniz. Fazla çalışma puantaja geçer."
+  },
+  {
+   "id": "ekip_e8",
+   "metin": "Bu sayfada birimlerin bağlılığını ve yöneticilerini görürsünüz. Kadro durumu sekmesi hangi unvandan kaç kişi gerektiğini, dolu ve boş yerleri gösterir. Görev tanımları sekmesinde her unvanın görevlerini ve aranan nitelikleri yazar, çalışana iletirsiniz."
+  },
+  {
+   "id": "ekip_e9",
+   "metin": "Aradığınız her görev için bir ilan açın ve başvuruları altında toplayın. Adayı aşamalar arasında sürükleyin. Karar verince “İşe al” deyin, özlük dosyası adayın bilgileriyle açılır."
+  },
+  {
+   "id": "ekip_e19",
+   "metin": "İşe başlayan, ayrılan ya da görevi değişen kişi için “Yeni süreç” deyin. Yapılacak işler, sorumluları ve son günleriyle hazır gelir. Biten işi işaretleyin. Kimin ne zaman bitirdiği yazılır."
+  },
+  {
+   "id": "ekip_e10",
+   "metin": "Eğitimler sayfası kimin hangi eğitimi ne zaman aldığını ve yenileme tarihini gösterir. Performans sekmesinde bir birimi tek sayfada değerlendirirsiniz. Kişilere hedef de verebilirsiniz."
+  },
+  {
+   "id": "ekip_e20",
+   "metin": "Bir değerlendirme dönemi açın ve hazır ölçütlerden birini seçin. İsterseniz çalışan önce kendini değerlendirir. Amiri puan verir, sonucu program hesaplar. Dönemi kapatınca sonuçlar kişilerin dosyasına yazılır."
+  },
+  {
+   "id": "ekip_e21",
+   "metin": "Çalışan, masrafını fiş fotoğrafıyla kendi sayfasından gönderir. Siz onaylar, ödeyince işaretlersiniz. Ücret artışı planına yüzdeyi yazın. Yeni ücretleri ve toplamı, planı uygulamadan önce görürsünüz. Program bordro hazırlamaz."
+  },
+  {
+   "id": "ekip_e11",
+   "metin": "İstatistik sayfasında önce neyi sayacağınızı, sonra neye göre ayıracağınızı seçin. Örneğin her birimde kaç kadın, kaç erkek çalıştığını görürsünüz. İki dönemi de karşılaştırabilirsiniz."
+  },
+  {
+   "id": "ekip_e12",
+   "metin": "Hazır raporlardan birini seçin ya da kendi raporunuzu kurun. Tablolar, grafikler ve yazılı özet tek belgede toplanır. Bilgi notunun metnini program kayıtlardan yazar. Siz düzeltir, Word ya da PDF olarak alırsınız."
+  },
+  {
+   "id": "ekip_e13",
+   "metin": "Kimlik kartları sayfasında bir tasarım seçin ve kişileri belirleyin. Program kartları dosyadaki bilgi ve fotoğrafla doldurur. Önizlemeye bakıp yazdırın."
+  },
+  {
+   "id": "ekip_e14",
+   "metin": "Çalışanlar telefonlarından kendi sayfalarını açar, kalan izinlerini görür ve izin ister. Sayfa yalnız iş yerinizin ağında çalışır. Nelerin görüneceğini siz seçersiniz."
+  },
+  {
+   "id": "ekip_e22",
+   "metin": "Bordro programınızın Excel dosyasını yükleyin, her çalışanın pusulası kendi sayfasına gider. Yazı ve yönergeleri de buradan gönderin. Kimin ne zaman açtığını ve onayladığını listede görürsünüz."
+  },
+  {
+   "id": "ekip_e23",
+   "metin": "Hazır anketlerden birini seçip çalışanlara açın. Adsız ankette kimin ne yanıtladığı hiçbir yere yazılmaz. Çalışanlar öneri kutusuna isterlerse adlarını vermeden yazar."
   }
  ]
 }

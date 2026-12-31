@@ -5,6 +5,7 @@ name: Kurum programı video sesleri
 # kalan krediyi (223.000, gereken 127.577) kullanıcı bildirdi. Sesler "program-sesleri" sürümünde saklanır; metni
 # değişmeyen sahne yeniden ücretlenmez.
 # 2026-12-26: neticeoptik.com reklam filminin Türkçe ve İngilizce sesi eklendi (reklam_1..6, kullanıcı onayıyla).
+# 2026-12-31: Netice Ekip eğitim videosu, yalnız Türkçe (kullanıcı onayı, yaklaşık 4.300 kredi).
 on:
   push:
     branches: ['claude/program-sesleri']
@@ -23,7 +24,7 @@ jobs:
     timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
-      DILLER: tr en fr ar ru es de id pt zh hi
+      DILLER: tr
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     steps:
