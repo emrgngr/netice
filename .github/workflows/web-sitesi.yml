@@ -188,6 +188,8 @@ jobs:
           gh release download sinav-rehber -p 'kolluk_tr_*_yatay.mp4' -p 'kolluk_tr_*_dikey.mp4' -D build/_k --clobber || echo "::warning::Netice Kolluk eğitim bölümleri indirilemedi."
           for kapak in build/site/video/sinav/*/kolluk_*.jpg; do
             yon=$(basename "$(dirname "$kapak")"); ad=$(basename "$kapak" .jpg); ad=${ad#kolluk_}
+            # site-sinav'dan gelen küçültülmüş video korunur; büyük özgün hâli 25 MiB sınırını aşar.
+            [ -s "build/site/video/sinav/$yon/kolluk_$ad.mp4" ] && continue
             f="build/_k/kolluk_tr_${ad}_${yon}.mp4"
             [ -s "$f" ] && mv "$f" "build/site/video/sinav/$yon/kolluk_$ad.mp4"
           done
