@@ -18,6 +18,13 @@ REVIEW_LIMIT = "300"
 # Bir günde kabul edilecek en fazla öneri ve sorun iletisi (site /oneri formu).
 SUGGESTION_LIMIT = "300"
 
+# Yeni öneri gelince site sahibine giden e-posta (Cloudflare Email Service). Yalnız bu adresten bu adrese.
+# Gerekli: neticeoptik.com "Email Sending" içinde ekli, alıcı adres hesapta doğrulanmış olmalı.
+[[send_email]]
+name = "EPOSTA"
+destination_address = "info@neticeoptik.com"
+allowed_sender_addresses = ["bildirim@neticeoptik.com"]
+
 [[durable_objects.bindings]]
 name = "SAYAC"
 class_name = "Sayac"

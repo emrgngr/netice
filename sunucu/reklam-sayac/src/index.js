@@ -20,7 +20,7 @@
 //   GET  /yorumlar/yayinda  (herkes) yalnız onaylı yorumlar
 //
 // Öneri ve sorun iletileri: sitedeki /oneri formu POST /oneri ile bırakır (ürün, sürüm, ileti,
-// isteğe bağlı e-posta). IP saklanmaz, hiçbir ileti yayımlanmaz, 365 günden eskiler silinir.
+// isteğe bağlı e-posta). Site sahibine e-postayla da gider. IP saklanmaz, hiçbir ileti yayımlanmaz, 365 günden eskiler silinir.
 //   GET /oneriler, POST /oneri/<id> {durum}, DELETE /oneri/<id>  (yalnız sahip)
 
 import { DurableObject } from "cloudflare:workers";
@@ -39,6 +39,7 @@ import {
   summarize,
   parseSuggestion,
   parseSuggestionUpdate,
+  suggestionMail,
   newSuggestionId,
   ONERI_ID_RE,
 } from "./lib.js";
@@ -214,7 +215,7 @@ async function isOwner(token, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     if (request.method === "GET" && url.pathname === "/") return json({ ok: true, service: "netice-reklam-sayac" });
@@ -283,6 +284,8 @@ export default {
       }
       const id = await stub.oneriEkle(o, Number(env.SUGGESTION_LIMIT) || 300);
       if (!id) return fail("limit", "Daily limit reached", 429);
+      // İleti kayıtlı; e-posta gitmese de gönderen etkilenmez.
+      if (env.EPOSTA) ctx.waitUntil(env.EPOSTA.send(suggestionMail(o)).catch((e) => console.error("öneri e-postası gitmedi", e.code || e.name)));
       return json({ ok: true, id });
     }
 

@@ -142,3 +142,15 @@ test("öneri doğrulanır; ürün, ileti, e-posta ve tuzak denetlenir", () => {
   assert.throws(() => parseSuggestionUpdate({ durum: "x" }));
   assert.match(newSuggestionId(), ONERI_ID_RE);
 });
+
+import { suggestionMail } from "../src/lib.js";
+
+test("öneri e-postası: konu, yanıt adresi ve metin", () => {
+  const o = { tur: "sorun", urun: "kunye", surum: "4.5.0", metin: "Liste\r\nBcc: x@y.z", eposta: "a@b.co", dil: "de" };
+  const m = suggestionMail(o);
+  assert.equal(m.subject, "Sorun: Netice Künye 4.5.0");
+  assert.equal(m.replyTo, "a@b.co");
+  assert.equal(m.to, "info@neticeoptik.com");
+  assert.ok(m.text.includes("Liste") && m.text.includes("de"));
+  assert.equal("replyTo" in suggestionMail({ ...o, eposta: "" }), false);
+});
