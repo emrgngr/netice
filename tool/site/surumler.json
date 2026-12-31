@@ -17,13 +17,23 @@
    "kod": "kunye",
    "ad": "Netice Künye",
    "kurum": {
-    "surum": "4.4.3",
-    "tarih": "2026-12-27",
+    "surum": "4.5.0",
+    "tarih": "2026-12-31",
     "yenilikler": [
-     "Açılış, giriş ve ana ekran görselleri daha net."
+     "Yeni sürüme bakma zamanı gelince program hatırlatır.",
+     "Program güncellenince herkes ilk girişinde yenilikleri görür.",
+     "Kılavuz ve yardım sayfasındaki karekodla öneri ve sorunlar yazılabilir."
     ]
    },
-   "onceki": []
+   "onceki": [
+    {
+     "surum": "4.4.3",
+     "tarih": "2026-12-27",
+     "yenilikler": [
+      "Açılış, giriş ve ana ekran görselleri daha net."
+     ]
+    }
+   ]
   },
   {
    "kod": "mihman",
