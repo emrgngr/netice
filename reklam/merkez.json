@@ -1,0 +1,153 @@
+{
+ "surum": 1,
+ "kampanyalar": [
+  {
+   "id": "ommyd0lpuxgq",
+   "ad": "Ev Yapımı Alıç Sirkesi Reklamı",
+   "tanitilan": "sepetmix",
+   "tur": "gorsel",
+   "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+   "dugme": "",
+   "kod": "",
+   "baslangic": "",
+   "bitis": "",
+   "dil": "tr",
+   "diller": [],
+   "sure": 4,
+   "gecis": "kaydir",
+   "ortakGecis": false,
+   "ses": "sessiz",
+   "tekrar": true,
+   "zemin": "#000000",
+   "gunler": [],
+   "saat": null,
+   "gunlukSinir": 0,
+   "oncelik": "normal",
+   "cihaz": "hepsi",
+   "geriSayim": false,
+   "aktif": true,
+   "hedefler": {
+    "netice": [
+     "ana_sayfa/kart",
+     "sinav/kart",
+     "siniflar/kart",
+     "ana_sayfa/serit"
+    ],
+    "sinav": [
+     "ana_sayfa/kart",
+     "konu/kart",
+     "sonuc/kart",
+     "hap/hap_kart"
+    ],
+    "sepetmix": [],
+    "kolluk": [
+     "ana_sayfa/kart",
+     "konu/kart",
+     "sonuc/kart",
+     "profil/kart",
+     "hap/hap_kart"
+    ],
+    "berrak": [
+     "ana_sayfa/kart",
+     "onbellek/kart",
+     "rapor/kart",
+     "kutu/serit"
+    ],
+    "site": [
+     "index_ust",
+     "index_alt",
+     "ozellikler_ust",
+     "indir_ust"
+    ],
+    "cook": [
+     "34",
+     "36",
+     "43",
+     "32"
+    ]
+   },
+   "asil": [
+    {
+     "yol": "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil0.jpg",
+     "en": 1122,
+     "boy": 1402,
+     "boyut": 402515
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil1.jpg",
+     "en": 2172,
+     "boy": 724,
+     "boyut": 423941
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil2.jpg",
+     "en": 1672,
+     "boy": 941,
+     "boyut": 395008
+    }
+   ],
+   "uyar": {
+    "4x5": {
+     "mod": "sigdir"
+    }
+   },
+   "dosya": {
+    "16x9": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_16x9_0.jpg"
+    ],
+    "5x1": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_5x1_0.jpg"
+    ],
+    "4x1": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_4x1_0.jpg"
+    ],
+    "3x1": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_3x1_0.jpg"
+    ],
+    "5x4": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_5x4_0.jpg"
+    ],
+    "4x5": [
+     "reklam/site_merkez/ommyd0lpuxgq_myd0zg26_4x5_0.jpg"
+    ]
+   },
+   "poster": "",
+   "imza": {
+    "16x9": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil2.jpg\",\"kirp\"]]",
+    "5x1": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil1.jpg\",\"sigdir\"]]",
+    "4x1": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil1.jpg\",\"sigdir\"]]",
+    "3x1": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil1.jpg\",\"kirp\"]]",
+    "5x4": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil2.jpg\",\"sigdir\"]]",
+    "4x5": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil0.jpg\",\"sigdir\"]]"
+   },
+   "cook": {},
+   "sonuc": {
+    "netice": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "sinav": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "kolluk": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "berrak": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "site": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "cook": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    }
+   }
+  }
+ ],
+ "guncelleme": "2027-01-01T13:25:45.764Z"
+}
