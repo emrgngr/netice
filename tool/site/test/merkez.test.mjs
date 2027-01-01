@@ -223,3 +223,10 @@ test('toplu eklemede her dosya boyutuna uyan yerlere gider', () => {
   const h = C.topluHata({ ...kart, baglanti: 'https://ornek.com/' }, [oge(1280, 720), oge(1200, 240, 'gorsel', { '5x1': false })], P);
   assert.deepEqual(h, ['2. reklam (R): En az bir projede yer seçin.']);
 });
+
+test('hazırlanan projeler reklam almaz, kimlikleri tanınır', () => {
+  const dis = C.DIS_PROJELER, hepsi = P.concat(dis.filter((p) => !p.hazir));
+  for (const p of dis.filter((x) => !x.hazir)) assert.ok(!P.some((x) => x.id === p.id), p.id);
+  assert.equal(new Set(hepsi.map((p) => p.kod)).size, hepsi.length, 'kod harfleri benzersiz');
+  for (const p of hepsi.filter((x) => x.tip !== 'cook')) assert.equal(C.kampanyaKimligi('omabcdefghij' + p.kod + 'k'), 'omabcdefghij', p.id);
+});

@@ -38,6 +38,14 @@ async function sahipMi(anahtar) {
 }
 async function yonetimCook(request, url) {
   const yanit = (durum, hata) => new Response(JSON.stringify({ ok: false, hata }), { status: durum, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+  if (request.method === 'GET') { // sağlık denetimi: Çook sunucusuna buradan ulaşılıyor mu? Geçersiz oturuma 401 döner (giriş denemesi sayılmaz).
+    try {
+      const f = new FormData(); f.append('islem', 'liste'); f.append('jeton', 'denetim');
+      const r = await fetch(COOK_UC, { method: 'POST', body: f, redirect: 'manual' });
+      const j = await r.json().catch(() => null);
+      return new Response(JSON.stringify({ ok: r.status === 401 && !!j, durum: r.status }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=60' } });
+    } catch (e) { return yanit(502, 'Çook Tatlı Hayat sunucusuna ulaşılamadı'); }
+  }
   if (request.method !== 'POST') return yanit(405, 'Yalnız POST');
   const kaynak = request.headers.get('Origin');
   if (kaynak && kaynak !== url.origin) return yanit(403, 'İzin yok');

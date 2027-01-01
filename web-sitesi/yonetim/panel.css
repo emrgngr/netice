@@ -223,3 +223,8 @@ body.ry { background: var(--bg); min-height: 100vh; }
 /* Kullanıcı yorumları sekmesi */
 .ry-yorum.soluk { opacity: .62; }
 .ry-yildiz { color: #D4A63C; letter-spacing: 1px; }
+/* Siteye özel panelden bütün projelerin paneline geçiş */
+.ry-merkez-seridi { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin: 16px 28px 0; padding: 14px 18px; border-radius: 16px; background: #0F6B52; color: #fff; text-decoration: none; }
+.ry-merkez-seridi b, .ry-merkez-seridi span { color: #fff; }
+.ry-merkez-seridi span { text-decoration: underline; }
+@media (max-width: 760px) { .ry-merkez-seridi { margin: 12px 14px 0; } }

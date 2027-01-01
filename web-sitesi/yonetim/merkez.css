@@ -9,9 +9,9 @@
 .rm-proje-bas small { color: var(--muted); }
 .rm-sayilar { display: flex; gap: 18px; font-size: .84rem; color: var(--muted); }
 .rm-sayilar b { display: block; color: var(--fg); font: 800 1.35rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
-.rm-proje form { display: grid; gap: 8px; }
-.rm-proje .btn { justify-self: start; }
-.rm-proje ol { margin: 0; padding-left: 18px; font-size: .84rem; color: var(--muted); display: grid; gap: 4px; }
+.rm-bagla, .rm-bagla form { display: grid; gap: 8px; }
+.rm-bagla .btn { justify-self: start; }
+.rm-bagla ol { margin: 0; padding-left: 18px; font-size: .84rem; color: var(--muted); display: grid; gap: 4px; }
 
 .rm-cekmece .ry-cekmece-govde { grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); }
 .rm-birak { border: 2px dashed var(--line); border-radius: 16px; padding: 22px; text-align: center; display: grid !important; gap: 6px; justify-items: center; cursor: pointer; color: var(--muted); }
@@ -151,6 +151,7 @@
 @media (max-width: 860px) { .rm-iki { grid-template-columns: minmax(0, 1fr); } }
 .rm-h2 { font: 700 1.05rem/1.3 var(--display); margin: 0 0 10px; }
 .rm-kartlar { margin-top: 26px; }
+.rm-kartlar.once { margin: 0 0 26px; }
 .rm-kartlar .rm-h2 { margin-bottom: 14px; }
 .rm-liste { list-style: none; margin: 0; padding: 0; }
 .rm-liste li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
@@ -327,3 +328,16 @@
 .rm-oge-yer small { color: var(--muted); font-size: .78rem; }
 .rm-oge-olcu { display: flex; flex-wrap: wrap; gap: 6px; }
 .rm-oge-olcu .ry-cip { padding: 8px 11px; font-size: .8rem; }
+.rm-projeler { align-items: start; }
+/* Telefonda reklam listeleri: tablo yerine kart, düğmeler hep görünür */
+@media (max-width: 760px) {
+  #f-liste thead { display: none; }
+  #f-liste table, #f-liste tbody { display: block; min-width: 0; }
+  #f-liste tr { display: grid; grid-template-columns: auto auto 1fr; gap: 10px 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  #f-liste td { display: block; padding: 0; border: 0; }
+  #f-liste td:nth-child(n+4) { grid-column: 1 / -1; text-align: left; }
+  #f-liste td:nth-child(6), #f-liste td:nth-child(7) { display: none; }
+  #f-liste .ry-islem { flex-wrap: wrap; justify-content: flex-start; }
+}
+.rm-hazirlik { margin: 26px 0 4px !important; }
+.rm-hazirlik + p { margin: 0 0 14px; }
