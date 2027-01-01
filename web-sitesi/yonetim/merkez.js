@@ -17,7 +17,7 @@
     ['netice', 'Netice Optik', 'https://www.neticeoptik.com/'],
     ['sinav', 'Netice Sınav', 'https://www.neticeoptik.com/netice-sinav'],
     ['kolluk', 'Netice Kolluk', 'https://www.neticeoptik.com/netice-kolluk'],
-    ['berrak', 'Netice Berrak', 'https://www.neticeoptik.com/'],
+    ['berrak', 'Netice Berrak', 'https://www.neticeoptik.com/berrak'],
     ['sepetmix', 'SepetMix', 'https://www.sepetmix.com/'],
     ['cook', 'Çook Tatlı Hayat', 'https://play.google.com/store/apps/details?id=co.median.android.yeexkkp'],
     ['', 'Başka bir marka', ''],
@@ -56,6 +56,7 @@
     var b = $('#bildirim'); b.textContent = m; b.className = 'ry-bildirim acik' + (hata ? ' hata' : '');
     clearTimeout(bz); bz = setTimeout(function () { b.className = 'ry-bildirim'; }, hata ? 7000 : 3500);
   }
+  function adlar(l) { return l.map(function (p) { return p.ad; }).join(', '); }
   function guvenliAdres(u) { return /^https:\/\//.test(u || '') ? u : ''; }
 
   // ---------- GitHub ----------
@@ -175,7 +176,7 @@
   }
   function cookKirp(k, olcu) { return /^(kirp|uzat)$/.test(C.videoModu(k, olcu)) ? 1 : 0; }
   async function cookYayinla(k, p, kaydet, bilgi) {
-    if (!S.cookJeton) throw new Error('Önce Genel bakış sayfasından Çook Tatlı Hayat\'a giriş yapın');
+    if (!S.cookJeton) throw new Error('Bağlı değil. Genel bakış sayfasında şifresini yazıp bağlanın, sonra Yeniden dene\'ye basın');
     k.cook = k.cook || {};
     var hedef = k.hedefler.cook || [], liste = await cookListe(), parca = C.parcalar(k);
     var ortak = { link: k.baglanti, baslangic: trTarih(k.baslangic), bitis: trTarih(k.bitis), buton: k.dugme, indirim: k.kod, geri_sayim: k.geriSayim && k.bitis ? 1 : 0 };
@@ -580,9 +581,10 @@
       return PROJELER.map(function (p) {
         var s = k.hedefler[p.id] || [], kendi = k.tanitilan === p.id;
         var not = s.length ? s.length + ' yer seçili' : kendi ? 'Kendi reklamı olduğu için seçilmedi' : p.kisa;
+        var bag = S.izin[p.id] === false || S.izin[p.id] === null ? baglantiHtml(p) : '';
         if (S.izin[p.id] === false) not += ' · bağlantı gerekli';
         return '<div class="rm-hedef' + (s.length ? ' secili' : '') + '" data-proje="' + p.id + '"><div class="rm-hedef-bas"><label class="ry-anahtar"><input type="checkbox" data-proje-sec aria-label="' + esc(p.ad) + '"' + (s.length ? ' checked' : '') + '><span></span></label>' + nisan(p) +
-          '<div class="rm-hedef-ad"><b>' + esc(p.ad) + '</b><small>' + esc(not) + '</small></div><button class="btn ghost" type="button" data-ac aria-expanded="' + !!acik[p.id] + '">' + (acik[p.id] ? 'Gizle' : 'Yerleri seç') + '</button></div>' +
+          '<div class="rm-hedef-ad"><b>' + esc(p.ad) + '</b><small>' + esc(not) + '</small></div><button class="btn ghost" type="button" data-ac aria-expanded="' + !!acik[p.id] + '">' + (acik[p.id] ? 'Gizle' : 'Yerleri seç') + '</button></div>' + (s.length && bag ? '<div class="rm-hedef-govde">' + bag + '</div>' : '') +
           (acik[p.id] ? '<div class="rm-hedef-govde"><div class="ry-hizli"><button type="button" data-hizli="oneri">Önerilen yerler</button><button type="button" data-hizli="hepsi">Tüm yerler</button><button type="button" data-hizli="yok">Hiçbiri</button>' + (k.diger && s.length ? [0, 1].map(function (n) { return '<button type="button" data-hepsi-ic="' + n + '">Hepsinde ' + icAd(n).toLocaleLowerCase('tr') + '</button>'; }).join('') : '') + '</div><div class="ry-secim">' +
             p.alanlar.map(function (a) { var sec = s.indexOf(a.id) >= 0; return '<span class="rm-yersec"><label class="' + (a.kilit ? 'kilitli' : '') + '" title="' + esc(a.kilit || a.aciklama) + '"><input type="checkbox" data-alan="' + esc(a.id) + '"' + (s.indexOf(a.id) >= 0 ? ' checked' : '') + (a.kilit ? ' disabled' : '') + '>' + esc(a.ad) + '</label>' + (sec && k.diger ? '<span class="rm-icsec" role="group" aria-label="' + esc(a.ad) + ' için içerik">' + [0, 1].map(function (n) { return '<button type="button" data-ic-yer="' + esc(a.id) + '" data-n="' + n + '" aria-pressed="' + (yerIcerigi(p, a.id) === n) + '">' + icAd(n) + '</button>'; }).join('') + '</span>' : '') + '</span>'; }).join('') + '</div>' +
             (p.alanlar.some(function (a) { return a.kilit; }) ? '<span class="ry-ipucu">' + esc(p.alanlar.filter(function (a) { return a.kilit; })[0].kilit) + '</span>' : '') +
@@ -662,10 +664,14 @@
     function uyari() {
       var h = toplu ? C.topluHata(k, ogeler, PROJELER) : C.hataBul(k, PROJELER);
       $('#uyari', m).innerHTML = h.length ? '<div class="ry-uyari">' + h.map(esc).join('<br>') + '</div>' : '<div class="ry-uyari iyi">Hazır.' + (k.baglanti || (toplu && ogeler.every(function (o) { return o.baglanti; })) ? '' : ' Bağlantı yok: reklama dokununca bir yer açılmaz.') + '</div>';
+      var bs = bagsizlar(k);
+      if (bs.length) $('#uyari', m).innerHTML += '<div class="ry-uyari">' + esc(adlar(bs)) + ' bağlı değil; bağlamadan reklam oraya gitmez. <button type="button" class="rm-bag" id="bagla-git">Şimdi bağla</button></div>';
+      var bg = $('#bagla-git', m); if (bg) bg.onclick = function () { var y = $('#hedefler [data-bagla="' + bs[0].id + '"]', m); y.scrollIntoView({ behavior: 'smooth', block: 'center' }); var g = $('input', y); if (g) g.focus({ preventScroll: true }); };
       return h;
     }
     function hedefCiz() {
       $('#hedefler', m).innerHTML = hedefHtml(); ogeYerleriCiz();
+      baglantiBagla($('#hedefler', m), function () { hedefCiz(); uyari(); });
       $$('.rm-hedef', m).forEach(function (el) {
         var p = proje(el.dataset.proje);
         var koy = function (l) { k.hedefler[p.id] = l; hedefCiz(); onizle(); };
@@ -773,6 +779,8 @@
     $('#yayinla', m).onclick = function () {
       var h = uyari();
       if (h.length) { bildir(h[0], true); return; }
+      var bs = bagsizlar(k);
+      if (bs.length && !confirm(adlar(bs) + ' bağlı değil, reklam oraya gitmeyecek. Öbür projelerde şimdi yayınlansın mı?\n\nBağladıktan sonra Reklamlarım sayfasında Yeniden dene derseniz kalanlara da gider.')) { $('#bagla-git', m).click(); return; }
       zamanlar.forEach(clearInterval);
       if (toplu) isIlerleme(C.topluKur(k, ogeler, PROJELER).map(function (x) { return { asil: null, k: x, d: 'bekliyor', not: 'Sırada', hatalar: {} }; }), false, ogeler.length > 1 ? ogeler.length + ' reklam yayınlanıyor' : 'Yayınlanıyor');
       else ilerleme(k, asil, false, 'Yayınlanıyor');
@@ -827,27 +835,53 @@
         yer: site ? (r.alanlar || []).join(', ') : p.tip === 'sepetmix' ? (C.alanBul(p, r.alan) || {}).ad || r.alan : (r.sayfalar || []).map(function (s) { return s === 'hepsi' ? 'Tüm sayfalar' : (C.alanBul(p, s + '/' + r.bicim) || {}).ad || s; }).join(', ') };
     });
   }
+  // ---------- Proje bağlantıları ----------
+  /** Seçilen yer varken reklam gidemeyecek projeler. */
+  function bagsizlar(k) { return PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length && S.izin[p.id] === false; }); }
+  /** Bağlı olmayan projenin bağlanma kutusu: Genel bakışta ve reklam eklerken aynı kutu çıkar. */
+  function baglantiHtml(p) {
+    if (S.izin[p.id] === null) return '<div class="rm-bagla" data-bagla="' + p.id + '"><span class="ry-ipucu">Bağlantıya bakılamadı. İnternetinizi denetleyip yeniden deneyin.</span><button class="btn ghost" type="button" data-bag-dene>Yeniden dene</button></div>';
+    if (S.izin[p.id] !== false) return '';
+    var ic;
+    if (p.tip === 'cook') ic = '<form data-bag-form><label>Çook Tatlı Hayat reklam yönetimi şifresi<input type="password" autocomplete="current-password" required></label><button class="btn primary" type="submit">Bağlan</button><span class="ry-ipucu">Telefondaki Çook reklam yönetimine girerken yazdığınız şifre. Saklanmaz; 30 günde bir yeniden sorulur.</span></form>';
+    else if (p.tip === 'sepetmix') ic = '<span class="ry-ipucu">Yayın anahtarınız henüz SepetMix\'e yazamıyor. Bir kez yapılır:</span><ol><li><a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">GitHub anahtarlarınızı</a> açın, bu anahtara tıklayıp <b>Edit</b> deyin.</li><li><b>Repository access</b> bölümünde <b>sepetmix-ios</b> deposunu da ekleyip kaydedin.</li><li>Buraya dönüp Yeniden dene\'ye basın.</li></ol><button class="btn primary" type="button" data-bag-dene>Yeniden dene</button><form data-bag-form><label>Ya da SepetMix\'in kendi yayın anahtarı<input type="password" autocomplete="off" placeholder="github_pat_…" required></label><button class="btn ghost" type="submit">Kaydet</button></form>';
+    else ic = '<span class="ry-ipucu">Yayın anahtarının yazma izni yok ya da süresi dolmuş. Çıkış yapıp yeni anahtarla girin.</span><button class="btn ghost" type="button" data-bag-dene>Yeniden dene</button>';
+    return '<div class="rm-bagla" data-bagla="' + p.id + '">' + ic + '</div>';
+  }
+  function baglantiBagla(kap, bitince) {
+    $$('[data-bagla]', kap).forEach(function (el) {
+      var p = proje(el.dataset.bagla), f = $('[data-bag-form]', el), d = $('[data-bag-dene]', el);
+      if (d) d.onclick = function () {
+        d.disabled = true;
+        izinOku(p).then(function () { bildir(S.izin[p.id] ? p.ad + ' bağlandı.' : S.izin[p.id] === null ? 'Bağlanılamadı. İnternetinizi denetleyin.' : 'Henüz izin yok.', !S.izin[p.id]); bitince(); });
+      };
+      if (f) f.onsubmit = function (e) {
+        e.preventDefault();
+        var b = $('button', f), deger = $('input', f).value, onceki = S.sepetAnahtar; b.disabled = true;
+        if (p.tip === 'cook') {
+          cook('giris', { sifre: deger }).then(function (j) { S.cookJeton = j.jeton; sakla('rm_cook_jeton', j.jeton); S.izin.cook = true; bildir('Çook Tatlı Hayat bağlandı.'); return cookListe().catch(function () {}); }).then(bitince).catch(function (er) { b.disabled = false; bildir(er.message, true); });
+          return;
+        }
+        S.sepetAnahtar = deger.trim();
+        izinBak(p.depo).then(function (ok) {
+          if (ok) { sakla('rm_sepet_anahtar', S.sepetAnahtar); S.izin.sepetmix = true; bildir('SepetMix bağlandı.'); bitince(); return; }
+          S.sepetAnahtar = onceki; b.disabled = false; bildir(ok === null ? 'Bağlanılamadı. İnternetinizi denetleyin.' : 'Bu anahtarın SepetMix\'e yazma izni yok.', true);
+        });
+      };
+    });
+  }
   function genelCiz(kap) {
-    Panel.genel(kap);
-    var kartlar = document.createElement('div'); kartlar.className = 'rm-kartlar'; kap.appendChild(kartlar);
+    var ust = document.createElement('div'), kartlar = document.createElement('div'), eksik = PROJELER.some(function (p) { return S.izin[p.id] === false || S.izin[p.id] === null; });
+    kap.innerHTML = ''; kartlar.className = 'rm-kartlar' + (eksik ? ' once' : '');
+    // Bağlanacak proje varsa kartlar en üstte durur.
+    if (eksik) { kap.appendChild(kartlar); kap.appendChild(ust); } else { kap.appendChild(ust); kap.appendChild(kartlar); }
+    Panel.genel(ust);
     kartlar.innerHTML = '<h2 class="rm-h2">Projeler ve bağlantılar</h2><div class="rm-projeler">' + PROJELER.map(function (p) {
       var l = projeKayitlari(p), izin = S.izin[p.id];
-      var bag = izin === undefined ? '<span class="ry-rozet-durum d-bitti">Bakılıyor</span>' : izin ? '<span class="ry-rozet-durum d-yayinda">Bağlı</span>' : '<span class="ry-rozet-durum d-taslak">Bağlantı gerekli</span>';
-      var ek = '';
-      if (izin === false && p.tip === 'cook') ek = '<form id="cook-giris"><label>Çook reklam yönetimi şifresi<input type="password" autocomplete="current-password" required></label><button class="btn primary" type="submit">Bağlan</button><span class="ry-ipucu">Şifre saklanmaz; 30 günde bir yeniden sorulur.</span></form>';
-      else if (izin === false && p.tip === 'sepetmix') ek = '<span class="ry-ipucu">Yayın anahtarınız henüz SepetMix\'e yazamıyor. Bir kez yapılır:</span><ol><li><a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">GitHub anahtarlarınızı</a> açın, bu anahtara tıklayıp <b>Edit</b> deyin.</li><li><b>Repository access</b> bölümünde <b>sepetmix-ios</b> deposunu da ekleyip kaydedin.</li><li>Buraya dönüp Yeniden dene\'ye basın.</li></ol><button class="btn primary" type="button" id="sepet-dene">Yeniden dene</button><form id="sepet-giris"><label>Ya da SepetMix\'in kendi yayın anahtarı<input type="password" autocomplete="off" placeholder="github_pat_…" required></label><button class="btn ghost" type="submit">Kaydet</button></form>';
-      else if (izin === false) ek = '<span class="ry-ipucu">Yayın anahtarının yazma izni yok ya da süresi dolmuş. Yeni anahtarla giriş yapın.</span>';
-      return '<article class="rm-proje" data-kart="' + p.id + '"><div class="rm-proje-bas">' + nisan(p) + '<div><b>' + esc(p.ad) + '</b><small>' + esc(p.kisa) + '</small></div></div><div>' + bag + '</div><div class="rm-sayilar"><span><b>' + (l ? l.filter(function (r) { return r.aktif; }).length : '…') + '</b>açık reklam</span><span><b>' + p.alanlar.length + '</b>reklam yeri</span></div>' + ek + '</article>';
+      var bag = izin === undefined ? '<span class="ry-rozet-durum d-bitti">Bakılıyor</span>' : izin ? '<span class="ry-rozet-durum d-yayinda">Bağlı</span>' : '<span class="ry-rozet-durum d-taslak">' + (izin === null ? 'Bakılamadı' : 'Bağlantı gerekli') + '</span>';
+      return '<article class="rm-proje" data-kart="' + p.id + '"><div class="rm-proje-bas">' + nisan(p) + '<div><b>' + esc(p.ad) + '</b><small>' + esc(p.kisa) + '</small></div></div><div>' + bag + '</div><div class="rm-sayilar"><span><b>' + (l ? l.filter(function (r) { return r.aktif; }).length : '…') + '</b>açık reklam</span><span><b>' + p.alanlar.length + '</b>reklam yeri</span></div>' + baglantiHtml(p) + '</article>';
     }).join('') + '</div>';
-    var f = $('#cook-giris'); if (f) f.onsubmit = function (e) {
-      e.preventDefault(); var b = $('button', f); b.disabled = true;
-      cook('giris', { sifre: $('input', f).value }).then(function (j) { S.cookJeton = j.jeton; sakla('rm_cook_jeton', j.jeton); S.izin.cook = true; bildir('Çook Tatlı Hayat bağlandı.'); return cookListe(); }).then(cizSekme).catch(function (er) { b.disabled = false; bildir(er.message, true); });
-    };
-    var d = $('#sepet-dene'); if (d) d.onclick = function () { d.disabled = true; izinBak('emrgngr/sepetmix-ios').then(function (ok) { S.izin.sepetmix = ok; if (!ok) bildir('Henüz izin yok.', true); cizSekme(); }); };
-    var g = $('#sepet-giris'); if (g) g.onsubmit = function (e) {
-      e.preventDefault(); var onceki = S.sepetAnahtar; S.sepetAnahtar = $('input', g).value.trim();
-      izinBak('emrgngr/sepetmix-ios').then(function (ok) { if (ok) { sakla('rm_sepet_anahtar', S.sepetAnahtar); S.izin.sepetmix = true; bildir('SepetMix bağlandı.'); } else { S.sepetAnahtar = onceki; bildir('Bu anahtarın SepetMix\'e yazma izni yok.', true); } cizSekme(); });
-    };
+    baglantiBagla(kartlar, cizSekme);
   }
   // Sayaç günleri UTC tutar.
   function sayacGunu(once) { return new Date(Date.now() - (once || 0) * 864e5).toISOString().slice(0, 10); }
@@ -1179,17 +1213,21 @@
     var k = r.merkez && (S.merkez.kampanyalar || []).filter(function (x) { return p.tip === 'cook' ? Object.keys(x.cook || {}).some(function (a) { return x.cook[a].id.indexOf(r.id) >= 0; }) : x.id === C.kampanyaKimligi(r.id); })[0];
     if (k) Onizle.kampanya(k, null, { p: p.id, alan: alan }); else Onizle.eski(p, r, alan);
   }
-  var M = { C: C, S: S, PROJELER: PROJELER, $: $, $$: $$, esc: esc, sayi: sayi, bugun: bugun, trTarih: trTarih, proje: proje, nisan: nisan, bildir: bildir, slaytKur: slaytKur, fotoHazirla: fotoHazirla, fotoAc: fotoAc, projeKayitlari: projeKayitlari, rapor: rapor, raporAc: raporAc, grafik: grafik, yuzde: yuzde, donem: donem, son30: son30, donemKartlari: donemKartlari, donemToplami: donemToplami, donemBagla: donemBagla, sayisizNot: sayisizNot, DONEM_NOTU: DONEM_NOTU, yeniBasvuru: yeniBasvuru, yenidenDene: yenidenDene, duzenleyici: duzenleyici, kayitOnizle: kayitOnizle, sekmeAc: sekmeAc };
+  var M = { C: C, S: S, PROJELER: PROJELER, $: $, $$: $$, esc: esc, sayi: sayi, bugun: bugun, trTarih: trTarih, proje: proje, nisan: nisan, bildir: bildir, slaytKur: slaytKur, fotoHazirla: fotoHazirla, fotoAc: fotoAc, projeKayitlari: projeKayitlari, rapor: rapor, raporAc: raporAc, grafik: grafik, yuzde: yuzde, donem: donem, son30: son30, donemKartlari: donemKartlari, donemToplami: donemToplami, donemBagla: donemBagla, sayisizNot: sayisizNot, DONEM_NOTU: DONEM_NOTU, yeniBasvuru: yeniBasvuru, yenidenDene: yenidenDene, duzenleyici: duzenleyici, kayitOnizle: kayitOnizle, sekmeAc: sekmeAc, ciz: cizSekme };
   var Onizle = M.onizle = window.MerkezOnizle(M), SablonForm = window.MerkezSablonForm(M), Panel = window.MerkezPanel(M);
 
   // ---------- Açılış ----------
-  /** Anahtar gerçekten yazabiliyor mu? Hiçbir yere bağlanmayan küçük bir parça yazılarak sınanır. */
-  function izinBak(depo) {
-    return gh(depo, '/git/blobs', { method: 'POST', body: { content: 'izin', encoding: 'utf-8' } }).then(function (r) { return r.ok; }).catch(function () { return false; });
+  /** Anahtar gerçekten yazabiliyor mu? Hiçbir yere bağlanmayan küçük bir parça yazılarak sınanır. null: bakılamadı (internet, sunucu). */
+  function izinBak(depo, son) {
+    var olmadi = function () { return son ? null : bekle(1500).then(function () { return izinBak(depo, true); }); };
+    return gh(depo, '/git/blobs', { method: 'POST', body: { content: 'izin', encoding: 'utf-8' } }).then(function (r) { return r.ok ? true : r.status >= 500 || r.status === 429 ? olmadi() : false; }, olmadi);
+  }
+  function izinOku(p) {
+    return izinBak(p.depo).then(function (ok) { PROJELER.forEach(function (x) { if (x.depo === p.depo && x.tip !== 'cook') S.izin[x.id] = ok; }); });
   }
   function yukle() {
     var hata = function () {};
-    var isler = [izinBak(C.DEPO).then(function (ok) { ['netice', 'sinav', 'kolluk', 'berrak', 'site'].forEach(function (x) { S.izin[x] = ok; }); }), izinBak('emrgngr/sepetmix-ios').then(function (ok) { S.izin.sepetmix = ok; })];
+    var isler = [izinOku(proje('netice')), izinOku(proje('sepetmix'))];
     PROJELER.forEach(function (p) { if (p.dosya) isler.push(dosyaOku(p.depo, p.dosya).then(function (d) { S.listeler[p.id] = d.veri; }).catch(hata)); });
     isler.push(cookListe().catch(hata).then(function () { S.izin.cook = !!S.cookJeton; if (S.cookJeton) return cook('istatistik', { gun: 30 }).then(function (j) { (j.istatistik || []).forEach(function (x) { S.cookOzet[x.id] = x; }); }).catch(hata); }));
     isler.push(fetch(SAYAC + '/ozet?gun=1100', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { S.ozet = j.reklamlar || {}; }).catch(hata));

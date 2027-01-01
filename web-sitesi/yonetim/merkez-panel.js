@@ -76,7 +76,7 @@ window.MerkezPanel = function (M) {
       '<div class="rm-iki"><section class="ry-kart">' + M.grafik(g, 'g', 'görülme') + '</section><section class="ry-kart">' + M.grafik(g, 't', 'tıklama') + '</section></div><p class="ry-ipucu">' + M.DONEM_NOTU + '</p>' +
       '<div class="rm-iki"><section class="ry-kart"><h2 class="rm-h2">İlgilenmeniz gerekenler</h2>' + (u.length ? '<ul class="rm-liste">' + u.slice(0, 8).map(function (x, i) { return '<li><div><b>' + esc(x.ad) + '</b><small>' + esc(x.not) + '</small></div><button class="btn ghost" type="button" data-uyari="' + i + '">' + x.dugme + '</button></li>'; }).join('') + '</ul>' + (u.length > 8 ? '<span class="ry-ipucu">ve ' + (u.length - 8) + ' tane daha</span>' : '') : '<p class="ry-ipucu">Her şey yolunda.</p>') + '</section>' +
       '<section class="ry-kart"><h2 class="rm-h2">En çok görülen reklamlar</h2><span class="ry-ipucu">' + d.aralik + '</span>' + (iyi.length ? '<ul class="rm-liste">' + iyi.map(function (x, i) { return '<li><div><button class="rm-bag" type="button" data-iyi="' + i + '">' + esc(x.ad) + '</button><small>' + x.projeler.map(function (p) { return esc(p.ad); }).join(', ') + '</small></div><span class="rm-sayi2"><b>' + sayi(x.g) + '</b><small>' + yuzde(x.t, x.g) + ' tıklama</small></span></li>'; }).join('') + '</ul>' : '<p class="ry-ipucu">Bu dönemde sayı gelmedi.</p>') + '</section></div>';
-    M.donemBagla(kap, function () { genel(kap); });
+    M.donemBagla(kap, M.ciz);
     $$('[data-uyari]', kap).forEach(function (b) { b.onclick = function () { u[+b.dataset.uyari].is(); }; });
     $$('[data-iyi]', kap).forEach(function (b) { b.onclick = function () { ac(iyi[+b.dataset.iyi]); }; });
   }
