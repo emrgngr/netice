@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2026-12-30T13:13:52.986Z",
+ "guncelleme": "2027-01-01T13:25:51.561Z",
  "ayarlar": {
   "bosAlanKarti": false,
   "iletisim": "info@neticeoptik.com",
@@ -11,5 +11,49 @@
   "tamEkranAra": 10,
   "hapKartSiklik": 8
  },
- "reklamlar": []
+ "reklamlar": [
+  {
+   "id": "ommyd0lpuxgqkk",
+   "ad": "Ev Yapımı Alıç Sirkesi Reklamı",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd0lpuxgq_myd0zg26_16x9_0.jpg",
+   "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+   "bicim": "kart",
+   "sayfalar": [
+    "ana_sayfa",
+    "konu",
+    "sonuc",
+    "profil"
+   ],
+   "aktif": true,
+   "sure": 8,
+   "oncelik": 1,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "ommyd0lpuxgqkh",
+   "ad": "Ev Yapımı Alıç Sirkesi Reklamı",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd0lpuxgq_myd0zg26_4x5_0.jpg",
+   "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+   "bicim": "hap_kart",
+   "sayfalar": [
+    "hap"
+   ],
+   "aktif": true,
+   "sure": 8,
+   "oncelik": 1,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  }
+ ]
 }
