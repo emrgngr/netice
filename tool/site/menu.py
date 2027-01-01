@@ -92,7 +92,7 @@ FOOT_GRUP = [
                ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
     ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
                 ('oneri.html', 'Öneri ve sorun bildirin'), ('reklam-ver.html', 'Reklam verin'), ('indir.html#iletisim', 'İletişim')]),
-    ('Yasal', [('gizlilik.html', 'Gizlilik ve KVKK'), ('sinav-gizlilik.html', 'Netice Sınav ve Kolluk gizlilik'),
+    ('Yasal', [('gizlilik.html', 'Gizlilik ve KVKK'), ('sinav-gizlilik.html', 'Netice Sınav ve Kolluk gizlilik'), ('berrak-gizlilik.html', 'Netice Berrak gizlilik'),
                ('kullanim-sartlari.html', 'Kullanım şartları'), ('gizlilik.html#cerez', 'Çerez tercihleri')]),
 ]
 TAGLINE = ('Öğretmenler için Netice, öğrenciler için Netice Sınav, kolluk personeli için Netice Kolluk. '
@@ -127,7 +127,7 @@ CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.p
          '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
          '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
 # Kurum sayfalarında uygulama indirme çubuğu gösterilmez.
-KURUM = {'berrak.html', 'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'ekip.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}
+KURUM = {'berrak.html', 'berrak-gizlilik.html', 'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'ekip.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')
