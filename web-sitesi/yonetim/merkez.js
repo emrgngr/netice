@@ -666,11 +666,23 @@
       });
       uyari();
     }
+    /** Yayında aynısı olan reklamlar (toplu eklemede aynı dosyanın iki kez seçilmesi de): [{ad, i: ikiz}] */
+    function ikizler() {
+      var onceki = (S.merkez.kampanyalar || []).slice();
+      return (toplu ? C.topluKur(k, ogeler, PROJELER) : [k]).map(function (x) { var i = C.ikizBul(x, onceki, bugun()); if (toplu) onceki.push(x); return i && { ad: x.ad, i: i }; }).filter(Boolean);
+    }
+    function ikizYazi(l) {
+      var i = l[0].i, yer = adlar(PROJELER.filter(function (p) { return i.yerler[p.id]; }));
+      return l.length > 1 ? l.length + ' reklam zaten var: ' + l.slice(0, 5).map(function (x) { return '"' + x.ad + '"'; }).join(', ') + (l.length > 5 ? '…' : '') + '.' : 'Bu reklam zaten var: "' + i.k.ad + '" (' + yer + ').';
+    }
     function uyari() {
       var h = toplu ? C.topluHata(k, ogeler, PROJELER) : C.hataBul(k, PROJELER);
       $('#uyari', m).innerHTML = h.length ? '<div class="ry-uyari">' + h.map(esc).join('<br>') + '</div>' : '<div class="ry-uyari iyi">Hazır.' + (k.baglanti || (toplu && ogeler.every(function (o) { return o.baglanti; })) ? '' : ' Bağlantı yok: reklama dokununca bir yer açılmaz.') + '</div>';
       var bs = bagsizlar(k);
       if (bs.length) $('#uyari', m).innerHTML += '<div class="ry-uyari">' + esc(adlar(bs)) + ' bağlı değil; bağlamadan reklam oraya gitmez. <button type="button" class="rm-bag" id="bagla-git">Şimdi bağla</button></div>';
+      var ik = ikizler(), olan = !toplu && ik[0] && ik[0].i;
+      if (ik.length) $('#uyari', m).innerHTML += '<div class="ry-uyari" id="ikiz">' + esc(ikizYazi(ik)) + ' Yeniden yayınlarsanız aynı yerlerde iki kat sık çıkar.' + (olan ? (olan.olmayan.length ? ' ' + esc(adlar(PROJELER.filter(function (p) { return olan.olmayan.indexOf(p.id) >= 0; }))) + ' eksik kalmıştı.' : '') + ' <button type="button" class="rm-bag" id="ikiz-ac">' + (olan.olmayan.length ? 'Yalnız eksikleri tamamla' : 'Var olanı aç') + '</button>' : '') + '</div>';
+      var ia = $('#ikiz-ac', m); if (ia) ia.onclick = function () { if (!asil && !confirm('Bu pencere kapanır, burada girdikleriniz silinir. Devam edilsin mi?')) return; kapat(); if (olan.olmayan.length) yenidenDene(olan.k); else duzenleyici(olan.k); };
       var bg = $('#bagla-git', m); if (bg) bg.onclick = function () { var y = $('#hedefler [data-bagla="' + bs[0].id + '"]', m); y.scrollIntoView({ behavior: 'smooth', block: 'center' }); var g = $('input', y); if (g) g.focus({ preventScroll: true }); };
       return h;
     }
@@ -787,6 +799,8 @@
       if (h.length) { bildir(h[0], true); return; }
       var bs = bagsizlar(k);
       if (bs.length && !confirm(adlar(bs) + ' bağlı değil, reklam oraya gitmeyecek. Öbür projelerde şimdi yayınlansın mı?\n\nBağladıktan sonra Reklamlarım sayfasında Yeniden dene derseniz kalanlara da gider.')) { $('#bagla-git', m).click(); return; }
+      var ik = asil ? [] : ikizler();
+      if (ik.length && !confirm(ikizYazi(ik) + '\n\nYeniden yayınlarsanız aynı yerlerde iki kat sık çıkar. Yine de yayınlansın mı?')) { $('#ikiz', m).scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       zamanlar.forEach(clearInterval);
       if (toplu) isIlerleme(C.topluKur(k, ogeler, PROJELER).map(function (x) { return { asil: null, k: x, d: 'bekliyor', not: 'Sırada', hatalar: {} }; }), false, ogeler.length > 1 ? ogeler.length + ' reklam yayınlanıyor' : 'Yayınlanıyor');
       else ilerleme(k, asil, false, 'Yayınlanıyor');
