@@ -1,0 +1,40 @@
+name: Reklam filmi anlatıcı sesi
+
+# Netice Mihman "Toplantıya geç kalıyorum" filminin anlatıcı sesi (416 karakter).
+# Kullanıcı onayı 2027-01-01 (karar kartı). Metni değişmeyen parça 'film-sesleri'nden alınır, yeniden ücretlenmez.
+on:
+  push:
+    branches: ['claude/project-thread-l8rrww']
+    paths: ['tool/video/film_mihman_tr.json', '.github/workflows/film-anlatici.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: program-sesleri
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          python3 - <<'P'
+          import json, sys
+          sys.path.insert(0, 'tool/video')
+          import seslendir as s
+          v = s.voice_id()
+          print('ses kimliği:', v, flush=True)
+          if v != 'JBFqnCBsd6RMkjVDRZzb':
+              sys.exit('Ses George değil, üretilmedi')
+          d = json.load(open('tool/video/film_mihman_tr.json', encoding='utf-8'))['sahneler']
+          s.produce('tr', [(x['id'], x['metin'], f'build/film/{x["id"]}.mp3') for x in d],
+                    release='film-sesleri', check_credit=True, ayar={'baglam': True})
+          P
+          ls -l build/film
