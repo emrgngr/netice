@@ -12,7 +12,8 @@ import re
 from surumler import SITE, kabuk
 
 URUN = [('netice', 'Netice'), ('sinavuyg', 'Netice Sınav'), ('kolluk', 'Netice Kolluk'), ('kitabe', 'Netice Kitabe'),
-        ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam'), ('ekip', 'Netice Ekip')]
+        ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam'), ('ekip', 'Netice Ekip'),
+        ('berrak', 'Netice Berrak')]
 SAYFA = {'netice': 'netice.html', 'sinavuyg': 'sinav.html', 'kolluk': 'netice-kolluk.html'}
 UYGULAMA = {'netice', 'sinavuyg', 'kolluk'}
 
@@ -64,7 +65,7 @@ FORM = '''<main class="kurum oneri">
   var f = document.getElementById('oneri'), hata = f.querySelector('.yf-hata');
   function yazi(k) { return (f.querySelector('[data-k="' + k + '"]') || f.querySelector('[data-k="genel"]')).textContent; }
   function doldur() {
-    var m = /^#(netice|sinavuyg|sinav|kolluk|kitabe|kunye|mihman|nizam|ekip)(?:-(sorun|\\d{1,4}(?:\\.\\d{1,4}){1,3}))?$/.exec(location.hash);
+    var m = /^#(netice|sinavuyg|sinav|kolluk|kitabe|kunye|mihman|nizam|ekip|berrak)(?:-(sorun|\\d{1,4}(?:\\.\\d{1,4}){1,3}))?$/.exec(location.hash);
     if (!m) return;
     f.urun.value = m[1] === 'sinav' ? 'netice' : m[1];
     if (m[2] === 'sorun') f.tur.value = 'sorun'; else if (m[2]) f.surum.value = m[2];
@@ -91,7 +92,7 @@ FORM = '''<main class="kurum oneri">
 
 def davet(kod):
     ne = 'uygulamayı' if kod in UYGULAMA else 'programı'
-    ozel = 'Öğrenci bilgisi yazmayın.' if kod in UYGULAMA else 'Öğrenci ya da personel bilgisi yazmayın.'
+    ozel = 'Kişisel bilgi yazmayın.' if kod == 'berrak' else 'Öğrenci bilgisi yazmayın.' if kod in UYGULAMA else 'Öğrenci ya da personel bilgisi yazmayın.'
     return f'''  <!-- davet -->
   <section class="band davet" id="oneri">
     <div class="wrap">
@@ -115,7 +116,7 @@ def main():
         yol = SITE / SAYFA.get(kod, kod + '.html')
         s = re.sub(r'  <!-- davet -->.*?<!-- /davet -->\n', '', yol.read_text(encoding='utf-8'), flags=re.S)
         # Kurum sayfasında iletişim bandından önce, uygulama sayfasında sayfanın sonunda durur.
-        yer = s.rindex('</main>') if kod in UYGULAMA else s.rindex('  <section class="band dark ku-son">')
+        yer = s.rindex('</main>') if kod in UYGULAMA else s.rindex('  <section class="band dark ku-son')
         yol.write_text(s[:yer] + davet(kod) + s[yer:], encoding='utf-8')
     print('oneri.html ve', len(URUN), 'ürün sayfası')
 
