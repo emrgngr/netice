@@ -61,4 +61,9 @@ jobs:
           foreach ($d in $a,$r,$b,"$env:LOCALAPPDATA\Temp\BerrakDeneme") { "== $d  silindi: $(-not (Test-Path "$d\sil.txt"))  degisti: $(Get-Content "$d\degis.txt")" }
           "== kayit: $((Get-ItemProperty $k).BerrakDeneme[0]) (3 olmali)"
           "== gorev:"; schtasks /Query /TN BerrakDeneme
+          "== kisayol: $(Test-Path "$env:LOCALAPPDATA\Microsoft\WindowsApps\netice-berrak.exe")"
+          schtasks /Create /F /TN BerrakKisayol /SC WEEKLY /TR "$env:LOCALAPPDATA\Microsoft\WindowsApps\netice-berrak.exe --bakim" | Out-Null
+          schtasks /Run /TN BerrakKisayol
+          Start-Sleep 12
+          "== acilan: $((Get-Process berrak -ErrorAction SilentlyContinue).Path)"
           exit 0
