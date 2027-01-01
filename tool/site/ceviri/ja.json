@@ -8558,5 +8558,33 @@
  "75933eb11e314eee": {
   "tr": "Kişisel bilgi yazmayın.",
   "c": "個人情報は書かないでください。"
+ },
+ "6409515e23b18e62": {
+  "tr": "<b>Programdaki reklamlar:</b> Yıllık lisans alınmamış mağaza sürümünde, deneme süresi de içinde olmak üzere, bazı sayfaların altında bir reklam görünür. Bunun için internet varken reklam listesi ve görselleri indirilir. Kayıtlarınızdan, kurumunuzdan ya da kullanıcılardan hiçbir bilgi gönderilmez; indirme sırasında bilgisayarınızın IP adresini yalnız dosyaların durduğu GitHub görür. Reklam kimliği okunmaz, kimse izlenmez. Reklama tıklarsanız adresi tarayıcınızda açılır ve o sitenin kendi kuralları geçerli olur. Lisans alınınca reklam indirilmez ve gösterilmez.",
+  "c": "<b>プログラム内の広告：</b>年間ライセンスのないプログラムでは、試用期間中も含め、一部のページの下部に広告が1件表示されます。そのため、インターネット接続時に広告の一覧と画像がダウンロードされます。記録、機関、利用者の情報は一切送信されません。ダウンロードの際にお使いのコンピューターのIPアドレスを確認できるのは、ファイルが置かれているGitHubだけです。広告IDは読み取られず、誰も追跡されません。広告をクリックすると、そのアドレスがブラウザーで開き、そのサイトの規則が適用されます。ライセンスを購入すると、広告はダウンロードも表示もされません。"
+ },
+ "3fdb02efd31ab4ea": {
+  "tr": "Lisans alınmamış programda, internet varsa reklam listesi ve görselleri indirilir; kayıtlarınızdan bilgi gönderilmez.",
+  "c": "ライセンスのないプログラムでは、インターネット接続時に広告の一覧と画像がダウンロードされます。記録の内容は送信されません。"
+ },
+ "4ff60a954e024c25": {
+  "tr": "Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez.",
+  "c": "ライセンスの購入時と確認時に Microsoft Store に接続します。記録は送信されません。"
+ },
+ "731596f3013ee01b": {
+  "tr": "Lisans alınmadan kullanılan sürümde, internet varken bazı sayfaların altında reklam görünebilir. Yıllık lisansta reklam yoktur.",
+  "c": "ライセンスがない場合、インターネット接続時に一部のページの下部に広告が表示されることがあります。年間ライセンスでは広告はありません。"
+ },
+ "f44ef6f8c5ddfc8d": {
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS, lisans ve reklam için",
+  "c": "ISBN検索、オンラインプレビュー、メール、SMS、ライセンス、広告のときだけ"
+ },
+ "32ef9f2226bf156e": {
+  "tr": "Yalnız lisans ve reklam için",
+  "c": "ライセンスと広告のときだけ"
+ },
+ "d46daa857b2fbf49": {
+  "tr": "<b>İnternete giden bilgi:</b> Lisans alınırken ve denetlenirken Microsoft Store’a ya da App Store’a bağlanılır. Lisans alınmamışsa reklam listesi ve görselleri de indirilir.",
+  "c": "<b>インターネットに送信される情報：</b>ライセンスの購入時と確認時に Microsoft Store または App Store に接続します。ライセンスがない場合は、広告の一覧と画像もダウンロードされます。"
  }
 }
