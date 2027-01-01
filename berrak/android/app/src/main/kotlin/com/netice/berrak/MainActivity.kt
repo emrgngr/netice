@@ -1,22 +1,39 @@
 package com.netice.berrak
 
 import android.app.Activity
+import android.app.ActivityManager
+import android.app.AppOpsManager
+import android.app.usage.StorageStatsManager
+import android.app.usage.UsageStatsManager
 import android.content.ActivityNotFoundException
+import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
+import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.net.Uri
+import android.os.BatteryManager
 import android.os.Build
 import android.os.Environment
+import android.os.Process
 import android.os.StatFs
+import android.os.SystemClock
+import android.os.storage.StorageManager
 import android.provider.DocumentsContract
 import android.provider.DocumentsContract.Document
 import android.provider.Settings
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import java.io.ByteArrayOutputStream
+import java.io.File
 import kotlin.concurrent.thread
 
 class MainActivity : FlutterActivity() {
     private var picking: MethodChannel.Result? = null
+    private var removing: Pair<String, MethodChannel.Result>? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
@@ -33,6 +50,17 @@ class MainActivity : FlutterActivity() {
                         result.success(true)
                     }
                     "belgeSec" -> pick(result)
+                    "uygulamalar" -> thread {
+                        val m = try { apps() } catch (_: Exception) { null }
+                        runOnUiThread {
+                            if (m == null) result.error("liste", "Uygulama listesi alınamadı.", null) else result.success(m)
+                        }
+                    }
+                    "kaldir" -> uninstall(call.arguments as String, result)
+                    "uygulamaBilgisi" -> open(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                        Uri.fromParts("package", call.arguments as String, null)), result)
+                    "kullanimIzni" -> open(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS), result)
+                    "durum" -> result.success(status())
                     "belgeSil" -> {
                         val ids = call.arguments<List<String>>() ?: emptyList()
                         thread {
@@ -72,8 +100,122 @@ class MainActivity : FlutterActivity() {
         }
     }
 
+    private fun open(i: Intent, result: MethodChannel.Result) = try {
+        startActivity(i)
+        result.success(true)
+    } catch (_: ActivityNotFoundException) {
+        result.error("ayar", "Bu ayar sayfası telefonunuzda açılamadı.", null)
+    }
+
+    private fun usageAccess(): Boolean {
+        val ops = getSystemService(Context.APP_OPS_SERVICE) as AppOpsManager
+        @Suppress("DEPRECATION")
+        return ops.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, Process.myUid(), packageName) ==
+            AppOpsManager.MODE_ALLOWED
+    }
+
+    /** Kullanıcının kurduğu, açılış simgesi olan uygulamalar. Liste telefondan çıkmaz. */
+    private fun apps(): Map<String, Any> {
+        val access = usageAccess()
+        val pm = packageManager
+        val used = HashMap<String, Long>()
+        if (access) {
+            val now = System.currentTimeMillis()
+            val usage = getSystemService(Context.USAGE_STATS_SERVICE) as UsageStatsManager
+            for (u in usage.queryUsageStats(UsageStatsManager.INTERVAL_YEARLY, now - 730L * 86400000, now) ?: emptyList()) {
+                if (u.lastTimeUsed > (used[u.packageName] ?: 0L)) used[u.packageName] = u.lastTimeUsed
+            }
+        }
+        val list = pm.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER), 0)
+            .map { it.activityInfo.applicationInfo }.distinctBy { it.packageName }
+            .filter { it.packageName != packageName && it.flags and ApplicationInfo.FLAG_SYSTEM == 0 }
+            .mapNotNull { a ->
+                try {
+                    val i = mutableMapOf<String, Any>(
+                        "id" to a.packageName,
+                        "name" to pm.getApplicationLabel(a).toString(),
+                        "size" to size(a, access),
+                        "installed" to pm.getPackageInfo(a.packageName, 0).firstInstallTime,
+                        "used" to (used[a.packageName] ?: 0L))
+                    icon(a)?.let { i["icon"] = it }
+                    i
+                } catch (_: PackageManager.NameNotFoundException) {
+                    null
+                }
+            }
+        return mapOf("access" to access, "list" to list)
+    }
+
+    /** İzin varsa uygulama + verisi + önbelleği, yoksa yalnız kurulum dosyaları. */
+    private fun size(a: ApplicationInfo, access: Boolean): Long {
+        if (access && Build.VERSION.SDK_INT >= 26) {
+            try {
+                val s = (getSystemService(Context.STORAGE_STATS_SERVICE) as StorageStatsManager)
+                    .queryStatsForPackage(StorageManager.UUID_DEFAULT, a.packageName, Process.myUserHandle())
+                return s.appBytes + s.dataBytes
+            } catch (_: Exception) {
+            }
+        }
+        return File(a.sourceDir).length() + (a.splitSourceDirs?.sumOf { File(it).length() } ?: 0L)
+    }
+
+    private fun icon(a: ApplicationInfo): ByteArray? = try {
+        val d = packageManager.getApplicationIcon(a)
+        val b = Bitmap.createBitmap(96, 96, Bitmap.Config.ARGB_8888)
+        d.setBounds(0, 0, 96, 96)
+        d.draw(Canvas(b))
+        ByteArrayOutputStream().also { b.compress(Bitmap.CompressFormat.PNG, 100, it) }.toByteArray()
+    } catch (_: Exception) {
+        null
+    }
+
+    private fun installed(id: String) = try {
+        packageManager.getPackageInfo(id, 0)
+        true
+    } catch (_: PackageManager.NameNotFoundException) {
+        false
+    }
+
+    /** Android'in kendi kaldırma penceresi; son sözü orada kullanıcı söyler. */
+    private fun uninstall(id: String, result: MethodChannel.Result) {
+        removing?.second?.success(false)
+        removing = id to result
+        @Suppress("DEPRECATION")
+        val i = Intent(Intent.ACTION_UNINSTALL_PACKAGE, Uri.fromParts("package", id, null))
+            .putExtra(Intent.EXTRA_RETURN_RESULT, true)
+        try {
+            startActivityForResult(i, REMOVE)
+        } catch (_: Exception) {
+            removing = null
+            result.error("kaldir", "Kaldırma penceresi açılamadı.", null)
+        }
+    }
+
+    private fun status(): Map<String, Any?> {
+        val b = registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+        val level = b?.getIntExtra(BatteryManager.EXTRA_LEVEL, -1) ?: -1
+        val scale = b?.getIntExtra(BatteryManager.EXTRA_SCALE, -1) ?: -1
+        val heat = b?.getIntExtra(BatteryManager.EXTRA_TEMPERATURE, 0) ?: 0
+        val mem = ActivityManager.MemoryInfo()
+        (getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager).getMemoryInfo(mem)
+        val maker = Build.MANUFACTURER.replaceFirstChar { it.uppercase() }
+        return mapOf(
+            "model" to if (Build.MODEL.startsWith(maker, true)) Build.MODEL else "$maker ${Build.MODEL}",
+            "system" to "Android ${Build.VERSION.RELEASE}",
+            "battery" to if (level >= 0 && scale > 0) level * 100 / scale else null,
+            "heat" to if (heat > 0) heat / 10.0 else null,
+            "charging" to ((b?.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) ?: 0) != 0),
+            "ram" to mem.totalMem, "ramFree" to mem.availMem,
+            "up" to SystemClock.elapsedRealtime())
+    }
+
     @Deprecated("Deprecated in Java")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        if (requestCode == REMOVE) {
+            removing?.let { (id, r) -> r.success(!installed(id)) }
+            removing = null
+            return
+        }
         if (requestCode != PICK) {
             super.onActivityResult(requestCode, resultCode, data)
             return
@@ -109,5 +251,6 @@ class MainActivity : FlutterActivity() {
 
     companion object {
         private const val PICK = 4107
+        private const val REMOVE = 4108
     }
 }

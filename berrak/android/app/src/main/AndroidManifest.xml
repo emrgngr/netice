@@ -1,4 +1,5 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <!-- Yalnız fotoğraf ve videolar. "Bütün dosyalara erişim" izni bilerek istenmez. -->
     <!-- Yalnız Netice'nin kendi reklam listesi için; dosya ve fotoğraf gönderilmez. -->
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -7,6 +8,10 @@
     <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29"/>
+    <!-- Uygulama kaldırma: Android her uygulama için kendi onay penceresini gösterir. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <!-- İsteğe bağlı: uygulamaların boyutu ve son kullanım günü. Kullanıcı ayarlardan açar. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions"/>
     <application
         android:label="Netice Berrak"
         android:name="${applicationName}"
@@ -44,7 +49,12 @@
          https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
 
          In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <!-- Bütün paketleri görme izni istenmez; yalnız açılış simgesi olan uygulamalar listelenir. -->
     <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
         <intent>
             <action android:name="android.intent.action.VIEW"/>
             <data android:scheme="https"/>

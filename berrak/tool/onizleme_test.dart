@@ -12,9 +12,11 @@ import 'package:berrak/core/native.dart';
 import 'package:berrak/core/phone_library.dart';
 import 'package:berrak/core/places.dart';
 import 'package:berrak/core/restore_box.dart';
+import 'package:berrak/core/system_tools.dart';
 import 'package:berrak/main.dart';
 import 'package:berrak/ui/desktop/shell.dart';
 import 'package:berrak/ui/phone/phone_home.dart';
+import 'package:berrak/ui/phone/phone_swipe.dart';
 import 'package:berrak/ui/widgets.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -101,7 +103,33 @@ class FakeLibrary implements PhoneLibrary {
         for (var g = 0; g < 14; g++)
           [for (var k = 0; k < 2 + g * 2 % 5; k++) shot('g$g-$k', g, k * 5, 3.4 + g * .3 + k * .2, DateTime(2026, 12 - g ~/ 2, 27 - g))]
       ], [for (var k = 0; k < 46; k++) shot('e$k', 40 + k, 0, .8 + k % 5 * .4, DateTime(2025, 1 + k ~/ 5, 1 + k % 28))],
-          [for (var k = 0; k < 17; k++) shot('v$k', 90 + k, 0, 1240 / (k + 1) + 30, DateTime(2026, 8, 20 - k), 610 ~/ (k + 1) + 12)]);
+          [for (var k = 0; k < 17; k++) shot('v$k', 90 + k, 0, 1240 / (k + 1) + 30, DateTime(2026, 8, 20 - k), 610 ~/ (k + 1) + 12)],
+          photoBytes: 17 << 30, videoBytes: 38 << 30,
+          same: [for (var g = 0; g < 6; g++) [for (var k = 0; k < 2 + g % 2; k++) shot('s$g-$k', 20 + g, 0, 4.1 + g * .2, DateTime(2026, 6, 2 + g * 3 + k))]],
+          blurry: [for (var k = 0; k < 9; k++) shot('b$k', 60 + k, 0, 2.2 + k * .1, DateTime(2026, 4, 1 + k * 2))],
+          records: [for (var k = 0; k < 4; k++) shot('r$k', 120 + k, 0, 310 / (k + 1), DateTime(2026, 2, 3 + k), 90 + k * 30)],
+          chat: [for (var k = 0; k < 230; k++) shot('w$k', k % 30, 0, 88 / (k + 1) + .4, DateTime(2026, 10, 1).subtract(Duration(days: k)), k % 7 == 0 ? 25 : 0)],
+          all: [for (var k = 0; k < 160; k++) shot('a$k', k, 0, 3.1 + k % 9, DateTime(2026, 12, 29).subtract(Duration(days: k)), k % 11 == 10 ? 34 : 0)]);
+  @override
+  Future<PhoneApps> apps() async {
+    final now = DateTime.now();
+    return PhoneApps([
+      for (final (i, (n, m, d)) in const [
+        ('Araba Yarışı', 3480, 214), ('Video Düzenleyici', 1920, 41), ('Harita', 910, 0), ('Müzik', 770, 1),
+        ('Eski Banka Uygulaması', 420, 390), ('Yemek Tarifleri', 260, 97), ('El Feneri', 38, 510)].indexed)
+        PhoneApp('app$i', n, m * mb, DateTime(2025), used: now.subtract(Duration(days: d)))
+    ], true);
+  }
+
+  @override
+  Future<bool> uninstall(String id) async => true;
+  @override
+  Future<void> appDetails(String id) async {}
+  @override
+  Future<void> openUsageAccess() async {}
+  @override
+  Future<PhoneStatus?> status() async => const PhoneStatus('Örnek Telefon', 'Android 16', Duration(days: 12, hours: 5),
+      battery: 64, heat: 31.4, ram: 8 << 30, ramFree: 3 << 30);
 }
 
 /// Küçük resim ilk karede görünsün.
@@ -118,6 +146,37 @@ class SynchronousFuture2<T> implements Future<T> {
   dynamic noSuchMethod(Invocation i) => super.noSuchMethod(i);
 }
 
+class FakeTools implements SystemTools {
+  @override
+  Future<List<StartupItem>> startup() async => const [
+        StartupItem('Bulut Yedek', 'x', 'Run', publisher: 'Bulut Yedek Eşitleme · Örnek Yazılım'),
+        StartupItem('Müzik Çalar', 'x', 'Run', publisher: 'Örnek Müzik'),
+        StartupItem('Oyun Merkezi', 'x', 'Run', publisher: 'Örnek Oyun', on: false),
+        StartupItem('Sohbet', 'x', 'Run', publisher: 'Örnek İletişim'),
+        StartupItem('Ses Sürücüsü', 'x', 'Run', publisher: 'Ses Denetim Masası · Örnek Donanım', locked: true),
+        StartupItem('Yazıcı İzleyici', 'x', 'StartupFolder'),
+      ];
+  @override
+  Future<bool> setStartup(StartupItem i, bool on) async => true;
+  @override
+  Future<List<Program>> programs() async => [
+        for (final (n, b, m, d) in const [
+          ('Video Stüdyosu', 'Örnek Medya', 6240, 210), ('Üç Boyutlu Çizim', 'Örnek Tasarım', 4810, 480), ('Ofis Programı', 'Örnek Yazılım', 3120, 700),
+          ('Oyun Merkezi', 'Örnek Oyun', 1870, 95), ('Ekran Kaydedici', 'Örnek Medya', 412, 40), ('Tarayıcı', 'Örnek Ağ', 388, 12),
+          ('PDF Okuyucu', 'Örnek Belge', 204, 320), ('Eski Yazıcı Sürücüsü', 'Örnek Donanım', 0, 1200)])
+          Program(n, 'x', publisher: b, size: m * mb, installed: DateTime(2026, 12, 31).subtract(Duration(days: d)))
+      ];
+  @override
+  Future<bool> uninstall(Program x) async => true;
+  @override
+  Future<PcStatus?> status() async => const PcStatus('Windows 11 Pro', 'Örnek İşlemci, 8 çekirdek', 16 << 30, 5 << 30, Duration(days: 9, hours: 3), battery: 82, top: [
+        Proc('Tarayıcı', 2900 * mb), Proc('Video Stüdyosu', 1480 * mb), Proc('Ofis Programı', 640 * mb), Proc('Sohbet', 410 * mb),
+        Proc('Bulut Yedek', 220 * mb), Proc('Müzik Çalar', 190 * mb),
+      ]);
+}
+
+Folder _folder(String path, int m, [List<Folder> sub = const [], int own = 0]) => Folder(path, m * mb, m * 3, own * mb, sub);
+
 AppState desktop() {
   final root = Directory.systemTemp.createTempSync('berrak_onizleme');
   final local = p.join(root.path, 'AppData', 'Local');
@@ -126,7 +185,17 @@ AppState desktop() {
   }
   final s = AppState(Places(
       home: root.path, local: local, temp: p.join(local, 'Temp'),
-      appData: p.join(root.path, 'AppData', 'Roaming', 'berrak'), windows: true));
+      appData: p.join(root.path, 'AppData', 'Roaming', 'berrak'), windows: true), tools: FakeTools());
+  final h = root.path;
+  s.map = _folder(h, 214000, [
+    _folder('$h/Videolar', 82000, [_folder('$h/Videolar/Mezuniyet', 41000), _folder('$h/Videolar/Dersler', 30000)], 11000), _folder('$h/AppData', 46000), _folder('$h/İndirilenler', 31000), _folder('$h/Resimler', 22000),
+    _folder('$h/Belgeler', 14500), _folder('$h/Masaüstü', 8200), _folder('$h/Müzik', 4100), _folder('$h/Oyunlar', 2600), _folder('$h/Projeler', 1500), _folder('$h/.yedek', 600),
+  ], 900);
+  s.checked = DateTime(2026, 12, 31);
+  FakeTools()
+    ..startup().then((v) => s.startup = v)
+    ..programs().then((v) => s.programs = v)
+    ..status().then((v) => s.status = v);
   s.prefs
     ..org = 'Örnek Anadolu Lisesi'
     ..device = 'Bilgisayar Laboratuvarı 07'
@@ -212,10 +281,20 @@ Future<void> show(WidgetTester t, Size size, Prefs prefs, Widget home) async {
   await t.pump();
 }
 
+/// Telefon ana sayfası tembel çizilir; kart görününceye dek kaydırılır.
+Future<void> reach(WidgetTester t, String text) async {
+  final s = t.state<ScrollableState>(find.byType(Scrollable).first).position;
+  for (var y = 0.0; ; y += 250) {
+    s.jumpTo(y.clamp(0, s.maxScrollExtent));
+    await t.pump();
+    if (find.text(text).hitTestable().evaluate().isNotEmpty || y > s.maxScrollExtent) return;
+  }
+}
+
 void main() {
   setUpAll(fonts);
 
-  const names = ['ana', 'onbellek', 'dosyalar', 'kutu', 'rapor', 'ayarlar'];
+  const names = ['ana', 'onbellek', 'dosyalar', 'harita', 'programlar', 'baslangic', 'durum', 'kutu', 'rapor', 'ayarlar'];
   for (final (mode, size) in [('gunduz', const Size(1360, 860)), ('gece', const Size(1360, 860)), ('gunduz', const Size(660, 520))]) {
     for (var i = 0; i < names.length; i++) {
       final n = 'pc_${names[i]}_$mode${size.width < 1000 ? '_dar' : ''}';
@@ -250,7 +329,7 @@ void main() {
         await t.pump();
         await shoot(t, '${n}_2sonuc');
         for (final (x, title) in [('3benzer', 'Benzer fotoğraflar'), ('4video', 'Büyük videolar')]) {
-          await t.ensureVisible(find.text(title));
+          await reach(t, title);
           await t.tap(find.text(title));
           await t.pump();
           await t.pump(const Duration(seconds: 1));
@@ -273,7 +352,55 @@ void main() {
           await t.pump(const Duration(seconds: 1));
         }
         expect(store.history.single.count, greaterThan(20));
-        await t.ensureVisible(find.text('Belgeler'));
+        await reach(t, 'Kaydırarak ayıkla');
+        await t.tap(find.text('Kaydırarak ayıkla'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}_8kaydir');
+        await t.tap(find.text('Aralık 2026'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        for (final x in ['Silinsin', 'Kalsın', 'Silinsin']) {
+          await t.tap(find.bySemanticsLabel(x).last);
+          await t.pump();
+          await t.pump(const Duration(milliseconds: 400));
+          await t.pump();
+        }
+        final g = await t.startGesture(t.getCenter(find.byType(SwipeDeck)));
+        await g.moveBy(const Offset(-30, 0));
+        await g.moveBy(const Offset(-80, 10));
+        await t.pump();
+        await shoot(t, '${n}_9deste');
+        await g.up();
+        await t.pump();
+        await t.pump(const Duration(milliseconds: 400));
+        await t.pump();
+        await t.tap(find.textContaining('Bitir'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}_9silinecek');
+        await t.tap(find.text('Sil'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await t.tap(find.byTooltip('Geri').last);
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await t.tap(find.byTooltip('Geri').last);
+        await t.pump();
+        await t.pump(const Duration(seconds: 6));
+        await t.pump(const Duration(seconds: 1));
+        for (final (x, title) in [('a_uygulama', 'Uygulamalar'), ('b_durum', 'Telefon durumu'), ('c_gecmis', 'Geçmiş'), ('d_bulanik', 'Bulanık fotoğraflar'), ('e_ayni', 'Aynı fotoğraflar')]) {
+          await reach(t, title);
+          await t.tap(find.text(title));
+          await t.pump();
+          await t.pump(const Duration(seconds: 1));
+          if (x == 'a_uygulama') await t.tap(find.text('El Feneri'));
+          await shoot(t, '$n$x');
+          await t.tap(find.byTooltip('Geri').last);
+          await t.pump();
+          await t.pump(const Duration(seconds: 1));
+        }
+        await reach(t, 'Belgeler');
         await t.tap(find.text('Belgeler'));
         await t.pump();
         await t.pump(const Duration(seconds: 1));

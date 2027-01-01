@@ -10,6 +10,14 @@ import 'junk.dart';
 import 'native.dart';
 import 'places.dart';
 import 'restore_box.dart';
+import 'system_tools.dart';
+
+/// Ölçüme dayanan öneri; [page] varsa dokununca o sayfa açılır.
+class Advice {
+  final String title, text;
+  final int? page;
+  const Advice(this.title, this.text, [this.page]);
+}
 
 /// Bilgisayar sürümünün durumu. Uzun işler ayrı iş parçacığında yürür.
 class AppState extends ChangeNotifier {
@@ -30,8 +38,23 @@ class AppState extends ChangeNotifier {
   Isolate? _iso;
   Completer<FileScan?>? _scan;
 
-  AppState(this.places)
-      : store = Store(places.appData),
+  /// Windows/Mac araçları (testte sahtesi).
+  final SystemTools tools;
+  List<StartupItem>? startup;
+  List<Program>? programs;
+  PcStatus? status;
+  bool toolBusy = false, checkBusy = false;
+  DateTime? checked;
+  String toolError = '';
+
+  Folder? map;
+  bool mapBusy = false;
+  String mapNote = '';
+  Isolate? _mapIso;
+  Completer<Folder?>? _mapDone;
+
+  AppState(this.places, {SystemTools? tools})
+      : tools = tools ?? RealSystemTools(),         store = Store(places.appData),
         box = RestoreBox(places) {
     folders.addAll(places.personal.values);
     folders.addAll(store.prefs.extraFolders);
@@ -110,6 +133,136 @@ class AppState extends ChangeNotifier {
     await refreshDisks();
     return sum;
   }
+
+  // Bilgisayar araçları --------------------------------------------------
+
+  Future<void> _tool(Future<void> Function() f) async {
+    toolBusy = true;
+    toolError = '';
+    notifyListeners();
+    try {
+      await f();
+    } catch (_) {
+      toolError = 'Bu bilgi okunamadı. Kurumunuzun güvenlik ayarı engellemiş olabilir.';
+    } finally {
+      toolBusy = false;
+      notifyListeners();
+    }
+  }
+
+  Future<void> loadStartup() => _tool(() async => startup = await tools.startup());
+
+  Future<bool> setStartup(StartupItem i, bool on) async {
+    var ok = false;
+    await _tool(() async {
+      ok = await tools.setStartup(i, on);
+      startup = await tools.startup();
+    });
+    return ok;
+  }
+
+  final _removing = <Program>[];
+
+  /// Liste yenilenince, kaldırması başlatılan program gitmişse kayda geçer.
+  Future<void> loadPrograms() => _tool(() async {
+        programs = await tools.programs();
+        final now = {for (final x in programs!) x.name};
+        for (final x in [..._removing]) {
+          if (now.contains(x.name)) continue;
+          _removing.remove(x);
+          _log('temizlik', '${x.name} kaldırıldı', x.size, 1);
+        }
+        await refreshDisks();
+      });
+
+  Future<bool> uninstall(Program x) async {
+    final ok = await tools.uninstall(x);
+    if (ok) _removing.add(x);
+    return ok;
+  }
+
+  Future<void> loadStatus() => _tool(() async {
+        status = await tools.status();
+        await refreshDisks();
+        if (status == null) toolError = 'Bu bilgisayar durum bilgisini vermedi.';
+      });
+
+  List<Advice> get advice {
+    final x = status;
+    final on = startup?.where((i) => i.on).length ?? 0;
+    return [
+      for (final d in disks)
+        if (d.ratio > .9)
+          Advice('${d.root == '/' ? 'Disk' : 'Disk ${d.root}'} dolmak üzere', 'Yalnız ${bytes(d.free)} yer kaldı. Yeri neyin doldurduğuna bakın.', 3),
+      if (x != null && x.up.inDays >= 7)
+        Advice('Bilgisayar ${x.up.inDays} gündür açık', 'Yeniden başlatmak takılmaların çoğunu giderir ve bekleyen güncellemeleri tamamlar.'),
+      if (x != null && x.ramFree / x.ram < .1)
+        const Advice('Bellek neredeyse dolu', 'İşiniz biten programları ve tarayıcı sekmelerini kapatın.'),
+      if (on > 8) Advice('$on program açılışta başlıyor', 'Gerekmeyenleri kapatırsanız bilgisayar daha hızlı açılır.', 5),
+    ];
+  }
+
+  /// Genel bakım: hepsine birden bakar, hiçbir şeyi silmez ve değiştirmez.
+  Future<void> checkup() async {
+    if (checkBusy) return;
+    checkBusy = true;
+    notifyListeners();
+    Future<void> quiet(Future<void> Function() f) async {
+      try {
+        await f();
+      } catch (_) {}
+    }
+
+    try {
+      await Future.wait([
+        quiet(scanJunk),
+        if (folders.isNotEmpty) quiet(scanFiles),
+        quiet(() async {
+          await loadStartup();
+          await loadStatus();
+        }),
+      ]);
+      checked = DateTime.now();
+    } finally {
+      checkBusy = false;
+      notifyListeners();
+    }
+  }
+
+  Future<void> scanMap(String root) async {
+    if (mapBusy) return;
+    mapBusy = true;
+    mapNote = 'Başlıyor';
+    notifyListeners();
+    final port = ReceivePort();
+    final done = _mapDone = Completer<Folder?>();
+    final sub = port.listen((m) {
+      if (m is String) {
+        mapNote = m;
+        notifyListeners();
+      } else if (!done.isCompleted) {
+        done.complete(m is Folder ? m : null);
+      }
+    });
+    try {
+      _mapIso = await Isolate.spawn(_mapEntry, (port.sendPort, root), onError: port.sendPort);
+      map = await done.future ?? map;
+    } finally {
+      await sub.cancel();
+      port.close();
+      _mapIso = null;
+      mapBusy = false;
+      notifyListeners();
+    }
+  }
+
+  void cancelMap() {
+    _mapIso?.kill(priority: Isolate.immediate);
+    if (_mapDone?.isCompleted == false) _mapDone!.complete(null);
+  }
+
+  static void _mapEntry((SendPort, String) a) =>
+      a.$1.send(measure(a.$2, progress: (n, d) => a.$1.send('${count(n)} dosyaya bakıldı')));
 
   // Kişisel dosyalar -----------------------------------------------------
 

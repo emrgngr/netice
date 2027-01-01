@@ -8,13 +8,22 @@ import 'box_page.dart';
 import 'files_page.dart';
 import 'home_page.dart';
 import 'junk_page.dart';
+import 'map_page.dart';
 import 'report_page.dart';
 import 'settings_page.dart';
+import 'tools_pages.dart';
+
+/// Sayfa sırası; menü ve yönlendirmeler bu numaraları kullanır.
+const pHome = 0, pJunk = 1, pFiles = 2, pMap = 3, pPrograms = 4, pStartup = 5, pStatus = 6, pBox = 7, pReport = 8, pSettings = 9;
 
 const pages = [
   ('Ana sayfa', Icons.home_rounded),
   ('Önbellek temizliği', Icons.auto_awesome),
   ('Dosyalarım', Icons.folder_copy_rounded),
+  ('Disk haritası', Icons.dashboard_rounded),
+  ('Programlar', Icons.apps_rounded),
+  ('Başlangıç', Icons.rocket_launch_rounded),
+  ('Bilgisayar durumu', Icons.monitor_heart_rounded),
   ('Geri getirme kutusu', Icons.settings_backup_restore_rounded),
   ('Raporlar', Icons.description_rounded),
   ('Ayarlar', Icons.tune_rounded),
@@ -44,11 +53,15 @@ class _DesktopShellState extends State<DesktopShell> {
             child: ListenableBuilder(
               listenable: s,
               builder: (_, _) => switch (page) {
-                0 => HomePage(s, go),
-                1 => JunkPage(s, go),
-                2 => FilesPage(s, go),
-                3 => BoxPage(s),
-                4 => ReportPage(s),
+                pHome => HomePage(s, go),
+                pJunk => JunkPage(s, go),
+                pFiles => FilesPage(s, go),
+                pMap => MapPage(s),
+                pPrograms => ProgramsPage(s),
+                pStartup => StartupPage(s),
+                pStatus => StatusPage2(s, go),
+                pBox => BoxPage(s),
+                pReport => ReportPage(s),
                 _ => SettingsPage(s),
               },
             ),
@@ -87,7 +100,7 @@ class _Menu extends StatelessWidget {
           child: ListView(children: [
             for (var i = 0; i < pages.length; i++)
               Padding(
-                padding: const EdgeInsets.only(bottom: 6),
+                padding: const EdgeInsets.only(bottom: 4),
                 child: Tooltip(
                   message: wide ? '' : pages[i].$1,
                   child: Material(
@@ -96,7 +109,7 @@ class _Menu extends StatelessWidget {
                     child: InkWell(
                       onTap: () => onGo(i),
                       child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 14),
+                        padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 12.5),
                         child: Row(children: [
                           Expanded(
                             flex: wide ? 0 : 1,
@@ -107,7 +120,7 @@ class _Menu extends StatelessWidget {
                             Expanded(
                                 child: Text(pages[i].$1,
                                     style: ts(15, page == i ? Colors.white : c.ink, FontWeight.w700, 1.2))),
-                            if (i == 3 && boxCount > 0)
+                            if (i == pBox && boxCount > 0)
                               Text('$boxCount',
                                   style: ts(13, page == i ? Colors.white : c.em, FontWeight.w800)),
                           ],

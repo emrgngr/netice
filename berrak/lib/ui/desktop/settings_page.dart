@@ -112,7 +112,8 @@ class _SettingsPageState extends State<SettingsPage> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             title(Icons.verified_user_rounded, 'Neye dokunmaz?'),
             for (final t in const [
-              'Windows, program dosyaları ve kayıt defteri',
+              'Windows ve program dosyaları',
+              'Kayıt defteri (yalnız siz bir başlangıç programını açıp kapatınca tek işaret yazılır)',
               'Şifreler, tarayıcı geçmişi ve açık oturumlar',
               'Yalnız bulutta duran dosyalar',
               'Taramadan sonra değişmiş dosyalar',

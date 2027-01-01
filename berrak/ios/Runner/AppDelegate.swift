@@ -28,6 +28,17 @@ import UniformTypeIdentifiers
           "total": Int64(v?.volumeTotalCapacity ?? 0),
           "free": v?.volumeAvailableCapacityForImportantUsage ?? 0,
         ])
+      case "durum":
+        UIDevice.current.isBatteryMonitoringEnabled = true
+        let d = UIDevice.current
+        var m: [String: Any] = [
+          "model": d.model, "system": "\(d.systemName) \(d.systemVersion)",
+          "charging": d.batteryState == .charging || d.batteryState == .full,
+          "ram": Int64(ProcessInfo.processInfo.physicalMemory),
+          "up": Int64(ProcessInfo.processInfo.systemUptime * 1000),
+        ]
+        if d.batteryLevel >= 0 { m["battery"] = Int((d.batteryLevel * 100).rounded()) }
+        result(m)
       case "belgeSec":
         documents.pick(result)
       case "belgeSil":

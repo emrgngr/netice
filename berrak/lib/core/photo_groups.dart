@@ -7,7 +7,51 @@ import 'package:image/image.dart' as img;
 /// Düz renkli görüntünün izi ayırt edici olmadığından null döner.
 int? photoHash(Uint8List thumb) {
   final d = img.decodeImage(thumb);
-  if (d == null) return null;
+  return d == null ? null : _hash(d);
+}
+
+/// Küçük resimden iz ve netlik birlikte çıkar (resim bir kez açılır).
+({int? hash, bool blurry}) photoLook(Uint8List thumb) {
+  final d = img.decodeImage(thumb);
+  return d == null ? (hash: null, blurry: false) : (hash: _hash(d), blurry: _blurry(d));
+}
+
+/// Belirgin biçimde bulanık mı? Kenar gücü (Laplace) fotoğrafın kendi
+/// karşıtlığına oranlanır; böylece loş ama net fotoğraf bulanık sayılmaz.
+/// Düz renkli görüntü için karar verilmez.
+bool _blurry(img.Image d) {
+  final w = d.width, h = d.height;
+  if (w < 32 || h < 32) return false;
+  final l = Float64List(w * h);
+  var i = 0;
+  for (final p in d) {
+    l[i++] = p.luminance.toDouble();
+  }
+  double spread(Iterable<double> v) {
+    var n = 0, a = 0.0, b = 0.0;
+    for (final x in v) {
+      n++;
+      a += x;
+      b += x * x;
+    }
+    return b / n - (a / n) * (a / n);
+  }
+
+  final all = spread(l);
+  if (all < 60) return false;
+  Iterable<double> edges() sync* {
+    for (var y = 1; y < h - 1; y++) {
+      for (var x = 1; x < w - 1; x++) {
+        final k = y * w + x;
+        yield 4 * l[k] - l[k - 1] - l[k + 1] - l[k - w] - l[k + w];
+      }
+    }
+  }
+
+  return spread(edges()) / all < .02;
+}
+
+int? _hash(img.Image d) {
   final s = img.copyResize(d, width: 9, height: 8, interpolation: img.Interpolation.average);
   var h = 0, lo = 1e9, hi = -1.0;
   for (var y = 0; y < 8; y++) {

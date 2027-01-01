@@ -13,6 +13,8 @@ import '../../core/phone_library.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'phone_lists.dart';
+import 'phone_swipe.dart';
+import 'phone_tools.dart';
 
 class PhoneHome extends StatefulWidget {
   final Store store;
@@ -72,19 +74,16 @@ class _PhoneHomeState extends State<PhoneHome> {
     }
   }
 
-  Future<void> _open(Widget page) async {
+  /// Silme yapabilen bir sayfayı açar; dönünce sonuçları ve geçmişi günceller.
+  Future<void> _open(String title, Widget page) async {
     final gone = await Navigator.push<Map<String, int>>(context, MaterialPageRoute(builder: (_) => page));
     if (gone == null || gone.isEmpty || !mounted) return;
-    final s = scan!;
-    bool keep(Shot x) => !gone.containsKey(x.id);
-    setState(() => scan = PhoneScan(s.photos - gone.length, [
-          for (final g in s.similar)
-            if (g.where(keep).length > 1) g.where(keep).toList()
-        ], s.screenshots.where(keep).toList(), s.videos.where(keep).toList()));
-    widget.store.add(HistoryItem(DateTime.now(), 'temizlik', 'Fotoğraf ve videolar',
-        gone.values.fold(0, (a, b) => a + b), gone.length));
+    setState(() => scan = scan?.without(gone.keys.toSet()));
+    widget.store.add(HistoryItem(DateTime.now(), 'temizlik', title, gone.values.fold(0, (a, b) => a + b), gone.length));
     await _disk();
   }
+
+  void _show(Widget page) => Navigator.push<void>(context, MaterialPageRoute(builder: (_) => page));
 
   Future<void> _docs() async {
     if (_picking) return;
@@ -109,7 +108,6 @@ class _PhoneHomeState extends State<PhoneHome> {
   Widget build(BuildContext context) {
     final c = C.of(context);
     final s = scan;
-    int sum(Iterable<Shot> l) => l.fold(0, (a, b) => a + b.size);
     final month = widget.store.freedSince(DateTime(DateTime.now().year, DateTime.now().month));
     return Scaffold(
       bottomNavigationBar: const SafeArea(top: false, child: AdSlot.banner(AdPage.home)),
@@ -186,27 +184,57 @@ class _PhoneHomeState extends State<PhoneHome> {
                   ]),
                 ),
               ),
+            if (s != null) _map(c, s),
+            _head(c, 'Fotoğraf ve videolar'),
+            _swipe(c, s),
+            const SizedBox(height: 12),
             CardGrid(minWidth: 150, maxColumns: 3, gap: 12, children: [
-              _card(c, 'foto', Icons.photo_library_rounded, 'Benzer fotoğraflar',
-                  s == null ? 'Seri çekimler ve kopyalar' : '${count(s.similar.length)} grup',
-                  s == null ? null : sum(s.similar.expand((g) => g.skip(1))),
-                  s == null || s.similar.isEmpty ? null : () => _open(SimilarPage(s.similar, lib))),
-              _card(c, 'film', Icons.movie_rounded, 'Büyük videolar',
-                  s == null ? '30 MB\'tan büyükler' : '${count(s.videos.length)} video', s == null ? null : sum(s.videos),
-                  s == null || s.videos.isEmpty
-                      ? null
-                      : () => _open(ShotListPage('Büyük videolar', 'En büyükler üstte', s.videos, lib))),
-              _card(c, 'ekran', Icons.screenshot_rounded, 'Ekran görüntüleri',
-                  s == null ? 'Unutulanlar' : '${count(s.screenshots.length)} görüntü',
-                  s == null ? null : sum(s.screenshots),
-                  s == null || s.screenshots.isEmpty
-                      ? null
-                      : () => _open(ShotListPage('Ekran görüntüleri', 'En eskiler üstte', s.screenshots, lib))),
+              _shots(c, 'ayni', Icons.copy_rounded, 'Aynı fotoğraflar', 'Birebir kopyalar', s, s?.same.expand((g) => g.skip(1)),
+                  s == null ? '' : '${count(s.same.length)} grup', () => SimilarPage(s!.same, lib, exact: true)),
+              _shots(c, 'foto', Icons.photo_library_rounded, 'Benzer fotoğraflar', 'Seri çekimler', s, s?.similar.expand((g) => g.skip(1)),
+                  s == null ? '' : '${count(s.similar.length)} grup', () => SimilarPage(s!.similar, lib)),
+              _shots(c, 'bulanik', Icons.blur_on_rounded, 'Bulanık fotoğraflar', 'Net çıkmamış olanlar', s, s?.blurry,
+                  s == null ? '' : '${count(s.blurry.length)} fotoğraf',
+                  () => ShotListPage('Bulanık fotoğraflar', 'Kararı siz verin', s!.blurry, lib,
+                      note: 'Berrak yanılabilir. Büyük görmek için fotoğrafa basılı tutun.')),
+              _shots(c, 'film', Icons.movie_rounded, 'Büyük videolar', '30 MB\'tan büyükler', s, s?.videos,
+                  s == null ? '' : '${count(s.videos.length)} video',
+                  () => ShotListPage('Büyük videolar', 'En büyükler üstte', s!.videos, lib)),
+              _shots(c, 'ekran', Icons.screenshot_rounded, 'Ekran görüntüleri', 'Unutulanlar', s, s?.screenshots,
+                  s == null ? '' : '${count(s.screenshots.length)} görüntü',
+                  () => ShotListPage('Ekran görüntüleri', 'En eskiler üstte', s!.screenshots, lib)),
+              _shots(c, 'video', Icons.videocam_rounded, 'Ekran kayıtları', 'Ekranı çektiğiniz videolar', s, s?.records,
+                  s == null ? '' : '${count(s.records.length)} kayıt',
+                  () => ShotListPage('Ekran kayıtları', 'En büyükler üstte', s!.records, lib)),
+              if (_android)
+                _shots(c, 'sohbet', Icons.forum_rounded, 'WhatsApp medyası', 'Gelen fotoğraf ve videolar', s, s?.chat,
+                    s == null ? '' : '${count(s.chat.length)} öğe',
+                    () => ShotListPage('WhatsApp medyası', 'En büyükler üstte', s!.chat, lib,
+                        note: 'Silinen fotoğraf ve videolar WhatsApp sohbetinde de açılmaz.')),
+            ]),
+            _head(c, 'Dosya ve uygulamalar'),
+            CardGrid(minWidth: 150, maxColumns: 3, gap: 12, children: [
               _card(c, 'dosya', Icons.folder_open_rounded, 'Belgeler',
                   'PDF, Word, ses, arşiv. Seçin, en büyükler üstte dizilsin.', null, _docs),
-              if (Platform.isAndroid || widget.library != null)
-                _card(c, 'cihaz', Icons.storage_rounded, 'Uygulama önbellekleri',
+              if (_android) ...[
+                _card(c, 'uygulama', Icons.apps_rounded, 'Uygulamalar', 'Yer kaplayanları ve açmadıklarınızı bulun, kaldırın.', null,
+                    () async {
+                  final gone = await Navigator.push<Map<String, int>>(context, MaterialPageRoute(builder: (_) => AppsPage(lib)));
+                  if (gone == null || gone.isEmpty || !mounted) return;
+                  widget.store.add(HistoryItem(DateTime.now(), 'temizlik', 'Kaldırılan uygulamalar',
+                      gone.values.fold(0, (a, b) => a + b), gone.length));
+                  await _disk();
+                }),
+                _card(c, 'onbellek', Icons.cached_rounded, 'Önbellekler',
                     'Bunları yalnız Android silebilir. Depolama ayarını açar.', null, lib.openStorage),
+              ],
+            ]),
+            _head(c, 'Telefonunuz'),
+            CardGrid(minWidth: 150, maxColumns: 3, gap: 12, children: [
+              _card(c, 'durum', Icons.monitor_heart_rounded, 'Telefon durumu', 'Pil, sıcaklık, bellek ve öneriler.', null,
+                  () => _show(StatusPage(lib, disk))),
+              _card(c, 'rapor', Icons.history_rounded, 'Geçmiş', month > 0 ? 'Bu ay ${bytes(month)} yer açtınız.' : 'Ne zaman, ne kadar yer açtınız?', null,
+                  () => _show(PhoneHistoryPage(widget.store))),
             ]),
             const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 16)),
             const SizedBox(height: 16),
@@ -226,6 +254,85 @@ class _PhoneHomeState extends State<PhoneHome> {
           ]),
         ),
       ),
+    );
+  }
+
+  bool get _android => Platform.isAndroid || widget.library != null;
+
+  Widget _head(C c, String t) =>
+      Padding(padding: const EdgeInsets.fromLTRB(2, 24, 2, 12), child: Text(t, style: ts(18, c.ink, FontWeight.w800)));
+
+  /// Tarama yapılmadıysa karta dokunmak taramayı başlatır.
+  Widget _shots(C c, String art, IconData icon, String title, String text, PhoneScan? s, Iterable<Shot>? list, String found,
+          Widget Function() page) =>
+      _card(c, art, icon, title, s == null ? text : found, list?.fold<int>(0, (a, b) => a + b.size),
+          busy ? null : s == null ? _scan : list!.isEmpty ? null : () => _open(title, page()));
+
+  Widget _swipe(C c, PhoneScan? s) => Panel(
+        padding: const EdgeInsets.all(16),
+        onTap: busy
+            ? null
+            : s == null
+                ? _scan
+                : s.all.isEmpty
+                    ? null
+                    : () => _open('Kaydırarak ayıklananlar', SwipeStart(s.all, lib)),
+        child: Row(children: [
+          const Art('kaydir', Icons.swipe_rounded, size: 88),
+          const SizedBox(width: 15),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Kaydırarak ayıkla', style: ts(17, c.ink, FontWeight.w800, 1.25)),
+              const SizedBox(height: 4),
+              Text('Fotoğraflarınıza tek tek bakın: sağa kaydırın kalsın, sola kaydırın silinsin.', style: ts(13.5, c.sub, FontWeight.w500, 1.35)),
+            ]),
+          ),
+          Icon(Icons.arrow_forward_rounded, color: c.em),
+        ]),
+      );
+
+  /// Depolamayı neyin doldurduğu.
+  Widget _map(C c, PhoneScan s) {
+    final d = disk;
+    if (d == null) return const SizedBox();
+    final other = d.used - s.photoBytes - s.videoBytes;
+    final parts = [
+      ('Fotoğraflar', s.photoBytes, const Color(0xFF10B981)),
+      ('Videolar', s.videoBytes, const Color(0xFFE0A93B)),
+      ('Uygulama ve diğer', other < 0 ? 0 : other, const Color(0xFF3B6FB6)),
+      ('Boş', d.free, c.dark ? const Color(0xFF35564A) : const Color(0xFFD9D3C2)),
+    ];
+    return Panel(
+      padding: const EdgeInsets.all(18),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(s.hint == 0 ? 'Gözden geçirilecek bir şey yok' : '${bytes(s.hint)} gözden geçirilebilir', style: ts(19, c.ink, FontWeight.w800, 1.25)),
+        const SizedBox(height: 3),
+        Text('${count(s.photos)} fotoğrafa bakıldı. Neyin gideceğine siz karar verirsiniz.', style: ts(13.5, c.sub)),
+        const SizedBox(height: 14),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(9),
+          child: SizedBox(
+            height: 18,
+            child: Row(children: [
+              for (final (i, p) in parts.indexed)
+                if (p.$2 > 0)
+                  Expanded(
+                      flex: (p.$2 / d.total * 1000).round().clamp(8, 1000),
+                      child: Container(margin: EdgeInsets.only(left: i == 0 ? 0 : 2), color: p.$3)),
+            ]),
+          ),
+        ),
+        const SizedBox(height: 13),
+        Wrap(spacing: 18, runSpacing: 9, children: [
+          for (final p in parts)
+            Row(mainAxisSize: MainAxisSize.min, children: [
+              Container(width: 11, height: 11, decoration: BoxDecoration(color: p.$3, borderRadius: BorderRadius.circular(4))),
+              const SizedBox(width: 7),
+              Text('${p.$1} ', style: ts(13, c.sub, FontWeight.w600)),
+              Text(bytes(p.$2), style: ts(13, c.ink, FontWeight.w800)),
+            ]),
+        ]),
+      ]),
     );
   }
 

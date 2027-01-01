@@ -16,6 +16,7 @@ class Shot {
   final int size, width, height, seconds;
   final Future<Uint8List?> Function(int px) thumb;
   const Shot(this.id, this.at, this.size, this.width, this.height, this.thumb, {this.seconds = 0});
+  bool get video => seconds > 0;
 }
 
 /// Telefonun dosya penceresinden seçilen belge.
@@ -44,11 +45,80 @@ List<Doc> mergeDocs(List<Doc> a, List<Doc> b) =>
     {for (final d in a) d.id: d, for (final d in b) d.id: d}.values.toList()
       ..sort((x, y) => y.size != x.size ? y.size.compareTo(x.size) : x.name.compareTo(y.name));
 
+/// Tarama sonucu. [all] kaydırarak ayıklamanın kaynağıdır (en yeni önce).
 class PhoneScan {
-  final int photos;
-  final List<List<Shot>> similar;
-  final List<Shot> screenshots, videos;
-  const PhoneScan(this.photos, this.similar, this.screenshots, this.videos);
+  final int photos, photoBytes, videoBytes;
+  final List<List<Shot>> similar, same;
+  final List<Shot> screenshots, videos, blurry, chat, records, all;
+  const PhoneScan(this.photos, this.similar, this.screenshots, this.videos,
+      {this.photoBytes = 0, this.videoBytes = 0, this.same = const [], this.blurry = const [],
+      this.chat = const [], this.records = const [], this.all = const []});
+
+  /// Silinenler çıkarılmış hâli; tek kalan grup listeden düşer.
+  PhoneScan without(Set<String> gone) {
+    List<Shot> k(List<Shot> l) => [for (final s in l) if (!gone.contains(s.id)) s];
+    List<List<Shot>> g(List<List<Shot>> l) => [for (final x in l) if (k(x).length > 1) k(x)];
+    int size(bool video) => all.where((s) => gone.contains(s.id) && s.video == video).fold(0, (a, s) => a + s.size);
+    return PhoneScan(photos - all.where((s) => gone.contains(s.id) && !s.video).length, g(similar), k(screenshots), k(videos),
+        photoBytes: photoBytes - size(false), videoBytes: videoBytes - size(true), same: g(same),
+        blurry: k(blurry), chat: k(chat), records: k(records), all: k(all));
+  }
+
+  /// Silinmesi önerilebilecekler (her dosya bir kez sayılır).
+  int get hint {
+    final m = <String, int>{
+      for (final g in [...same, ...similar]) for (final s in g.skip(1)) s.id: s.size,
+      for (final s in [...blurry, ...screenshots, ...records, ...videos]) s.id: s.size,
+    };
+    return m.values.fold(0, (a, b) => a + b);
+  }
+}
+
+/// Telefonda yüklü uygulama. Boyut ve son kullanım, izin verilmediyse boştur.
+class PhoneApp {
+  final String id, name;
+  final int size;
+  final DateTime installed;
+  final DateTime? used;
+  final Uint8List? icon;
+  const PhoneApp(this.id, this.name, this.size, this.installed, {this.used, this.icon});
+
+  PhoneApp.from(Map<dynamic, dynamic> m)
+      : id = m['id'] as String,
+        name = m['name'] as String,
+        size = m['size'] as int? ?? 0,
+        installed = DateTime.fromMillisecondsSinceEpoch(m['installed'] as int? ?? 0),
+        used = (m['used'] as int? ?? 0) == 0 ? null : DateTime.fromMillisecondsSinceEpoch(m['used'] as int),
+        icon = m['icon'] as Uint8List?;
+}
+
+class PhoneApps {
+  final List<PhoneApp> list;
+
+  /// "Kullanım erişimi" verildi mi? Verilmediyse yalnız kurulum dosyasının boyutu bilinir.
+  final bool access;
+  const PhoneApps(this.list, this.access);
+}
+
+/// Telefonun ölçülen durumu. Bilinmeyen değer null kalır, uydurulmaz.
+class PhoneStatus {
+  final String model, system;
+  final int? battery, ram, ramFree;
+  final double? heat;
+  final bool charging;
+  final Duration up;
+  const PhoneStatus(this.model, this.system, this.up,
+      {this.battery, this.heat, this.charging = false, this.ram, this.ramFree});
+
+  PhoneStatus.from(Map<dynamic, dynamic> m)
+      : model = m['model'] as String? ?? '',
+        system = m['system'] as String? ?? '',
+        battery = m['battery'] as int?,
+        heat = (m['heat'] as num?)?.toDouble(),
+        charging = m['charging'] as bool? ?? false,
+        ram = m['ram'] as int?,
+        ramFree = m['ramFree'] as int?,
+        up = Duration(milliseconds: m['up'] as int? ?? 0);
 }
 
 abstract class PhoneLibrary {
@@ -67,6 +137,13 @@ abstract class PhoneLibrary {
   /// Belgeleri kalıcı siler (telefonda belgeler için çöp kutusu yoktur);
   /// gerçekten silinenleri döner.
   Future<List<String>> removeDocs(List<String> ids);
+  Future<PhoneApps> apps();
+
+  /// Telefonun kendi kaldırma penceresini açar; kaldırıldıysa true.
+  Future<bool> uninstall(String id);
+  Future<void> appDetails(String id);
+  Future<void> openUsageAccess();
+  Future<PhoneStatus?> status();
   Future<void> openSettings();
   Future<void> openStorage();
 }
@@ -108,8 +185,8 @@ class RealPhoneLibrary implements PhoneLibrary {
     final total = await roots.first.assetCountAsync;
     final prints = <PhotoPrint>[];
     final shots = <String, Shot>{};
-    final screens = <Shot>[], videos = <Shot>[];
-    var done = 0, photos = 0;
+    final screens = <Shot>[], videos = <Shot>[], blurry = <Shot>[], chat = <Shot>[], records = <Shot>[], every = <Shot>[];
+    var done = 0, photos = 0, photoBytes = 0, videoBytes = 0;
     for (var page = 0; page * 60 < total && !stopped(); page++) {
       final list = await roots.first.getAssetListPaged(page: page, size: 60);
       if (list.isEmpty) break;
@@ -129,30 +206,50 @@ class RealPhoneLibrary implements PhoneLibrary {
                 ? e.thumbnailDataWithOption(ThumbnailOption(size: _fit(e, px)))
                 : e.thumbnailDataWithSize(ThumbnailSize.square(px)), seconds: e.duration);
         shots[e.id] = shot;
+        if (e.type == AssetType.video || e.type == AssetType.image) every.add(shot);
+        if (_isChat(e)) chat.add(shot);
         if (e.type == AssetType.video) {
+          videoBytes += size;
+          if (_isRecord(e)) records.add(shot);
           if (size >= 30 << 20) videos.add(shot);
         } else if (e.type == AssetType.image) {
           photos++;
+          photoBytes += size;
           if (_isScreenshot(e)) {
             screens.add(shot);
           } else {
-            final t = await e.thumbnailDataWithSize(const ThumbnailSize.square(72), quality: 80);
+            final t = await e.thumbnailDataWithSize(const ThumbnailSize.square(160), quality: 85);
             if (t != null) thumbs.add((e, t));
           }
         }
       }
       final data = [for (final t in thumbs) t.$2];
-      final hashes = await compute(_hashAll, data);
+      final looks = await compute(_lookAll, data);
       for (var i = 0; i < thumbs.length; i++) {
-        final e = thumbs[i].$1, h = hashes[i];
+        final e = thumbs[i].$1, h = looks[i].hash;
+        if (looks[i].blurry) blurry.add(shots[e.id]!);
         if (h != null) prints.add(PhotoPrint(e.id, h, e.createDateTime, e.width * e.height));
       }
       progress(done, total);
     }
-    final groups = await compute(groupSimilar, prints);
+    // Birebir kopyalar önce ayrılır; benzerlerde her kopya kümesinden yalnız biri görünür.
+    final copies = <String, List<PhotoPrint>>{};
+    for (final p in prints) {
+      final s = shots[p.id]!.size;
+      copies.putIfAbsent(s == 0 ? p.id : '${p.hash}/$s/${p.pixels}', () => []).add(p);
+    }
+    for (final g in copies.values) {
+      g.sort((a, b) => a.at.compareTo(b.at)); // ilk çekilen kalır
+    }
+    final groups = await compute(groupSimilar, [for (final g in copies.values) g.first]);
+    chat.sort((a, b) => b.size.compareTo(a.size));
+    records.sort((a, b) => b.size.compareTo(a.size));
+    every.sort((a, b) => b.at.compareTo(a.at));
     videos.sort((a, b) => b.size.compareTo(a.size));
     screens.sort((a, b) => a.at.compareTo(b.at)); // en eskiler üstte
-    return PhoneScan(photos, [for (final g in groups) [for (final p in g) shots[p.id]!]], screens, videos);
+    return PhoneScan(photos, [for (final g in groups) [for (final p in g) shots[p.id]!]], screens, videos,
+        photoBytes: photoBytes, videoBytes: videoBytes, blurry: blurry, chat: chat, records: records, all: every,
+        same: [for (final g in copies.values) if (g.length > 1) [for (final p in g) shots[p.id]!]]);
   }
 
   /// Büyük gösterimde fotoğrafın en boy oranı korunur.
@@ -162,7 +259,14 @@ class RealPhoneLibrary implements PhoneLibrary {
     return w > h ? ThumbnailSize(px, px * h ~/ w) : ThumbnailSize(px * w ~/ h, px);
   }
 
-  static List<int?> _hashAll(List<Uint8List> l) => [for (final t in l) photoHash(t)];
+  static List<({int? hash, bool blurry})> _lookAll(List<Uint8List> l) => [for (final t in l) photoLook(t)];
+
+  /// WhatsApp klasöründen gelenler (yalnız Android klasör adını bildirir).
+  static bool _isChat(AssetEntity e) => (e.relativePath ?? '').toLowerCase().contains('whatsapp');
+
+  static bool _isRecord(AssetEntity e) =>
+      RegExp('screen.?record|ekran.?kayd|rpreplay|screenrecorder', caseSensitive: false)
+          .hasMatch('${e.relativePath} ${e.title}');
 
   /// iPhone ekran görüntüsünü bir bayrakla işaretler (subtype bit 4);
   /// Android'de klasör ya da dosya adından anlaşılır.
@@ -187,6 +291,27 @@ class RealPhoneLibrary implements PhoneLibrary {
   @override
   Future<List<String>> removeDocs(List<String> ids) async =>
       await _ch.invokeListMethod<String>('belgeSil', ids) ?? const [];
+
+  @override
+  Future<PhoneApps> apps() async {
+    final m = await _ch.invokeMapMethod<String, dynamic>('uygulamalar') ?? const {};
+    final l = [for (final a in m['list'] as List<dynamic>? ?? const []) PhoneApp.from(a as Map<dynamic, dynamic>)]
+      ..sort((a, b) => b.size.compareTo(a.size));
+    return PhoneApps(l, m['access'] as bool? ?? false);
+  }
+
+  @override
+  Future<bool> uninstall(String id) async => await _ch.invokeMethod<bool>('kaldir', id) ?? false;
+  @override
+  Future<void> appDetails(String id) => _ch.invokeMethod('uygulamaBilgisi', id);
+  @override
+  Future<void> openUsageAccess() => _ch.invokeMethod('kullanimIzni');
+
+  @override
+  Future<PhoneStatus?> status() async {
+    final m = await _ch.invokeMapMethod<String, dynamic>('durum');
+    return m == null ? null : PhoneStatus.from(m);
+  }
 
   @override
   Future<void> openSettings() => PhotoManager.openSetting();

@@ -151,7 +151,12 @@ jobs:
           cp -R "build/macos/Build/Products/Release/Netice Berrak.app" build/dmg/
           ln -s /Applications build/dmg/Uygulamalar
           codesign --force --deep --sign - "build/dmg/Netice Berrak.app"
-          hdiutil create -volname "Netice Berrak" -srcfolder build/dmg -ov -format UDZO build/Netice-Berrak-Mac.dmg
+          # Koşucuda Spotlight klasörü tutunca "Resource busy" gelebilir; kısa bekleyip yeniden denenir.
+          for i in 1 2 3 4 5; do
+            hdiutil create -volname "Netice Berrak" -srcfolder build/dmg -ov -format UDZO build/Netice-Berrak-Mac.dmg && break
+            sleep $((i * 5))
+          done
+          test -s build/Netice-Berrak-Mac.dmg
       - uses: actions/upload-artifact@v5
         with:
           name: mac
