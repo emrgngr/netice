@@ -22,7 +22,7 @@ class HomePage extends StatelessWidget {
     final month = s.store.freedSince(DateTime(now.year, now.month));
     final f = s.files;
     final waste = f?.duplicates.fold(0, (a, b) => a + b.waste) ?? 0;
-    return PageBody(bar: const AdSlot.banner(AdPage.home), children: [
+    return PageBody(children: [
       Hero2(
         child: LayoutBuilder(builder: (_, b) {
           final big = b.maxWidth > 760;

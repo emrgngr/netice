@@ -489,13 +489,6 @@ globalThis.ReklamAlanlari = {
    "aciklama": "Ana sayfada temizlik kartlarının altında büyük kart. Telefonda ve bilgisayarda görünür."
   },
   {
-   "id": "ana_sayfa/serit",
-   "sayfa": "ana_sayfa",
-   "bicim": "serit",
-   "ad": "Ana sayfa · şerit",
-   "aciklama": "Ana sayfanın en altında duran ince bant. Telefonda ve bilgisayarda görünür."
-  },
-  {
    "id": "onbellek/kart",
    "sayfa": "onbellek",
    "bicim": "kart",

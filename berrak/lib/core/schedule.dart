@@ -3,6 +3,8 @@ import 'dart:io';
 
 import 'package:path/path.dart' as p;
 
+import 'native.dart';
+
 /// Zamanlanmış bakım: günü gelince program açılır ve genel bakımı çalıştırır.
 /// Hiçbir şey kendiliğinden silinmez. Windows Görev Zamanlayıcı ve Mac'in
 /// kullanıcı görevi kullanılır; yönetici izni gerekmez.
@@ -38,6 +40,10 @@ class Schedule {
   /// Görevi kurar ya da kaldırır; olduysa true.
   static Future<bool> set(String every, {String? exe, String name = task}) async {
     exe ??= Platform.resolvedExecutable;
+    if (Native.packaged) {
+      // Mağaza sürümünün klasörü her güncellemede değişir; kısayol adı sabittir.
+      exe = p.join(Platform.environment['LOCALAPPDATA']!, 'Microsoft', 'WindowsApps', 'netice-berrak.exe');
+    }
     try {
       if (Platform.isWindows) {
         if (every.isEmpty) {

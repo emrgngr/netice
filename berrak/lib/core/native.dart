@@ -148,6 +148,10 @@ class Native {
     }
   }
 
+  /// Microsoft Store sürümü mü? Mağaza paketinin kayıt defteri yazıları Windows'a
+  /// yansımaz; bu yüzden başlangıç ve kaldırma işleri Windows ayarında yapılır.
+  static bool packaged = Platform.isWindows && Platform.resolvedExecutable.contains(r'\WindowsApps\');
+
   static Future<void> windowsSettings(String page) async {
     if (Platform.isWindows) await Process.start('explorer.exe', ['ms-settings:$page']);
   }

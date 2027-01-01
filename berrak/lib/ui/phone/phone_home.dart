@@ -112,7 +112,6 @@ class _PhoneHomeState extends State<PhoneHome> {
     final s = scan;
     final month = widget.store.freedSince(DateTime(DateTime.now().year, DateTime.now().month));
     return Scaffold(
-      bottomNavigationBar: const SafeArea(top: false, child: AdSlot.banner(AdPage.home)),
       body: AnnotatedRegion<SystemUiOverlayStyle>(
         value: c.dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
         child: SafeArea(
