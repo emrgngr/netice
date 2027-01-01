@@ -10,7 +10,7 @@ import 'package:berrak/ui/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../onizleme_test.dart' show FakeLibrary, desktop, fonts, out, shoot, show;
+import '../onizleme_test.dart' show FakeLibrary, desktop, fonts, out, reach, shoot, show;
 
 final points = <String, List<double>>{};
 
@@ -39,8 +39,10 @@ void main() {
     await shoot(t, 'pc_ana');
     point(t, 'tara', find.byType(GoldButton));
     point(t, 'halka', find.byType(DiskRing));
-    for (final (i, x) in ['onbellek', 'dosyalar', 'kutu', 'rapor', 'ayarlar'].indexed) {
-      point(t, 'menu_$x', menu(pages[i + 1].$1));
+    for (final e in const {
+      'onbellek': 'Önbellek temizliği', 'dosyalar': 'Dosyalarım', 'kutu': 'Geri getirme kutusu', 'rapor': 'Raporlar', 'ayarlar': 'Ayarlar'
+    }.entries) {
+      point(t, 'menu_${e.key}', menu(e.value));
     }
     await tap(t, menu('Önbellek temizliği'));
     await shoot(t, 'pc_onbellek');
@@ -93,8 +95,9 @@ void main() {
     point(t, 't_tara', find.byType(GoldButton));
     await tap(t, find.byType(GoldButton));
     await shoot(t, 'tel_sonuc');
+    await reach(t, 'Benzer fotoğraflar');
+    await shoot(t, 'tel_kartlar');
     point(t, 't_benzer', find.text('Benzer fotoğraflar'));
-    point(t, 't_video', find.text('Büyük videolar'));
     await tap(t, find.text('Benzer fotoğraflar'));
     await shoot(t, 'tel_benzer');
     point(t, 't_oneri', find.text('Öneriler dışındakileri seç'));
@@ -103,6 +106,8 @@ void main() {
     point(t, 't_sil', button('Sil'));
     await tap(t, find.byTooltip('Geri'));
     await t.pump(const Duration(seconds: 1));
+    await reach(t, 'Büyük videolar');
+    point(t, 't_video', find.text('Büyük videolar'));
     await tap(t, find.text('Büyük videolar'));
     await t.pump(const Duration(seconds: 1));
     await shoot(t, 'tel_video');
