@@ -119,8 +119,8 @@ void main() {
     await shoot(t, 'pc_bakim_acik');
     await tap(t, menu('Ana sayfa'));
     await shoot(t, 'pc_sonuc');
-    final scroll = t.state<ScrollableState>(find.byType(Scrollable).first).position;
-    scroll.jumpTo(480.0.clamp(0, scroll.maxScrollExtent));
+    final scroll = Scrollable.of(t.element(find.text('Yer açma önerileri'))).position;
+    scroll.jumpTo(560.0.clamp(0, scroll.maxScrollExtent));
     await t.pump();
     await shoot(t, 'pc_oneri');
     point(t, 'oneri', find.text('Yer açma önerileri'));
