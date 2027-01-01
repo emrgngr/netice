@@ -2,6 +2,150 @@
  "surum": 1,
  "kampanyalar": [
   {
+   "id": "ommyd5moq5dy",
+   "ad": "Netice Sınav_ Hedefine Ulaş-3",
+   "tanitilan": "sinav",
+   "tur": "gorsel",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "dugme": "",
+   "kod": "",
+   "baslangic": "",
+   "bitis": "",
+   "dil": "tr",
+   "diller": [],
+   "sure": 4,
+   "gecis": "kaydir",
+   "ortakGecis": false,
+   "ses": "sessiz",
+   "tekrar": true,
+   "zemin": "#000000",
+   "gunler": [],
+   "saat": null,
+   "gunlukSinir": 0,
+   "oncelik": "normal",
+   "cihaz": "hepsi",
+   "geriSayim": false,
+   "aktif": true,
+   "hedefler": {
+    "sinav": [],
+    "netice": [
+     "ana_sayfa/kart",
+     "sinav/kart",
+     "siniflar/kart",
+     "ana_sayfa/serit"
+    ],
+    "kolluk": [
+     "konu/kart",
+     "sonuc/kart",
+     "profil/kart",
+     "hap/hap_kart"
+    ],
+    "berrak": [
+     "ana_sayfa/kart",
+     "onbellek/kart",
+     "rapor/kart",
+     "kutu/serit"
+    ],
+    "sepetmix": [
+     "vitrin",
+     "ana_ici",
+     "liste_arasi",
+     "urun_ici"
+    ],
+    "cook": [
+     "34",
+     "36",
+     "43",
+     "32"
+    ]
+   },
+   "asil": [
+    {
+     "yol": "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil0.jpg",
+     "en": 2172,
+     "boy": 724,
+     "boyut": 348315
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil1.jpg",
+     "en": 1672,
+     "boy": 941,
+     "boyut": 393476
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil2.jpg",
+     "en": 1672,
+     "boy": 941,
+     "boyut": 370963
+    }
+   ],
+   "uyar": {
+    "16x9": {
+     "mod": "kirp"
+    }
+   },
+   "dosya": {
+    "16x9": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_16x9_0.jpg"
+    ],
+    "5x1": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_5x1_0.jpg"
+    ],
+    "4x1": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_4x1_0.jpg"
+    ],
+    "3x1": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_3x1_0.jpg"
+    ],
+    "12x5": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_12x5_0.jpg"
+    ],
+    "2x1": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_2x1_0.jpg"
+    ],
+    "5x4": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_5x4_0.jpg"
+    ],
+    "4x5": [
+     "reklam/site_merkez/ommyd5moq5dy_myd5pmwe_4x5_0.jpg"
+    ]
+   },
+   "poster": "",
+   "imza": {
+    "16x9": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil1.jpg\",\"kirp\"]]",
+    "5x1": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil0.jpg\",\"sigdir\"]]",
+    "4x1": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil0.jpg\",\"sigdir\"]]",
+    "3x1": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil0.jpg\",\"kirp\"]]",
+    "12x5": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil0.jpg\",\"sigdir\"]]",
+    "2x1": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil1.jpg\",\"kirp\"]]",
+    "5x4": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil1.jpg\",\"sigdir\"]]",
+    "4x5": "[[\"reklam/site_merkez/ommyd5moq5dy_myd5pmwe_asil1.jpg\",\"sigdir\"]]"
+   },
+   "cook": {},
+   "sonuc": {
+    "netice": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "kolluk": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "berrak": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "sepetmix": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "cook": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    }
+   }
+  },
+  {
    "id": "ommyd5g3wd2e",
    "ad": "Netice Sınav_ Hedefine Ulaş-3",
    "tanitilan": "sinav",
@@ -315,5 +459,5 @@
    }
   }
  ],
- "guncelleme": "2027-01-01T15:34:33.326Z"
+ "guncelleme": "2027-01-01T15:38:06.835Z"
 }
