@@ -2,6 +2,57 @@
  "surum": 1,
  "degisiklikler": [
   {
+   "id": "oto-2027-01-01-km-medeni",
+   "otomatik": true,
+   "tespit": "2027-01-01",
+   "kanun": "",
+   "baslik": "TMK (Medeni) değişti",
+   "kisa": "TMK (Medeni): m. 27 değişti.",
+   "ozet": "Türk Medeni Kanunu: m. 27 değişti. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk",
+    "sinav"
+   ],
+   "konular": [
+    "huk_medeni",
+    "hukuk_temel"
+   ],
+   "maddeler": [
+    {
+     "ad": "TMK (Medeni) m. 27",
+     "konu": "",
+     "eski": "(Değişik ikinci fıkra:14/11/2024-7532/12 md.) Adın değiştirildiği nüfus siciline kayıt ve Basın İlan Kurumunun ilan portalında ilan olunur. Bu ilanda; hükmü veren mahkeme, kararın verildiği tarih, dosyanın esas ve karar numarası ile adının değiştirilmesine karar verilen kişinin nüfusa kayıtlı olduğu yer, doğum tarihi, ana ve baba adı, önceki adı ve soyadı, mahkeme kararıyla verilen yeni adı ve soyadı yer alır.",
+     "yeni": "(Değişik ikinci fıkra:14/11/2024-7532/12 md.) Adın değiştirildiği nüfus siciline kayıt (…) olunur. (İptal ikinci cümle:Anayasa Mahkemesinin 25/12/2025 tarihli ve E.: 2025/120; K.: 2025/270 sayılı Kararı ile) (…)",
+     "kutuphane": "km_medeni",
+     "madde": "27",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2027-01-01-egt-yuksekogretim",
+   "otomatik": true,
+   "tespit": "2027-01-01",
+   "kanun": "",
+   "baslik": "Yükseköğretim Kanunu değişti",
+   "kisa": "Yükseköğretim Kanunu: ek m. 7 değişti.",
+   "ozet": "Yükseköğretim Kanunu: ek m. 7 değişti. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "netice"
+   ],
+   "konular": [],
+   "maddeler": [
+    {
+     "ad": "Yükseköğretim Kanunu ek m. 7",
+     "konu": "",
+     "eski": "(Ek:17/8/1983 - 2880/32 md.; Değişik:3/4/1991 - 3708/6 md.) Vakıflarca kurulacak yükseköğretim kurumları, bu Kanunun 56 ncı maddesinde yer alan mali kolaylıklardan, muafiyetlerden ve istisnalardan aynen istifade ederler ve bunlar emlak vergisinden muaf tutulurlar.",
+     "yeni": "(Ek:17/8/1983 - 2880/32 md.; Değişik:3/4/1991 - 3708/6 md.) Vakıflarca kurulacak yükseköğretim kurumları (13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanununun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamındaki muafiyet hükmü hariç), bu Kanunun 56 ncı maddesinde yer alan mali kolaylıklardan, muafiyetlerden ve istisnalardan aynen istifade ederler ve bunlar emlak vergisinden muaf tutulurlar."
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2547&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
    "id": "oto-2026-12-31-km-ktk",
    "otomatik": true,
    "tespit": "2026-12-31",
