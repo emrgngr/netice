@@ -11,7 +11,7 @@ import 'shell.dart';
 
 class HomePage extends StatelessWidget {
   final AppState s;
-  final ValueChanged<int> go;
+  final void Function(int page, [int tab]) go;
   const HomePage(this.s, this.go, {super.key});
 
   @override
@@ -69,13 +69,17 @@ class HomePage extends StatelessWidget {
                 s.advice.isEmpty ? null : 'Bakılmalı', () => go(pStatus)),
         ]),
       ],
+      if (s.checked != null && !s.checkBusy) _tips(c),
       const SectionTitle('Ne yapmak istersiniz?'),
       CardGrid(minWidth: 235, children: [
         _card(context, 'onbellek', Icons.auto_awesome, 'Önbelleği temizle',
             'Tarayıcı kopyaları ve geçici dosyalar. Kendiliğinden yeniden oluşur, silmek güvenlidir.',
             s.junk == null ? null : '${bytes(s.junkTotal)} bulundu', () => go(pJunk)),
+        _card(context, 'cerez', Icons.cookie_rounded, 'Çerezleri ayıkla',
+            'Sizi izleyen reklam çerezlerini silin, kullandığınız sitelerde oturumunuz açık kalsın.',
+            s.cookies == null ? null : '${count(s.cookies!.sites.length)} site', () => go(pCookies)),
         _card(context, 'dosya', Icons.folder_copy_rounded, 'Dosyalarıma bak',
-            'Birbirinin aynı dosyalar, büyük dosyalar, unutulan indirilenler ve boş klasörler.',
+            'Aynı dosyalar, büyük dosyalar, unutulan indirilenler, çöp belgeler ve boş klasörler.',
             f == null ? null : '${bytes(waste)} fazla kopya', () => go(pFiles)),
         _card(context, 'harita', Icons.dashboard_rounded, 'Disk haritası',
             'Yeri hangi klasörün doldurduğunu renkli haritada görün.', s.map == null ? null : '${bytes(s.map!.size)} haritada', () => go(pMap)),
@@ -107,6 +111,56 @@ class HomePage extends StatelessWidget {
       ],
     ]);
   }
+
+  /// Bulunanlara göre yer açma önerileri, en çok kazandıran üstte.
+  Widget _tips(C c) {
+    final l = s.spaceTips;
+    if (l.isEmpty) return const SizedBox();
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      const SectionTitle('Yer açma önerileri'),
+      Panel(
+        color: c.emSoft, padding: const EdgeInsets.all(20),
+        child: Row(children: [
+          const Art('oneri', Icons.lightbulb_rounded, size: 78),
+          const SizedBox(width: 18),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Gözden geçirebileceğiniz ${bytes(s.spaceTotal)} var', style: ts(19, c.ink, FontWeight.w800, 1.25)),
+              const SizedBox(height: 4),
+              Text('Hepsini kaldırmanız gerekmez. En çok yer kaplayandan başlayın, neyin gideceğine siz karar verin.', style: ts(14, c.ink)),
+            ]),
+          ),
+        ]),
+      ),
+      const SizedBox(height: 14),
+      CardGrid(minWidth: 330, maxColumns: 3, gap: 14, children: [
+        for (final t in l)
+          Panel(
+            padding: const EdgeInsets.all(18),
+            onTap: () => t.page == null ? Native.windowsSettings(t.settings!) : go(t.page!, t.tab),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              IconDisc(_tipIcons[t.id] ?? Icons.lightbulb_rounded, size: 46),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(t.title, style: ts(15.5, c.ink, FontWeight.w800, 1.3)),
+                  const SizedBox(height: 4),
+                  Text(t.text, style: ts(13.5, c.sub)),
+                  if (t.size > 0) ...[const SizedBox(height: 9), Pill('En çok ${bytes(t.size)}')],
+                ]),
+              ),
+              Icon(t.page == null ? Icons.open_in_new_rounded : Icons.arrow_forward_rounded, size: 19, color: c.em),
+            ]),
+          ),
+      ]),
+    ]);
+  }
+
+  static const _tipIcons = {
+    'onbellek': Icons.auto_awesome, 'kutu': Icons.delete_rounded, 'geri': Icons.settings_backup_restore_rounded,
+    'ayni': Icons.copy_rounded, 'buyuk': Icons.folder_zip_rounded, 'eski': Icons.download_rounded,
+    'cop': Icons.delete_sweep_rounded, 'program': Icons.apps_rounded, 'windows': Icons.system_update_alt_rounded,
+  };
 
   static String _headline(DiskInfo d) => d.ratio > .9
       ? 'Diskiniz dolmak üzere'

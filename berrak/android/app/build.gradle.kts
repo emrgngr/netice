@@ -68,3 +68,10 @@ kotlin {
 flutter {
     source = "../.."
 }
+
+// Video küçültme. Sürüm, video_player eklentisinin kullandığı media3 ile aynı olmalı.
+dependencies {
+    implementation("androidx.media3:media3-transformer:1.9.2")
+    implementation("androidx.media3:media3-effect:1.9.2")
+    implementation("androidx.media3:media3-common:1.9.2")
+}

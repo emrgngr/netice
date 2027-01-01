@@ -2,6 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:path/path.dart' as p;
+import 'package:path_provider/path_provider.dart';
 import 'package:photo_manager/photo_manager.dart';
 
 import 'native.dart';
@@ -121,6 +123,26 @@ class PhoneStatus {
         up = Duration(milliseconds: m['up'] as int? ?? 0);
 }
 
+/// Küçültülen videonun hedefi: kısa kenar ve saniyedeki veri.
+enum ShrinkTo {
+  hd(720, 2500000, '720p', 'En çok yer açar'),
+  fullHd(1080, 5000000, '1080p', 'Görüntü daha net kalır');
+
+  final int side, bitrate;
+  final String label, note;
+  const ShrinkTo(this.side, this.bitrate, this.label, this.note);
+
+  /// Yaklaşık yeni boyut (ses dahil).
+  int estimate(int seconds) => (bitrate + 128000) ~/ 8 * seconds;
+
+  /// Küçültmeye değen videolar: en az üçte biri kazanılacak, en çok kazandıran üstte.
+  List<Shot> worth(Iterable<Shot> videos) {
+    int gain(Shot s) => s.size - estimate(s.seconds);
+    return [for (final s in videos) if (s.video && s.size > 20 << 20 && gain(s) * 3 > s.size) s]
+      ..sort((a, b) => gain(b).compareTo(gain(a)));
+  }
+}
+
 abstract class PhoneLibrary {
   Future<DiskInfo?> disk();
   Future<Access> ask();
@@ -144,6 +166,11 @@ abstract class PhoneLibrary {
   Future<void> appDetails(String id);
   Future<void> openUsageAccess();
   Future<PhoneStatus?> status();
+
+  /// Videonun küçük kopyasını galeriye ekler, özgününe dokunmaz. Yeni boyutu
+  /// döner; kazanç yoksa ya da durdurulduysa 0.
+  Future<int> shrink(Shot s, ShrinkTo to, void Function(double) progress);
+  Future<void> stopShrink();
   Future<void> openSettings();
   Future<void> openStorage();
 }
@@ -234,9 +261,9 @@ class RealPhoneLibrary implements PhoneLibrary {
     }
     // Birebir kopyalar önce ayrılır; benzerlerde her kopya kümesinden yalnız biri görünür.
     final copies = <String, List<PhotoPrint>>{};
-    for (final p in prints) {
-      final s = shots[p.id]!.size;
-      copies.putIfAbsent(s == 0 ? p.id : '${p.hash}/$s/${p.pixels}', () => []).add(p);
+    for (final x in prints) {
+      final s = shots[x.id]!.size;
+      copies.putIfAbsent(s == 0 ? x.id : '${x.hash}/$s/${x.pixels}', () => []).add(x);
     }
     for (final g in copies.values) {
       g.sort((a, b) => a.at.compareTo(b.at)); // ilk çekilen kalır
@@ -312,6 +339,35 @@ class RealPhoneLibrary implements PhoneLibrary {
     final m = await _ch.invokeMapMethod<String, dynamic>('durum');
     return m == null ? null : PhoneStatus.from(m);
   }
+
+  @override
+  Future<int> shrink(Shot s, ShrinkTo to, void Function(double) progress) async {
+    final e = _entities[s.id]!;
+    final out = File(p.join((await getTemporaryDirectory()).path, 'berrak_kucuk.mp4'));
+    if (out.existsSync()) out.deleteSync();
+    _ch.setMethodCallHandler((c) async {
+      if (c.method == 'ilerleme') progress((c.arguments as num).toDouble().clamp(0, 1));
+    });
+    try {
+      final ok = await _ch.invokeMethod<bool>('videoKucult', {
+        'id': Platform.isAndroid ? await e.getMediaUrl() : e.id,
+        'out': out.path, 'side': to.side, 'bitrate': to.bitrate,
+      });
+      final size = ok == true && out.existsSync() ? out.lengthSync() : 0;
+      if (size == 0 || size > s.size * .9) return 0;
+      final name = p.basenameWithoutExtension(e.title ?? await e.titleAsync);
+      await PhotoManager.editor.saveVideo(out,
+          title: '${name.isEmpty ? 'video' : name}_kucuk.mp4', creationDate: e.createDateTime,
+          relativePath: Platform.isAndroid ? 'Movies/Netice Berrak' : null);
+      return size;
+    } finally {
+      _ch.setMethodCallHandler(null);
+      if (out.existsSync()) out.deleteSync();
+    }
+  }
+
+  @override
+  Future<void> stopShrink() => _ch.invokeMethod('videoDurdur');
 
   @override
   Future<void> openSettings() => PhotoManager.openSetting();

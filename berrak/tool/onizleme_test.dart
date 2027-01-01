@@ -5,6 +5,7 @@ import 'dart:math';
 import 'dart:ui' as ui;
 
 import 'package:berrak/core/app_state.dart';
+import 'package:berrak/core/cookies.dart';
 import 'package:berrak/core/files.dart';
 import 'package:berrak/core/history.dart';
 import 'package:berrak/core/junk.dart';
@@ -109,7 +110,8 @@ class FakeLibrary implements PhoneLibrary {
           blurry: [for (var k = 0; k < 9; k++) shot('b$k', 60 + k, 0, 2.2 + k * .1, DateTime(2026, 4, 1 + k * 2))],
           records: [for (var k = 0; k < 4; k++) shot('r$k', 120 + k, 0, 310 / (k + 1), DateTime(2026, 2, 3 + k), 90 + k * 30)],
           chat: [for (var k = 0; k < 230; k++) shot('w$k', k % 30, 0, 88 / (k + 1) + .4, DateTime(2026, 10, 1).subtract(Duration(days: k)), k % 7 == 0 ? 25 : 0)],
-          all: [for (var k = 0; k < 160; k++) shot('a$k', k, 0, 3.1 + k % 9, DateTime(2026, 12, 29).subtract(Duration(days: k)), k % 11 == 10 ? 34 : 0)]);
+          all: [for (var k = 0; k < 160; k++) shot('a$k', k, 0, 3.1 + k % 9, DateTime(2026, 12, 29).subtract(Duration(days: k)), k % 11 == 10 ? 34 : 0),
+            for (var k = 0; k < 5; k++) shot('z$k', 130 + k, 0, 980 / (k + 1) + 60, DateTime(2026, 7, 19 - k), 520 ~/ (k + 1) + 20)]);
   @override
   Future<PhoneApps> apps() async {
     final now = DateTime.now();
@@ -127,6 +129,10 @@ class FakeLibrary implements PhoneLibrary {
   Future<void> appDetails(String id) async {}
   @override
   Future<void> openUsageAccess() async {}
+  @override
+  Future<int> shrink(Shot s, ShrinkTo to, void Function(double) progress) async => to.estimate(s.seconds);
+  @override
+  Future<void> stopShrink() async {}
   @override
   Future<PhoneStatus?> status() async => const PhoneStatus('Örnek Telefon', 'Android 16', Duration(days: 12, hours: 5),
       battery: 64, heat: 31.4, ram: 8 << 30, ramFree: 3 << 30);
@@ -222,7 +228,18 @@ AppState desktop() {
       DuplicateSet([f('Tören fotoğrafı.jpg', 8.2, 90, 'Resimler'), f('Tören fotoğrafı (1).jpg', 8.2, 80), f('Tören fotoğrafı - Kopya.jpg', 8.2, 70, 'Masaüstü')]),
       DuplicateSet([f('Ders notları.pdf', 46, 120, 'Belgeler'), f('Ders notları (2).pdf', 46, 100)]),
       DuplicateSet([f('Tanıtım.mp4', 512, 200, 'Videolar'), f('Tanıtım.mp4', 512, 190, 'Masaüstü')]),
-    ], [for (var i = 0; i < 23; i++) 'C:\\Kullanıcılar\\Okul\\Belgeler\\Boş klasör $i']);
+    ], [for (var i = 0; i < 23; i++) 'C:\\Kullanıcılar\\Okul\\Belgeler\\Boş klasör $i'], [
+      JunkDoc(f('ofis_kurulum.exe', 1480, 210), 'kurulum'), JunkDoc(f('Ders materyalleri.zip', 860, 120), 'arsiv'),
+      JunkDoc(f('film_arsivi.mp4.crdownload', 312, 44), 'yarim'), JunkDoc(f('kurulum_yazici.exe', 182, 420), 'kurulum'),
+      JunkDoc(f('~\$Yıllık plan.docx', .1, 90, 'Belgeler'), 'gecici'), JunkDoc(f('Yeni Metin Belgesi.txt', 0, 300, 'Masaüstü'), 'bos'),
+    ])
+    ..cookies = CookieScan([
+      for (final (n, k, t, b) in const [
+        ('okul.example', 42, false, {'Chrome', 'Edge'}), ('reklam-agi.example', 38, true, {'Chrome'}), ('haber.example', 31, false, {'Chrome'}),
+        ('olcum.example', 27, true, {'Chrome', 'Firefox'}), ('banka.example', 19, false, {'Edge'}), ('alisveris.example', 17, false, {'Chrome', 'Firefox'}),
+        ('izleyici.example', 14, true, {'Chrome'}), ('eposta.example', 12, false, {'Chrome'}), ('video.example', 9, false, {'Firefox'})])
+        CookieSite(n, k, b, t)
+    ], open: {'Brave'});
   s.junkSelected.addAll(['temp', 'chrome', 'firefox', 'errors']);
   final put = <FoundFile>[];
   for (final (n, m) in [('Eski kayıt.mp4', 740), ('kurulum.exe', 212), ('Rapor kopyası.docx', 3), ('Fotoğraf (1).jpg', 7)]) {
@@ -294,7 +311,7 @@ Future<void> reach(WidgetTester t, String text) async {
 void main() {
   setUpAll(fonts);
 
-  const names = ['ana', 'onbellek', 'dosyalar', 'harita', 'programlar', 'baslangic', 'durum', 'kutu', 'rapor', 'ayarlar'];
+  const names = ['ana', 'onbellek', 'cerez', 'dosyalar', 'harita', 'programlar', 'baslangic', 'durum', 'kutu', 'rapor', 'ayarlar'];
   for (final (mode, size) in [('gunduz', const Size(1360, 860)), ('gece', const Size(1360, 860)), ('gunduz', const Size(660, 520))]) {
     for (var i = 0; i < names.length; i++) {
       final n = 'pc_${names[i]}_$mode${size.width < 1000 ? '_dar' : ''}';
@@ -303,13 +320,22 @@ void main() {
         s.prefs.theme = mode;
         await show(t, size, s.prefs, DesktopShell(state: s, initial: i));
         await shoot(t, n);
+        if (i == 0) {
+          await reach(t, 'Yer açma önerileri');
+          await shoot(t, '${n}_oneri');
+        }
         if (i == 2) {
-          for (final tab in ['Aynı dosyalar', 'Boş klasörler']) {
+          await t.tap(find.text('İzleyicileri seç'));
+          await t.pump(const Duration(milliseconds: 400));
+          await shoot(t, '${n}_secili');
+        }
+        if (i == 3) {
+          for (final tab in ['Aynı dosyalar', 'Çöp belgeler', 'Boş klasörler']) {
             final f = find.textContaining(tab);
             if (f.evaluate().isEmpty) continue;
             await t.tap(f.first);
             await t.pump(const Duration(milliseconds: 400));
-            await shoot(t, '${n}_${tab.split(' ').first == 'Boş' ? 'bos' : 'ayni'}');
+            await shoot(t, '${n}_${const {'Boş': 'bos', 'Çöp': 'cop'}[tab.split(' ').first] ?? 'ayni'}');
           }
         }
       });
@@ -400,6 +426,35 @@ void main() {
           await t.pump();
           await t.pump(const Duration(seconds: 1));
         }
+        await reach(t, 'Yer açma önerileri');
+        await shoot(t, '${n}f_oneri');
+        await reach(t, 'Bir daha dolmasın');
+        await t.tap(find.text('Bir daha dolmasın'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}g_rehber');
+        await t.tap(find.byTooltip('Geri').last);
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await reach(t, 'Videoları küçült');
+        await t.tap(find.text('Videoları küçült'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await t.tap(find.text('Hepsi'));
+        await t.pump();
+        await shoot(t, '${n}h_kucult');
+        await t.tap(find.text('Küçült'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}i_kucultuldu');
+        await t.tap(find.text('Eskilerini sil'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await t.tap(find.byTooltip('Geri').last);
+        await t.pump();
+        await t.pump(const Duration(seconds: 6));
+        await t.pump(const Duration(seconds: 1));
+        expect(store.history.where((h) => h.title == 'Küçültülen videolar').single.size, greaterThan(0));
         await reach(t, 'Belgeler');
         await t.tap(find.text('Belgeler'));
         await t.pump();

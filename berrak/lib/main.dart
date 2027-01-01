@@ -9,13 +9,14 @@ import 'core/app_info.dart';
 import 'core/app_state.dart';
 import 'core/history.dart';
 import 'core/places.dart';
+import 'core/schedule.dart';
 import 'ui/desktop/shell.dart';
 import 'ui/phone/phone_home.dart';
 import 'ui/splash.dart';
 import 'ui/splash_melody.dart';
 import 'ui/theme.dart';
 
-Future<void> main() async {
+Future<void> main([List<String> args = const []]) async {
   WidgetsFlutterBinding.ensureInitialized();
   final dir = p.join((await getApplicationSupportDirectory()).path, 'berrak');
   if (Platform.isAndroid || Platform.isIOS) {
@@ -31,8 +32,11 @@ Future<void> main() async {
   }
   final s = AppState(Places.system(dir));
   // Disk bilgisi hemen, kutu bakımı açılış animasyonundan sonra.
-  final home = Splash(enabled: s.prefs.splash, melody: s.prefs.melody ? SplashMelody() : null, onDone: () {
+  // Zamanlanmış bakım: animasyon ve melodi olmadan açılır, hemen bakar, hiçbir şeyi silmez.
+  final planned = args.contains(Schedule.flag);
+  final home = Splash(enabled: s.prefs.splash && !planned, melody: s.prefs.melody && !planned ? SplashMelody() : null, onDone: () {
     s.start();
+    if (planned) s.checkup();
     AdService.instance.start(dir);
   }, child: DesktopShell(state: s));
   runApp(ListenableBuilder(listenable: s, builder: (_, _) => BerrakApp(prefs: s.prefs, home: home)));

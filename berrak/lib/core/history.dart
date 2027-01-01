@@ -7,7 +7,7 @@ import 'package:path/path.dart' as p;
 class HistoryItem {
   final DateTime at;
 
-  /// temizlik | kutuya | geri | bosalt | klasor
+  /// temizlik | kutuya | geri | bosalt | klasor | cerez
   final String kind;
   final String title;
   final int size, count, skipped;
@@ -29,11 +29,13 @@ class Prefs {
   bool melody = true; // açılış melodisi
   int keepDays = 30; // 0: kendiliğinden silme
   int largeMb = 100, oldDays = 90;
+  String schedule = ''; // zamanlanmış bakım: hafta | ay | boş
+
   List<String> extraFolders = [];
 
   Map<String, Object> toJson() => {
         'theme': theme, 'splash': splash, 'melody': melody, 'org': org, 'device': device, 'person': person, 'keepDays': keepDays,
-        'largeMb': largeMb, 'oldDays': oldDays, 'extraFolders': extraFolders,
+        'schedule': schedule, 'largeMb': largeMb, 'oldDays': oldDays, 'extraFolders': extraFolders,
       };
   void read(Map<String, dynamic> j) {
     theme = j['theme'] as String? ?? theme;
@@ -43,6 +45,7 @@ class Prefs {
     device = j['device'] as String? ?? '';
     person = j['person'] as String? ?? '';
     keepDays = j['keepDays'] as int? ?? keepDays;
+    schedule = j['schedule'] as String? ?? '';
     largeMb = j['largeMb'] as int? ?? largeMb;
     oldDays = j['oldDays'] as int? ?? oldDays;
     extraFolders = [...?(j['extraFolders'] as List<dynamic>?)?.cast<String>()];

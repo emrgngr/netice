@@ -10,6 +10,7 @@ import 'native.dart';
 
 const kindNames = {
   'temizlik': 'Önbellek temizlendi',
+  'cerez': 'Çerez silindi',
   'kutuya': 'Kutuya taşındı',
   'bosalt': 'Kalıcı silindi',
   'geri': 'Geri getirildi',

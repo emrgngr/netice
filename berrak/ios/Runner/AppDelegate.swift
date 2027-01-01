@@ -1,10 +1,13 @@
+import AVFoundation
 import Flutter
+import Photos
 import UIKit
 import UniformTypeIdentifiers
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private let documents = Documents()
+  private let shrinker = Shrinker()
 
   override func application(
     _ application: UIApplication,
@@ -18,6 +21,7 @@ import UniformTypeIdentifiers
     guard let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "NeticeCihaz") else { return }
     let channel = FlutterMethodChannel(name: "netice/cihaz", binaryMessenger: registrar.messenger())
     let documents = self.documents
+    let shrinker = self.shrinker
     channel.setMethodCallHandler { call, result in
       switch call.method {
       case "disk":
@@ -39,6 +43,11 @@ import UniformTypeIdentifiers
         ]
         if d.batteryLevel >= 0 { m["battery"] = Int((d.batteryLevel * 100).rounded()) }
         result(m)
+      case "videoKucult":
+        shrinker.start(call.arguments as? [String: Any] ?? [:], channel, result)
+      case "videoDurdur":
+        shrinker.stop()
+        result(true)
       case "belgeSec":
         documents.pick(result)
       case "belgeSil":
@@ -47,6 +56,62 @@ import UniformTypeIdentifiers
         result(FlutterMethodNotImplemented)
       }
     }
+  }
+}
+
+/// Videonun küçük bir kopyasını yazar; özgün videoya dokunmaz.
+class Shrinker {
+  private var session: AVAssetExportSession?
+  private var timer: Timer?
+  private var busy = false
+
+  func start(_ a: [String: Any], _ channel: FlutterMethodChannel, _ result: @escaping FlutterResult) {
+    guard !busy, let id = a["id"] as? String, let out = a["out"] as? String, let side = a["side"] as? Int,
+      let asset = PHAsset.fetchAssets(withLocalIdentifiers: [id], options: nil).firstObject
+    else {
+      return result(FlutterError(code: "video", message: "Video okunamadı.", details: nil))
+    }
+    busy = true
+    UIApplication.shared.isIdleTimerDisabled = true
+    let options = PHVideoRequestOptions()
+    options.isNetworkAccessAllowed = false  // yalnız iCloud'da duran video indirilmez
+    options.version = .current
+    let preset = side >= 1080 ? AVAssetExportPreset1920x1080 : AVAssetExportPreset1280x720
+    PHImageManager.default().requestExportSession(forVideo: asset, options: options, exportPreset: preset) { s, _ in
+      DispatchQueue.main.async {
+        guard let s = s else {
+          self.end()
+          return result(FlutterError(code: "video", message: "Bu video telefonda değil ya da okunamadı.", details: nil))
+        }
+        self.session = s
+        s.outputURL = URL(fileURLWithPath: out)
+        s.outputFileType = .mp4
+        s.shouldOptimizeForNetworkUse = true
+        self.timer = Timer.scheduledTimer(withTimeInterval: 0.4, repeats: true) { _ in
+          channel.invokeMethod("ilerleme", arguments: Double(s.progress))
+        }
+        s.exportAsynchronously {
+          DispatchQueue.main.async {
+            self.end()
+            switch s.status {
+            case .completed: result(true)
+            case .cancelled: result(false)
+            default: result(FlutterError(code: "video", message: "Bu video küçültülemedi.", details: nil))
+            }
+          }
+        }
+      }
+    }
+  }
+
+  func stop() { session?.cancelExport() }
+
+  private func end() {
+    timer?.invalidate()
+    timer = nil
+    session = nil
+    busy = false
+    UIApplication.shared.isIdleTimerDisabled = false
   }
 }
 

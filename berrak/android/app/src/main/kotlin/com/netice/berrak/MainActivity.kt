@@ -13,10 +13,13 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.BatteryManager
 import android.os.Build
 import android.os.Environment
+import android.os.Handler
+import android.os.Looper
 import android.os.Process
 import android.os.StatFs
 import android.os.SystemClock
@@ -24,6 +27,22 @@ import android.os.storage.StorageManager
 import android.provider.DocumentsContract
 import android.provider.DocumentsContract.Document
 import android.provider.Settings
+import android.view.WindowManager
+import androidx.annotation.OptIn
+import androidx.media3.common.MediaItem
+import androidx.media3.common.MimeTypes
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.effect.Presentation
+import androidx.media3.transformer.Composition
+import androidx.media3.transformer.DefaultEncoderFactory
+import androidx.media3.transformer.EditedMediaItem
+import androidx.media3.transformer.EditedMediaItemSequence
+import androidx.media3.transformer.Effects
+import androidx.media3.transformer.ExportException
+import androidx.media3.transformer.ExportResult
+import androidx.media3.transformer.ProgressHolder
+import androidx.media3.transformer.Transformer
+import androidx.media3.transformer.VideoEncoderSettings
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -31,14 +50,16 @@ import java.io.ByteArrayOutputStream
 import java.io.File
 import kotlin.concurrent.thread
 
+@OptIn(UnstableApi::class)
 class MainActivity : FlutterActivity() {
+    private var shrinking: Pair<Transformer, MethodChannel.Result>? = null
     private var picking: MethodChannel.Result? = null
     private var removing: Pair<String, MethodChannel.Result>? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "netice/cihaz")
-            .setMethodCallHandler { call, result ->
+        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "netice/cihaz")
+        channel.setMethodCallHandler { call, result ->
                 when (call.method) {
                     "disk" -> {
                         val s = StatFs(Environment.getDataDirectory().path)
@@ -61,6 +82,12 @@ class MainActivity : FlutterActivity() {
                         Uri.fromParts("package", call.arguments as String, null)), result)
                     "kullanimIzni" -> open(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS), result)
                     "durum" -> result.success(status())
+                    "videoKucult" -> shrink(channel, Uri.parse(call.argument<String>("id")),
+                        call.argument<String>("out")!!, call.argument<Int>("side")!!, call.argument<Int>("bitrate")!!, result)
+                    "videoDurdur" -> {
+                        stopShrink()
+                        result.success(true)
+                    }
                     "belgeSil" -> {
                         val ids = call.arguments<List<String>>() ?: emptyList()
                         thread {
@@ -77,6 +104,80 @@ class MainActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+    }
+
+    /** Videonun küçük bir kopyasını [out] dosyasına yazar; özgün videoya dokunmaz. */
+    private fun shrink(channel: MethodChannel, uri: Uri, out: String, side: Int, bitrate: Int, result: MethodChannel.Result) {
+        if (shrinking != null) return result.error("mesgul", "Başka bir video küçültülüyor.", null)
+        val r = MediaMetadataRetriever()
+        val height = try {
+            r.setDataSource(this, uri)
+            fun n(k: Int) = r.extractMetadata(k)?.toIntOrNull() ?: 0
+            val w = n(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)
+            val h = n(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)
+            val turned = n(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION) % 180 != 0
+            val shown = if (turned) w else h
+            val short = minOf(w, h)
+            if (short <= 0) return result.error("video", "Video okunamadı.", null)
+            // Kısa kenar [side] olur, video büyütülmez; kodlayıcı çift sayı ister.
+            (if (short > side) (shown.toLong() * side / short).toInt() else shown) / 2 * 2
+        } catch (_: Exception) {
+            return result.error("video", "Video okunamadı.", null)
+        } finally {
+            r.release()
+        }
+        try {
+            val t = Transformer.Builder(this)
+                .setVideoMimeType(MimeTypes.VIDEO_H264)
+                .setAudioMimeType(MimeTypes.AUDIO_AAC)
+                .setEncoderFactory(DefaultEncoderFactory.Builder(this)
+                    .setRequestedVideoEncoderSettings(VideoEncoderSettings.Builder().setBitrate(bitrate).build()).build())
+                .addListener(object : Transformer.Listener {
+                    override fun onCompleted(composition: Composition, exportResult: ExportResult) =
+                        endShrink { it.success(true) }
+
+                    override fun onError(composition: Composition, exportResult: ExportResult, exportException: ExportException) =
+                        endShrink { it.error("video", "Bu video küçültülemedi (${exportException.errorCodeName}).", null) }
+                })
+                .build()
+            val item = EditedMediaItem.Builder(MediaItem.fromUri(uri))
+                .setEffects(Effects(emptyList(), listOf(Presentation.createForHeight(height)))).build()
+            val job = Composition.Builder(EditedMediaItemSequence.Builder(item).build())
+                .setHdrMode(Composition.HDR_MODE_TONE_MAP_HDR_TO_SDR_USING_OPEN_GL).build()
+            shrinking = t to result
+            window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+            t.start(job, out)
+            val main = Handler(Looper.getMainLooper())
+            val p = ProgressHolder()
+            main.postDelayed(object : Runnable {
+                override fun run() {
+                    if (shrinking?.first !== t) return
+                    if (t.getProgress(p) == Transformer.PROGRESS_STATE_AVAILABLE) channel.invokeMethod("ilerleme", p.progress / 100.0)
+                    main.postDelayed(this, 400)
+                }
+            }, 400)
+        } catch (_: Exception) {
+            if (shrinking == null) result.error("video", "Bu video küçültülemedi.", null)
+            else endShrink { it.error("video", "Bu video küçültülemedi.", null) }
+        }
+    }
+
+    private fun endShrink(answer: (MethodChannel.Result) -> Unit) {
+        val s = shrinking ?: return
+        shrinking = null
+        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        answer(s.second)
+    }
+
+    private fun stopShrink() {
+        shrinking?.first?.cancel()
+        endShrink { it.success(false) }
+    }
+
+    override fun onDestroy() {
+        shrinking?.first?.cancel()
+        shrinking = null
+        super.onDestroy()
     }
 
     /** Telefonun kendi dosya penceresi. Uygulama yalnız burada seçilen dosyaları görür. */

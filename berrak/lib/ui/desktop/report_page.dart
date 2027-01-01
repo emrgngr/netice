@@ -75,7 +75,7 @@ class _ReportPageState extends State<ReportPage> {
                 const SizedBox(height: 8),
                 Wrap(spacing: 7, runSpacing: 6, children: [
                   Pill(kindNames[i.kind] ?? i.kind),
-                  Pill(i.kind == 'klasor' ? '${count(i.count)} klasör' : '${count(i.count)} dosya, ${bytes(i.size)}',
+                  Pill(i.kind == 'klasor' ? '${count(i.count)} klasör' : i.kind == 'cerez' ? '${count(i.count)} çerez' : '${count(i.count)} dosya, ${bytes(i.size)}',
                       color: c.sub, bg: c.bg),
                 ]),
               ]),
