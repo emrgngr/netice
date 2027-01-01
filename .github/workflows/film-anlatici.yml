@@ -1,11 +1,11 @@
 name: Reklam filmi anlatıcı sesi
 
-# Netice Mihman "Toplantıya geç kalıyorum" filminin anlatıcı sesi (416 karakter).
+# Yedi ürünün fiyat vurgulu reklam filmlerinin anlatıcı sesi (2.838 karakter).
 # Kullanıcı onayı 2027-01-01 (karar kartı). Metni değişmeyen parça 'film-sesleri'nden alınır, yeniden ücretlenmez.
 on:
   push:
     branches: ['claude/project-thread-l8rrww']
-    paths: ['tool/video/film_mihman_tr.json', '.github/workflows/film-anlatici.yml']
+    paths: ['tool/video/film_fiyat_tr.json', '.github/workflows/film-anlatici.yml']
 
 permissions:
   contents: write
@@ -33,7 +33,7 @@ jobs:
           print('ses kimliği:', v, flush=True)
           if v != 'JBFqnCBsd6RMkjVDRZzb':
               sys.exit('Ses George değil, üretilmedi')
-          d = json.load(open('tool/video/film_mihman_tr.json', encoding='utf-8'))['sahneler']
+          d = json.load(open('tool/video/film_fiyat_tr.json', encoding='utf-8'))['sahneler']
           s.produce('tr', [(x['id'], x['metin'], f'build/film/{x["id"]}.mp3') for x in d],
                     release='film-sesleri', check_credit=True, ayar={'baglam': True})
           P
