@@ -4,7 +4,7 @@
 // acilis: tool/acilis_video_test.dart EN/BOY/GECE. --kare: video yerine tek kareler (denetim).
 //   --goruntu=<eski.mp4>: yalnız sesi yeniler. --tarz=neseli|umut|merak ya da --muzik=<dosya>: fon müziği.
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), os = require('os');
-const { execFileSync, spawn } = require('child_process');
+const { execFileSync, spawn, spawnSync } = require('child_process');
 const [tur, yon, E, S, A, cikti] = process.argv.slice(2).map((x, i) => (i > 1 && !x.startsWith('--') ? path.resolve(x) : x));
 const secenek = (ad) => (process.argv.find((x) => x.startsWith(`--${ad}=`)) || '').slice(ad.length + 3);
 const kareler = secenek('kare'), kok = path.resolve(__dirname, '../..');
@@ -128,11 +128,14 @@ function sayfa({ plan, W, H, dikey, yol, acilis, simge }) {
   };
 }
 
-// Ses: anlatım + konuşurken kısılan özgün fon müziği (muzik.py), -14 LUFS. Son akor videoyla birlikte söner.
+// Ses: anlatım + konuşurken kısılan özgün fon müziği (muzik.py). Son akor videoyla birlikte söner.
 function sesle(goruntu) {
   const ses = plan.flatMap((s) => ['-i', path.join(S, s.id + '.mp3')]); let m = secenek('muzik'); const gecici = !m;
   if (gecici) { m = path.join(os.tmpdir(), `fon_${process.pid}.wav`); execFileSync('python3', [path.join(__dirname, 'muzik.py'), m, TOPLAM.toFixed(3), secenek('tarz') || 'umut'], { stdio: 'inherit' }); }
-  const fl = plan.map((s, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(s.ses0 * 1000)}:all=1[a${i}]`).join(';') + `;${plan.map((_, i) => `[a${i}]`).join('')}amix=inputs=${plan.length}:normalize=0,apad,atrim=0:${TOPLAM},asplit[v1][v2];[1:a]aresample=48000,volume=0.6,apad,atrim=0:${TOPLAM}[m];[m][v1]sidechaincompress=threshold=0.03:ratio=5:attack=60:release=450[md];[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[o]`;
+  // Anlatım sahne sahne -16 LUFS'a eşitlenir, sıkıştırılıp öne alınır. Müzik konuşurken yaklaşık 20 dB altta kalır, arada biraz açılır.
+  const duzey = (f) => +/"input_i" : "(-?[\d.]+)"/.exec(spawnSync('ffmpeg', ['-hide_banner', '-i', f, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], { encoding: 'utf8' }).stderr)[1];
+  const kazanc = (f, hedef) => `volume=${(hedef - duzey(f)).toFixed(2)}dB`;
+  const fl = plan.map((s, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,${kazanc(path.join(S, s.id + '.mp3'), -16)},adelay=${Math.round(s.ses0 * 1000)}:all=1[a${i}]`).join(';') + `;${plan.map((_, i) => `[a${i}]`).join('')}amix=inputs=${plan.length}:normalize=0,highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=2.5,acompressor=threshold=0.1:ratio=3:attack=8:release=160:makeup=1.9,apad,atrim=0:${TOPLAM},asplit[v1][v2];[1:a]aresample=48000,${kazanc(m, -27)},equalizer=f=2500:t=q:w=1:g=-4,apad,atrim=0:${TOPLAM}[m];[m][v1]sidechaincompress=threshold=0.02:ratio=4:attack=60:release=600[md];[v2][md]amix=inputs=2:normalize=0,volume=4.3dB,alimiter=limit=0.84:level=0:attack=4:release=60,aresample=48000[o]`;
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...goruntu, '-i', m, ...ses, '-filter_complex', fl, '-map', '0:v', '-map', '[o]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(TOPLAM), '-movflags', '+faststart', cikti], { stdio: 'inherit' });
   if (gecici) fs.unlinkSync(m);
 }
