@@ -339,3 +339,5 @@
   #f-liste td:nth-child(6), #f-liste td:nth-child(7) { display: none; }
   #f-liste .ry-islem { flex-wrap: wrap; justify-content: flex-start; }
 }
+.rm-hazirlik { margin: 26px 0 4px !important; }
+.rm-hazirlik + p { margin: 0 0 14px; }

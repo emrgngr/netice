@@ -18,6 +18,11 @@
     ['sinav', 'Netice Sınav', 'https://www.neticeoptik.com/netice-sinav'],
     ['kolluk', 'Netice Kolluk', 'https://www.neticeoptik.com/netice-kolluk'],
     ['berrak', 'Netice Berrak', 'https://www.neticeoptik.com/berrak'],
+    ['kitabe', 'Netice Kitabe', 'https://www.neticeoptik.com/kitabe'],
+    ['kunye', 'Netice Künye', 'https://www.neticeoptik.com/kunye'],
+    ['ekip', 'Netice Ekip', 'https://www.neticeoptik.com/ekip'],
+    ['mihman', 'Netice Mihman', 'https://www.neticeoptik.com/mihman'],
+    ['nizam', 'Netice Nizam', 'https://www.neticeoptik.com/nizam'],
     ['sepetmix', 'SepetMix', 'https://www.sepetmix.com/'],
     ['cook', 'Çook Tatlı Hayat', 'https://play.google.com/store/apps/details?id=co.median.android.yeexkkp'],
     ['', 'Başka bir marka', ''],
@@ -872,6 +877,7 @@
   }
   function genelCiz(kap) {
     var ust = document.createElement('div'), kartlar = document.createElement('div'), eksik = PROJELER.some(function (p) { return S.izin[p.id] === false || S.izin[p.id] === null; });
+    var hazirlanan = C.DIS_PROJELER.filter(function (p) { return !p.hazir; });
     kap.innerHTML = ''; kartlar.className = 'rm-kartlar' + (eksik ? ' once' : '');
     // Bağlanacak proje varsa kartlar en üstte durur.
     if (eksik) { kap.appendChild(kartlar); kap.appendChild(ust); } else { kap.appendChild(ust); kap.appendChild(kartlar); }
@@ -880,7 +886,9 @@
       var l = projeKayitlari(p), izin = S.izin[p.id];
       var bag = izin === undefined ? '<span class="ry-rozet-durum d-bitti">Bakılıyor</span>' : izin ? '<span class="ry-rozet-durum d-yayinda">Bağlı</span>' : '<span class="ry-rozet-durum d-taslak">' + (izin === null ? 'Bakılamadı' : 'Bağlantı gerekli') + '</span>';
       return '<article class="rm-proje" data-kart="' + p.id + '"><div class="rm-proje-bas">' + nisan(p) + '<div><b>' + esc(p.ad) + '</b><small>' + esc(p.kisa) + '</small></div></div><div>' + bag + '</div><div class="rm-sayilar"><span><b>' + (l ? l.filter(function (r) { return r.aktif; }).length : '…') + '</b>açık reklam</span><span><b>' + p.alanlar.length + '</b>reklam yeri</span></div>' + baglantiHtml(p) + '</article>';
-    }).join('') + '</div>';
+    }).join('') + '</div>' + (hazirlanan.length ? '<h2 class="rm-h2 rm-hazirlik">Hazırlanan projeler</h2><p class="ry-ipucu">Programlarına reklam yeri ekleniyor. Reklam yerli sürümleri çıkınca burada bağlanır; şimdilik bunlara reklam gitmez.</p><div class="rm-projeler">' + hazirlanan.map(function (p) {
+      return '<article class="rm-proje" data-hazirlanan="' + p.id + '"><div class="rm-proje-bas">' + nisan(p) + '<div><b>' + esc(p.ad) + '</b><small>' + esc(p.kisa) + '</small></div></div><div><span class="ry-rozet-durum d-bitti">Hazırlanıyor</span></div></article>';
+    }).join('') + '</div>' : '');
     baglantiBagla(kartlar, cizSekme);
   }
   // Sayaç günleri UTC tutar.

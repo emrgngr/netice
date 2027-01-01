@@ -137,6 +137,22 @@
       return { id: a.id, sayfa: a.sayfa, bicim: a.bicim, ad: a.ad, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: a.bicim === 'serit' ? kilit || '' : '' };
     });
   }
+  // Başka depolarda geliştirilen programlar. Kod harfi ve liste adresi sabittir, programlar bunlara göre yazılır:
+  // tool/site/reklam-baglanti-tarifi.md. Reklam yerli sürüm kullanıcılara ulaşmadan `hazir` true yapılmaz;
+  // o zamana dek panelde "hazırlanıyor" görünür ve reklam seçilemez.
+  var KURUM_YERLERI = [['ana_sayfa', 'kart', 'Ana sayfa · kart', 'Ana sayfada özetlerin altında büyük kart.'], ['rapor', 'kart', 'Raporlar · kart', 'Rapor listesinin sonunda büyük kart. Yazdırılan belgede çıkmaz.'], ['yardim', 'kart', 'Yardım · kart', 'Yardım sayfasının sonunda büyük kart.'], ['ayarlar', 'serit', 'Ayarlar · şerit', 'Ayarlar sayfasının altında ince bant.']];
+  var ARZIHAL_YERLERI = [['ana_sayfa', 'kart', 'Ana sayfa · kart', 'Ana sayfada büyük kart.'], ['sonuc', 'kart', 'PDF çıktı · kart', 'Dilekçe hazır olunca, belgenin altında. PDF\'in içinde çıkmaz.'], ['gecmis', 'kart', 'Geçmiş · kart', 'Eski dilekçeler listesinin sonunda.'], ['takip', 'kart', 'Dilekçe takibi · kart', 'Takip sayfasının sonunda.'], ['rehber', 'kart', 'Rehber · kart', 'Rehber sayfasının sonunda.'], ['profil', 'kart', 'Profil · kart', 'Profil sayfasının sonunda.']];
+  var DIS_PROJELER = [
+    ['mihman', 'Netice Mihman', 'Ziyaretçi ve kapı kaydı', 'm', '#0F766E', KURUM_YERLERI, false],
+    ['kunye', 'Netice Künye', 'Öğrenci bilgi programı', 'y', '#1D4ED8', KURUM_YERLERI, false],
+    ['nizam', 'Netice Nizam', 'Nöbet çizelgesi', 'z', '#7C3AED', KURUM_YERLERI, false],
+    ['kitabe', 'Netice Kitabe', 'Kütüphane programı', 't', '#B45309', KURUM_YERLERI, false],
+    ['ekip', 'Netice Ekip', 'Personel programı', 'e', '#BE123C', KURUM_YERLERI, false],
+    ['arzihal', 'Arzıhal', 'Dilekçe uygulaması', 'a', '#0E7C4F', ARZIHAL_YERLERI, false],
+  ].map(function (x) {
+    return { id: x[0], ad: x[1], kisa: x[2], kod: x[3], tip: 'uygulama', renk: x[4], logo: 'logo/' + x[0] + '.webp', depo: DEPO, dosya: 'reklam/' + x[0] + '_reklamlar.json', hazir: x[6],
+      alanlar: uygulamaAlanlari(x[5].map(function (y) { return { id: y[0] + '/' + y[1], sayfa: y[0], bicim: y[1], ad: y[2], aciklama: y[3] }; })), onerilen: x[5].slice(0, 3).map(function (y) { return y[0] + '/' + y[1]; }), sure: 'en geç 1 saat', video: 40 };
+  });
   /** uyg: alanlar.js (ReklamAlanlari), site: reklam.js (NeticeReklam.ALANLAR). */
   function projeler(uyg, site) {
     return [
@@ -157,7 +173,7 @@
       { id: 'cook', ad: 'Çook Tatlı Hayat', kisa: 'Uygulama ve web sürümü', kod: 'c', tip: 'cook', renk: '#BE185D', logo: 'logo/cook.webp',
         alanlar: COOK_ALANLARI.map(function (a) { return { id: a[0], ad: a[1], aciklama: COOK_YERLERI[a[0]], olcu: a[0] === '43' ? '4x1' : a[0] === '34' ? '5x4' : '3x1', kilit: '' }; }),
         onerilen: ['34', '36', '43', '32'], sure: 'en geç 15 dakika', video: 30, saniye: 60 },
-    ];
+    ].concat(DIS_PROJELER.filter(function (p) { return p.hazir; }));
   }
   function alanBul(p, id) { return p.alanlar.filter(function (a) { return a.id === id; })[0]; }
 
@@ -173,7 +189,7 @@
   }
   /** Listedeki kayıt Reklam Merkezi'nden mi geldi? Öyleyse kampanya kimliği. */
   function kampanyaKimligi(id) {
-    var m = /^(om[a-z0-9]{10})[nskbwp][a-z]$/.exec(String(id || ''));
+    var m = /^(om[a-z0-9]{10})[nskbwpmyztea][a-z]$/.exec(String(id || ''));
     return m ? m[1] : null;
   }
 
@@ -525,7 +541,7 @@
     parcalar: parcalar, yerSayisi: yerSayisi,
     TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, ogeOlculeri: ogeOlculeri, ogeHedefleri: ogeHedefleri, herOlcudenYer: herOlcudenYer, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
-    projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
+    DIS_PROJELER: DIS_PROJELER, projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
   };
 })(globalThis);
