@@ -31,6 +31,11 @@ class _StartupPageState extends State<StartupPage> {
   }
 
   Future<void> _set(StartupItem i, bool on) async {
+    if (Native.packaged) {
+      await Native.windowsSettings('startupapps');
+      if (mounted) toast(context, 'Windows ayarı açıldı. ${i.name} düğmesini orada ${on ? 'açın' : 'kapatın'}, sonra Yenile\'ye basın.');
+      return;
+    }
     setState(() => wait = '${i.place}/${i.name}');
     final ok = await s.setStartup(i, on);
     if (!mounted) return;
@@ -136,6 +141,11 @@ class _ProgramsPageState extends State<ProgramsPage> {
   Future<void> _remove(Program x) async {
     if (!s.places.windows) {
       await s.tools.uninstall(x);
+      return;
+    }
+    if (Native.packaged) {
+      await Native.windowsSettings('appsfeatures');
+      if (mounted) toast(context, 'Yüklü uygulamalar sayfası açıldı. ${x.name} satırından kaldırın, sonra Yenile\'ye basın.');
       return;
     }
     if (!await confirm(context, title: '${x.name} kaldırılsın mı?',

@@ -83,7 +83,7 @@ void main() {
         places['${p.page.key}/${p.format.name}'] = [r.left / size.width, r.top / size.height, r.width / size.width, r.height / size.height];
       }
       File('${out.path}/$on.json').writeAsStringSync(jsonEncode(places));
-      expect(places, hasLength(phone ? 2 : AdPlacement.all.length));
+      expect(places, hasLength(phone ? 1 : AdPlacement.all.length));
       AdService.instance.debugSet(const [], const {});
       await t.pumpWidget(const SizedBox());
     });

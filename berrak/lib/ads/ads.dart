@@ -11,7 +11,7 @@ import 'package:path/path.dart' as p;
 /// Liste `reklamlar` dalındaki reklam/berrak_reklamlar.json dosyasıdır ve
 /// neticeoptik.com/yonetim/merkez.html üzerinden yönetilir. Dosya ve temizlik
 /// bilgisi hiçbir yere gönderilmez; yalnız (gün, reklam, adet) sayılır.
-/// Silme ve onay ekranlarında bilerek reklam yeri yoktur.
+/// Silme ve onay ekranlarında bilerek reklam yeri yoktur; her ekranda en çok bir reklam yeri bulunur.
 enum AdType { image, slider, video }
 
 enum AdFormat {
@@ -46,13 +46,11 @@ class AdPlacement {
   static const all = [
     AdPlacement(1, AdPage.home, AdFormat.card, 'Ana sayfa · kart',
         'Ana sayfada temizlik kartlarının altında büyük kart. Telefonda ve bilgisayarda görünür.', 0.7),
-    AdPlacement(2, AdPage.home, AdFormat.banner, 'Ana sayfa · şerit',
-        'Ana sayfanın en altında duran ince bant. Telefonda ve bilgisayarda görünür.', 0.95),
-    AdPlacement(3, AdPage.junk, AdFormat.card, 'Temizlik bitti · kart',
+    AdPlacement(2, AdPage.junk, AdFormat.card, 'Temizlik bitti · kart',
         'Bilgisayarda temizlik bitip "Tertemiz" yazısı çıkınca altında büyük kart.', 0.7),
-    AdPlacement(4, AdPage.box, AdFormat.banner, 'Geri getirme kutusu · şerit',
+    AdPlacement(3, AdPage.box, AdFormat.banner, 'Geri getirme kutusu · şerit',
         'Bilgisayarda kutu sayfasının en altında ince bant. Dosya seçilince gizlenir.', 0.95),
-    AdPlacement(5, AdPage.report, AdFormat.card, 'Raporlar · kart',
+    AdPlacement(4, AdPage.report, AdFormat.card, 'Raporlar · kart',
         'Bilgisayarda Raporlar sayfasının sonunda büyük kart.', 0.8),
   ];
 }

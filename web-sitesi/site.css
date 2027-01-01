@@ -1483,7 +1483,10 @@ footer .f-k-is, footer .f-k-ad, footer nav a { min-width: 0; overflow-wrap: anyw
 .br-hero .lead, .br-son .lead, .br-son .ku-iki p { color: #DCEFE7; }
 .band.dark.br-son { background: linear-gradient(160deg, #0F6B4F 0%, #0A4636 60%, #0B1E33 100%) !important; }
 .br-hero .hub-gorsel { min-width: 0; }
-.br-video { max-width: 1000px; margin: 0 auto; }
+.br-film { max-width: 1000px; margin: 0 auto 44px; } .br-film .br-dikey { display: none; }
+.br-film figcaption, .br-kullanim figcaption { display: grid; gap: 4px; margin-top: 14px; color: var(--muted); } .br-film figcaption b, .br-kullanim figcaption b { color: var(--fg); font-size: 1.1rem; }
+.br-kullanim { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr) minmax(0, 280px); align-items: center; max-width: 1000px; margin: 0 auto; } .br-kullanim figure { margin: 0; }
+@media (max-width: 760px) { .br-film .br-yatay { display: none; } .br-film .br-dikey { display: block; } .br-film .br-dikey, .br-kullanim .dikey { max-width: 340px; margin: 0 auto; } .br-kullanim { grid-template-columns: minmax(0, 1fr); } }
 #m-uygulamalar .m-urunler { grid-template-columns: repeat(5, 1fr); }
 html.nav-cekmece #m-uygulamalar .m-urunler { grid-template-columns: 1fr; }
 @media (max-width: 700px) {

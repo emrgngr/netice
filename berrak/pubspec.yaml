@@ -2,7 +2,7 @@ name: berrak
 description: "Netice Berrak: bilgisayarda ve telefonda güvenli temizlik."
 publish_to: 'none'
 
-version: 0.4.0+7
+version: 1.0.0+8
 
 environment:
   sdk: ^3.14.0
@@ -60,3 +60,4 @@ msix_config:
   logo_path: assets/brand/simge.png
   languages: tr-tr
   capabilities: runFullTrust
+  execution_alias: netice-berrak
