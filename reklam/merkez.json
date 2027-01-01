@@ -127,20 +127,24 @@
    "cook": {},
    "sonuc": {
     "netice": {
-     "ok": true
+     "ok": false,
+     "hata": "Yarım kaldı"
     },
     "kolluk": {
-     "ok": true
+     "ok": false,
+     "hata": "Yarım kaldı"
     },
     "berrak": {
-     "ok": true
+     "ok": false,
+     "hata": "Yarım kaldı"
     },
     "sepetmix": {
-     "ok": true
+     "ok": false,
+     "hata": "Yarım kaldı"
     },
     "cook": {
      "ok": false,
-     "hata": "Önce Genel bakış sayfasından Çook Tatlı Hayat'a giriş yapın"
+     "hata": "Yarım kaldı"
     }
    }
   },
@@ -315,5 +319,5 @@
    }
   }
  ],
- "guncelleme": "2027-01-01T15:34:14.180Z"
+ "guncelleme": "2027-01-01T15:34:23.843Z"
 }
