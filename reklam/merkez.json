@@ -120,34 +120,57 @@
     "5x4": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil2.jpg\",\"sigdir\"]]",
     "4x5": "[[\"reklam/site_merkez/ommyd0lpuxgq_myd0zg26_asil0.jpg\",\"sigdir\"]]"
    },
-   "cook": {},
+   "cook": {
+    "32": {
+     "id": [
+      242
+     ],
+     "imza": "gorsel|reklam/site_merkez/ommyd0lpuxgq_myd0zg26_3x1_0.jpg",
+     "tamam": true
+    },
+    "34": {
+     "id": [
+      239
+     ],
+     "imza": "gorsel|reklam/site_merkez/ommyd0lpuxgq_myd0zg26_5x4_0.jpg",
+     "tamam": true
+    },
+    "36": {
+     "id": [
+      240
+     ],
+     "imza": "gorsel|reklam/site_merkez/ommyd0lpuxgq_myd0zg26_3x1_0.jpg",
+     "tamam": true
+    },
+    "43": {
+     "id": [
+      241
+     ],
+     "imza": "gorsel|reklam/site_merkez/ommyd0lpuxgq_myd0zg26_4x1_0.jpg",
+     "tamam": true
+    }
+   },
    "sonuc": {
     "netice": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     },
     "sinav": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     },
     "kolluk": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     },
     "berrak": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     },
     "site": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     },
     "cook": {
-     "ok": false,
-     "hata": "Yarım kaldı"
+     "ok": true
     }
    }
   }
  ],
- "guncelleme": "2027-01-01T13:25:45.764Z"
+ "guncelleme": "2027-01-01T13:25:59.793Z"
 }
