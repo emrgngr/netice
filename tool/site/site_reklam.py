@@ -11,7 +11,7 @@ Kullanım: python3 tool/site/site_reklam.py build/site
 import os
 import sys
 
-KOD = '<script src="/reklam.js?v=3" defer></script>'
+KOD = '<script src="/reklam.js?v=4" defer></script>'
 
 # Kurum sayfaları (kurumlar için bölüm) reklamsızdır.
 KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}

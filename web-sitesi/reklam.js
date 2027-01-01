@@ -52,10 +52,12 @@
     serit: { ad: 'Yapışkan şerit', olcu: '1200 × 240 (5:1)', mobil: '1200 × 240 (5:1)', oran: 5 },
     kose: { ad: 'Köşe kutusu', olcu: '1280 × 720 (16:9)', mobil: '1280 × 720 (16:9)', oran: 16 / 9 },
   };
+  // Bu sayfalarda bölüm az olduğu için bu bantlar oluşmuyor (bkz. yerler()); paneller bu yerleri önermez.
+  var OLUSMAYAN = ['ekranlar_orta', 'akademi_orta', 'kilavuzlar_ust', 'kilavuzlar_orta', 'duello_ust', 'duello_orta'];
   var ALANLAR = [];
   SAYFALAR.forEach(function (s) {
     KONUMLAR.forEach(function (k) {
-      ALANLAR.push({ id: s[0] + '_' + k[0], sayfa: s[0], sayfaAd: s[1], konum: k[0], konumAd: k[1], aciklama: k[2], bicim: 'bant' });
+      ALANLAR.push({ id: s[0] + '_' + k[0], sayfa: s[0], sayfaAd: s[1], konum: k[0], konumAd: k[1], aciklama: k[2], bicim: 'bant', yok: OLUSMAYAN.indexOf(s[0] + '_' + k[0]) >= 0 });
     });
   });
   ALANLAR.push({ id: 'tum_yapiskan', sayfa: '*', sayfaAd: 'Tüm sayfalar', konum: 'yapiskan', konumAd: 'Yapışkan alt şerit', aciklama: 'Ekranın altında sabit, kapatılabilir', bicim: 'serit' });
@@ -111,7 +113,7 @@
     stilYuklendi = true;
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = '/reklam.css?v=3';
+    l.href = '/reklam.css?v=4';
     document.head.appendChild(l);
   }
 
@@ -279,6 +281,15 @@
     i.alt = alt || k.ad || '';
     i.loading = 'lazy';
     i.decoding = 'async';
+    // Görselin şekli yere uymuyorsa kesilmez: tamamı görünür, kalan yer görselin bulanık hâliyle dolar.
+    var zemin = function () {
+      if (!i.naturalWidth || !i.clientHeight) return;
+      var o = (i.clientWidth / i.clientHeight) / (i.naturalWidth / i.naturalHeight), var_ = Math.abs(o - 1) > 0.02;
+      p.classList.toggle('nr-sigdi', var_);
+      if (var_) p.style.setProperty('--nr-zemin', 'url("' + i.currentSrc.replace(/["\\\n]/g, encodeURIComponent) + '")');
+    };
+    i.addEventListener('load', zemin);
+    if ('ResizeObserver' in window) new ResizeObserver(zemin).observe(i);
     p.appendChild(i);
     return p;
   }

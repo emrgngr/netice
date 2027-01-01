@@ -162,10 +162,16 @@ test('iki içerik: her yerde seçilen içerik görünür, kimlikler çakışmaz'
   for (const id of idler) assert.equal(C.kampanyaKimligi(id), k.id);
 });
 
+test('her yerin ölçüsü yazılır: site bandı telefonda 16:9', () => {
+  const site = C.projeler(globalThis.ReklamAlanlari, SITE).find((x) => x.id === 'site');
+  assert.deepEqual(C.yerOlculeri(site, site.alanlar.find((a) => a.bicim === 'bant')).slice(0, 2), [['Bilgisayar', '4x1'], ['Telefon', '16x9']]);
+  for (const x of P) for (const a of x.alanlar) for (const [, o] of C.yerOlculeri(x, a)) assert.ok(C.OLCULER[o] && /^[\d,]+:\d+$/.test(C.oranYazi(o)), x.id + a.id);
+});
+
 test('Kolluk yerleri kendi sayfalarıyla anlatılır, sitede oluşmayan yerler listede yok', () => {
   assert.equal(C.alanBul(p('kolluk'), 'calis/serit').ad, 'Mevzuat · şerit');
   assert.equal(C.alanBul(p('sinav'), 'calis/serit').ad, 'Çalış · şerit');
-  assert.equal(C.projeler(globalThis.ReklamAlanlari, [{ ...SITE[0], id: 'duello_ust' }]).find((x) => x.id === 'site').alanlar.length, 0);
+  assert.equal(C.projeler(globalThis.ReklamAlanlari, [{ ...SITE[0], id: 'duello_ust', yok: true }]).find((x) => x.id === 'site').alanlar.length, 0);
 });
 
 test('toplu ekleme: her dosya kendi adı, bağlantısı ve kimliğiyle ayrı reklam olur', () => {
