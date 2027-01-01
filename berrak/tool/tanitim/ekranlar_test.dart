@@ -3,9 +3,11 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:berrak/core/cookies.dart';
 import 'package:berrak/core/history.dart';
 import 'package:berrak/ui/desktop/shell.dart';
 import 'package:berrak/ui/phone/phone_home.dart';
+import 'package:berrak/ui/phone/phone_swipe.dart';
 import 'package:berrak/ui/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -35,6 +37,10 @@ void main() {
   testWidgets('bilgisayar', (t) async {
     final s = desktop();
     s.prefs.theme = 'gunduz';
+    // İlk açılış: henüz bakım yapılmamış. Çerezde açık tarayıcı uyarısı olmasın.
+    final checked = s.checked;
+    s.checked = null;
+    s.cookies = CookieScan(s.cookies!.sites);
     await show(t, const Size(1360, 860), s.prefs, DesktopShell(state: s));
     await shoot(t, 'pc_ana');
     point(t, 'tara', find.byType(GoldButton));
@@ -59,10 +65,18 @@ void main() {
     await tap(t, menu('Önbellek temizliği'));
     await shoot(t, 'pc_tertemiz');
     s.junk = found;
+    s.checked = checked;
+    await tap(t, menu('Çerezler'));
+    await shoot(t, 'pc_cerez');
+    point(t, 'izleyici', find.text('İzleyicileri seç'));
+    point(t, 'cerez_kart', find.text('reklam-agi.example'));
+    await tap(t, find.text('İzleyicileri seç'));
+    await shoot(t, 'pc_cerez_secili');
+    point(t, 'cerez_sil', button('Çerezleri sil'));
     await tap(t, menu('Dosyalarım'));
     await shoot(t, 'pc_ayni');
     point(t, 'fazla', find.text('Fazla kopyaları seç'));
-    for (final x in ['Büyük dosyalar', 'Eski indirilenler', 'Boş klasörler', 'Aynı dosyalar']) {
+    for (final x in ['Büyük dosyalar', 'Eski indirilenler', 'Çöp belgeler', 'Boş klasörler', 'Aynı dosyalar']) {
       point(t, 'sekme_$x', find.text(x).first);
     }
     await tap(t, find.text('Fazla kopyaları seç'));
@@ -70,6 +84,9 @@ void main() {
     point(t, 'tasi', button('Kutuya taşı'));
     await tap(t, find.text('Büyük dosyalar').first);
     await shoot(t, 'pc_buyuk');
+    await tap(t, find.text('Çöp belgeler').first);
+    await shoot(t, 'pc_cop');
+    point(t, 'cop_dosya', find.text('ofis_kurulum.exe'));
     await tap(t, find.text('Boş klasörler').first);
     await shoot(t, 'pc_bos');
     await tap(t, menu('Geri getirme kutusu'));
@@ -79,6 +96,12 @@ void main() {
     await tap(t, item);
     await shoot(t, 'pc_kutu_secili');
     point(t, 'geri', button('Eski yerine koy'));
+    await tap(t, menu('Programlar'));
+    await shoot(t, 'pc_programlar');
+    point(t, 'kaldir', find.text('Kaldır').first);
+    await tap(t, menu('Başlangıç'));
+    await shoot(t, 'pc_baslangic');
+    point(t, 'anahtar', find.byType(Switch).first);
     await tap(t, menu('Raporlar'));
     await shoot(t, 'pc_rapor');
     point(t, 'pdf', button('PDF rapor al'));
@@ -86,6 +109,21 @@ void main() {
     await tap(t, menu('Ayarlar'));
     await shoot(t, 'pc_ayarlar');
     point(t, 'kurum', find.text('Rapor bilgileri'));
+    await reach(t, 'Zamanlanmış bakım');
+    await shoot(t, 'pc_bakim');
+    point(t, 'hafta', find.text('Her pazartesi'));
+    s.prefs.schedule = 'hafta';
+    await tap(t, menu('Ana sayfa'));
+    await tap(t, menu('Ayarlar'));
+    await reach(t, 'Zamanlanmış bakım');
+    await shoot(t, 'pc_bakim_acik');
+    await tap(t, menu('Ana sayfa'));
+    await shoot(t, 'pc_sonuc');
+    final scroll = Scrollable.of(t.element(find.text('Yer açma önerileri'))).position;
+    scroll.jumpTo(560.0.clamp(0, scroll.maxScrollExtent));
+    await t.pump();
+    await shoot(t, 'pc_oneri');
+    point(t, 'oneri', find.text('Yer açma önerileri'));
   });
 
   testWidgets('telefon', (t) async {
@@ -111,5 +149,47 @@ void main() {
     await tap(t, find.text('Büyük videolar'));
     await t.pump(const Duration(seconds: 1));
     await shoot(t, 'tel_video');
+    Future<void> back() async {
+      await tap(t, find.byTooltip('Geri').last);
+      await t.pump(const Duration(seconds: 1));
+    }
+
+    Future<void> open(String card, String image) async {
+      await reach(t, card);
+      await tap(t, find.text(card));
+      await t.pump(const Duration(seconds: 1));
+      await shoot(t, image);
+    }
+
+    await back();
+    await open('Bulanık fotoğraflar', 'tel_bulanik');
+    await back();
+    await open('Videoları küçült', 'tel_kucult');
+    await tap(t, find.text('Hepsi'));
+    await shoot(t, 'tel_kucult_secili');
+    point(t, 't_kucult', find.text('Küçült'));
+    await tap(t, find.text('Küçült'));
+    await t.pump(const Duration(seconds: 1));
+    await shoot(t, 'tel_kucultuldu');
+    point(t, 't_eski', find.text('Eskilerini sil'));
+    await back();
+    await open('Bir daha dolmasın', 'tel_rehber');
+    await back();
+    await open('Kaydırarak ayıkla', 'tel_kaydir');
+    await tap(t, find.text('Aralık 2026'));
+    await t.pump(const Duration(seconds: 1));
+    await shoot(t, 'tel_deste');
+    point(t, 't_deste', find.byType(SwipeDeck));
+    for (final (name, dx) in [('tel_deste_sag', 110.0), ('tel_deste_sol', -110.0)]) {
+      final g = await t.startGesture(t.getCenter(find.byType(SwipeDeck)));
+      await g.moveBy(Offset(dx.sign * 30, 0));
+      await g.moveBy(Offset(dx, 10));
+      await t.pump();
+      await shoot(t, name);
+      await g.up();
+      await t.pump();
+      await t.pump(const Duration(milliseconds: 400));
+      await t.pump();
+    }
   });
 }

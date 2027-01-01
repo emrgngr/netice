@@ -4,20 +4,26 @@
   {"id": "t2", "metin": "Peki, neyi sileceksiniz? Ya yanlış bir şeyi silerseniz?"},
   {"id": "t3", "metin": "Netice Berrak, bilgisayarınızda neyin yer kapladığını gösterir. Taramak hiçbir şeyi silmez."},
   {"id": "t4", "metin": "Gereksiz önbellek dosyalarını tek tuşla temizler. Şifrelerinize ve açık oturumlarınıza dokunmaz."},
+  {"id": "t10", "metin": "Sizi siteden siteye izleyen reklam çerezlerini bulur. Bunları silmek, oturumlarınızı kapatmaz."},
   {"id": "t5", "metin": "Birbirinin aynı dosyaları bulur. Her dosyadan bir kopya her zaman kalır."},
+  {"id": "t11", "metin": "Unutulmuş kurulum dosyalarını ve yarım kalan indirmeleri tek listede toplar."},
   {"id": "t6", "metin": "Yanlışlıkla bir şey mi kaldırdınız? Geri getirme kutusundan eski yerine koyun."},
-  {"id": "t7", "metin": "Telefonunuzda benzer fotoğrafları ve büyük videoları ayıklar. Fotoğraflarınız telefondan çıkmaz."},
+  {"id": "t7", "metin": "Telefonunuzda benzer ve bulanık fotoğrafları ayıklar, büyük videoları küçültür. Fotoğraflarınız telefondan çıkmaz."},
+  {"id": "t12", "metin": "Yer açmakla kalmaz. Daha fazla yer için ne yapabileceğinizi de önerir."},
   {"id": "t8", "metin": "Kurumunuz için, yapılan her temizliğin raporu da hazır."},
   {"id": "t9", "metin": "Netice Berrak. Siz onaylamadan hiçbir şey silinmez."}
  ],
  "bilgisayar": [
-  {"id": "k1", "metin": "Netice Berrak'ı açtığınızda, diskinizin ne kadar dolu olduğunu görürsünüz. Başlamak için, taramayı başlat düğmesine basın."},
+  {"id": "k1", "metin": "Netice Berrak'ı açtığınızda, diskinizin ne kadar dolu olduğunu görürsünüz. Başlamak için, genel bakımı başlat düğmesine basın."},
   {"id": "k2", "metin": "Tarama bitince önbellek dosyaları kartlar hâlinde listelenir. Temizlemek istediklerinizi işaretleyin. Tarayıcınız açıksa, önce onu kapatmanız istenir."},
   {"id": "k3", "metin": "Sağ alttaki temizle düğmesine basın ve onaylayın. Ne kadar yer açıldığını hemen görürsünüz."},
-  {"id": "k4", "metin": "Dosyalarım bölümü; büyük dosyaları, eski indirilenleri ve boş klasörleri ayrı ayrı gösterir."},
+  {"id": "k9", "metin": "Çerezler sayfasında, izleyicileri seç düğmesine basın. Yalnız reklam ve izleme çerezleri seçilir, sitelerdeki oturumlarınız açık kalır."},
+  {"id": "k4", "metin": "Dosyalarım bölümü; büyük dosyaları, eski indirilenleri, çöp belgeleri ve boş klasörleri ayrı ayrı gösterir."},
   {"id": "k5", "metin": "Aynı dosyalar sekmesinde, fazla kopyaları seç düğmesine basın. Her dosyadan bir kopya korunur. Seçtiklerinizi kutuya taşıyın."},
   {"id": "k6", "metin": "Kaldırdığınız dosyalar, geri getirme kutusunda otuz gün bekler. Yanlış bir şey kaldırdıysanız, dosyayı seçin ve eski yerine koyun."},
+  {"id": "k10", "metin": "Programlar sayfasından, kullanmadıklarınızı kaldırın. Başlangıç sayfasında, bilgisayarla birlikte açılan programları kapatıp açabilirsiniz."},
   {"id": "k7", "metin": "Raporlar bölümünde dönemi seçin ve PDF rapor alın. Kurum adını ve bilgisayarın yerini, ayarlar sayfasında yazabilirsiniz."},
+  {"id": "k11", "metin": "Ayarlardan zamanlanmış bakımı kurun. Berrak her hafta ya da her ay bakar, bulduklarını gösterir. Silme kararı hep sizindir."},
   {"id": "k8", "metin": "Hepsi bu kadar. Netice Berrak ile bilgisayarınız ferah, dosyalarınız güvende."}
  ],
  "telefon": [
@@ -25,7 +31,10 @@
   {"id": "m2", "metin": "Tarama bitince; benzer fotoğraflar, büyük videolar ve ekran görüntüleri ayrı ayrı listelenir."},
   {"id": "m3", "metin": "Benzer fotoğraflarda, kalması önerilen kare işaretlidir. Öneriler dışındakileri seç düğmesine dokunun, seçimi gözden geçirin."},
   {"id": "m4", "metin": "Sil düğmesine dokunun ve onaylayın. Yeni telefonlarda silinenler, otuz gün boyunca çöp kutusunda bekler."},
+  {"id": "m7", "metin": "Kaydırarak ayıkla bölümünde fotoğraflara tek tek bakın. Sağa kaydırdığınız kalır, sola kaydırdığınız silinecekler listesine girer."},
   {"id": "m5", "metin": "Büyük videolar, en büyükten küçüğe sıralanır. Gerekmeyenleri seçip yer açın."},
+  {"id": "m8", "metin": "Silmek istemediğiniz videoları küçültün. Küçük kopyayı izleyin, beğenirseniz eskisini silin."},
+  {"id": "m9", "metin": "Bir daha dolmasın sayfası, telefonunuzda hangi ayarları değiştireceğinizi adım adım gösterir."},
   {"id": "m6", "metin": "Fotoğraflarınız telefondan çıkmaz. Siz onaylamadan hiçbir şey silinmez."}
  ]
 }
