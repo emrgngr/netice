@@ -506,12 +506,12 @@
     }
     function alanSecici() {
       var gruplar = {};
-      NR.ALANLAR.forEach(function (a) { (gruplar[a.sayfaAd] = gruplar[a.sayfaAd] || []).push(a); });
+      NR.ALANLAR.filter(function (a) { return !a.yok || (k.alanlar || []).indexOf(a.id) >= 0; }).forEach(function (a) { (gruplar[a.sayfaAd] = gruplar[a.sayfaAd] || []).push(a); });
       return '<div class="ry-hizli">' +
         '<button type="button" data-hizli="ust">Tüm sayfaların üst bandı</button><button type="button" data-hizli="hepsi-bant">Tüm bantlar</button><button type="button" data-hizli="ana">Yalnız ana sayfa</button><button type="button" data-hizli="temizle">Temizle</button></div>' +
         '<div class="ry-alan-sec">' + Object.keys(gruplar).map(function (g) {
           return '<div class="ry-alan-sec-grup"><b>' + esc(g) + '</b><div class="ry-secim">' + gruplar[g].map(function (a) {
-            return '<label title="' + esc(a.aciklama) + ' · ' + NR.BICIMLER[a.bicim].olcu + '"><input type="checkbox" name="alan" value="' + a.id + '"' + ((k.alanlar || []).indexOf(a.id) >= 0 ? ' checked' : '') + '>' + esc(a.konumAd) + '</label>';
+            return '<label title="' + esc(a.aciklama) + ' · ' + NR.BICIMLER[a.bicim].olcu + '"><input type="checkbox" name="alan" value="' + a.id + '"' + ((k.alanlar || []).indexOf(a.id) >= 0 ? ' checked' : '') + '>' + esc(a.konumAd) + ' <small class="yr-oran">' + a_oran(a) + '</small></label>';
           }).join('') + '</div></div>';
         }).join('') + '</div>';
     }
@@ -642,7 +642,7 @@
             k[inp.dataset.yukle] = r.yol;
             if (inp.dataset.yukle === 'gorsel' && r.en && r.boy) {
               var o = r.en / r.boy, istenen = (k.alanlar || []).map(function (id) { var a = alanBul(id); return a && NR.BICIMLER[a.bicim].oran; }).filter(Boolean)[0] || 4;
-              if (Math.abs(o - istenen) / istenen > 0.25) bildir('Bilgi: görselin oranı ' + o.toFixed(2) + ':1, seçilen alan için önerilen ' + istenen.toFixed(2) + ':1. Görsel kırpılmadan sığdırılır.');
+              if (Math.abs(o - istenen) / istenen > 0.25) bildir('Bilgi: görselin oranı ' + o.toFixed(2) + ':1, seçilen alan için önerilen ' + istenen.toFixed(2) + ':1. Görsel kesilmez, boş kalan kenarlar görselin bulanık hâliyle dolar. Telefonda ayrıca 16:9 görsel ekleyebilirsiniz.');
             }
             tazele(false);
           }).catch(function (e) { bildir(e.message, true); tazele(false); });
@@ -697,11 +697,16 @@
   }
 
   // ---------- Alanlar ----------
+  function a_oran(a) { return /\((.+)\)/.exec(NR.BICIMLER[a.bicim].olcu)[1]; }
+  function olculer(a) {
+    var b = NR.BICIMLER[a.bicim], r = function (ad, m) { var x = /(\d+) × (\d+) \((.+)\)/.exec(m); return window.YerResim.olcu(ad, x[3], x[1], x[2]); };
+    return '<div class="yr-olculer">' + (b.mobil === b.olcu ? r('', b.olcu) : r('Bilgisayar', b.olcu) + r('Telefon', b.mobil)) + '</div>';
+  }
   function alanlarCiz(kap) {
     if (!S.veri.alanlar) S.veri.alanlar = null;
     var aa = S.veri.alanlar || {};
     var gruplar = [];
-    NR.ALANLAR.forEach(function (a) { var g = gruplar.filter(function (x) { return x.ad === a.sayfaAd; })[0]; if (!g) gruplar.push(g = { ad: a.sayfaAd, sayfa: a.sayfa, l: [] }); g.l.push(a); });
+    NR.ALANLAR.filter(function (a) { return !a.yok; }).forEach(function (a) { var g = gruplar.filter(function (x) { return x.ad === a.sayfaAd; })[0]; if (!g) gruplar.push(g = { ad: a.sayfaAd, sayfa: a.sayfa, l: [] }); g.l.push(a); });
     var yayinda = S.veri.kampanyalar.filter(function (k) { return durum(k)[0] === 'yayinda'; });
     kap.innerHTML = '<div class="ry-kart"><div class="ry-kart-bas"><h2>Sitedeki reklam alanları</h2><div class="row"><a class="btn ghost" href="/?reklam-alanlari=1" target="_blank" rel="noopener">Sitede çerçeveyle göster</a></div></div>' +
       '<p class="ry-ipucu">Her sayfada üst, orta ve alt bant otomatik yerleşir (kısa sayfalarda orta bant çıkmaz). Yapışkan şerit ve köşe kutusu tüm sayfalarda geçerlidir. Bir alan boşken ne görüneceğini seçebilirsiniz: hiçbir şey, "Burada reklamınız olsun" daveti ya da Google AdSense reklamı (AdSense\'te oluşturduğunuz reklam biriminin numarasıyla).</p>' +
@@ -716,7 +721,7 @@
             var zg = z ? z.a.g + z.b.g : 0, zt = z ? z.a.t + z.b.t : 0;
             return '<div class="ry-alan-satir' + (acik ? '' : ' kapali') + '" data-alan="' + a.id + '">' +
               '<label class="ry-anahtar" title="Alan açık/kapalı"><input type="checkbox" data-ac' + (acik ? ' checked' : '') + '><span></span></label>' +
-              '<div class="ry-alan-ad"><b>' + esc(a.konumAd) + '</b><small>' + esc(NR.BICIMLER[a.bicim].olcu) + ' · ' + esc(a.aciklama) + '</small></div>' +
+              '<div class="ry-alan-ad"><b>' + esc(a.konumAd) + '</b><small>' + esc(a.aciklama) + '</small>' + olculer(a) + '<span class="yr-sahne">' + window.YerResim.ekranlar('site', a.id) + '</span></div>' +
               '<div class="ry-doluluk"><span>' + (dolu.length ? dolu.length + ' kampanya yayında' : 'Boş') + '</span><div class="ry-doluluk-cubuk"><i style="width:' + Math.min(100, dolu.length * 34) + '%"></i></div><span>' + sayi(zg) + ' görülme · ' + sayi(zt) + ' tıklama</span></div>' +
               '<label>Boşken<select data-bos' + (a.sayfa === '*' ? ' disabled' : '') + '><option value="gizle"' + (bos === 'gizle' || !bos ? ' selected' : '') + '>Gizle</option><option value="davet"' + (bos === 'davet' ? ' selected' : '') + '>"Burada reklamınız olsun"</option><option value="google"' + (bos === 'google' ? ' selected' : '') + '>Google AdSense</option></select></label>' +
               '<label>AdSense birim no<input data-google inputmode="numeric" placeholder="1234567890" value="' + esc(x.google || '') + '"' + (bos === 'google' ? '' : ' disabled') + '></label>' +

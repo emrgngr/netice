@@ -128,8 +128,6 @@
     'ana_sayfa/serit': ['Ana sayfa · şerit', 'Ana sayfanın altında, menünün hemen üstünde ince bant. 1.0.7\'den sonraki Kolluk sürümünde görünür.'],
     'calis/serit': ['Mevzuat · şerit', 'Mevzuat sayfasının altında, menünün hemen üstünde ince bant. 1.0.7\'den sonraki Kolluk sürümünde görünür.'],
   };
-  // Bu sayfalarda bölüm az olduğu için bant oluşmuyor (reklam.js yerler()).
-  var SITEDE_YOK = ['ekranlar_orta', 'akademi_orta', 'kilavuzlar_ust', 'kilavuzlar_orta', 'duello_ust', 'duello_orta'];
   var SERIT_KILIDI = 'Şerit reklamlar bu uygulamada şimdilik kapalı: Apple\'daki eski sürümde sayfayı kaplıyor.';
 
   function uygulamaAlanlari(liste, kilit) {
@@ -165,7 +163,7 @@
       { id: 'berrak', ad: 'Netice Berrak', kisa: 'Temizlik uygulaması ve programı', kod: 'b', tip: 'uygulama', renk: '#0E7490', logo: 'logo/berrak.webp', depo: DEPO, dosya: 'reklam/berrak_reklamlar.json',
         alanlar: uygulamaAlanlari(uyg.berrak), onerilen: ['ana_sayfa/kart', 'onbellek/kart', 'rapor/kart', 'kutu/serit'], sure: 'en geç 1 saat', video: 40 },
       { id: 'site', ad: 'neticeoptik.com', kisa: 'Web sitesi', kod: 'w', tip: 'site', renk: '#B45309', logo: '/img/logo.png', genis: true, depo: DEPO, dosya: 'reklam/site_reklamlar.json',
-        alanlar: (site || []).filter(function (a) { return SITEDE_YOK.indexOf(a.id) < 0; }).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
+        alanlar: (site || []).filter(function (a) { return !a.yok; }).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
         onerilen: ['index_ust', 'index_alt', 'ozellikler_ust', 'indir_ust'], sure: 'en geç 5 dakika', video: 20 },
       { id: 'sepetmix', ad: 'SepetMix', kisa: 'Alışveriş uygulaması', kod: 'p', tip: 'sepetmix', renk: '#C2410C', logo: '/img/diger/sepetmix_yazi.png', genis: true, depo: 'emrgngr/sepetmix-ios', dosya: 'reklam/reklamlar.json',
         alanlar: SEPET_ALANLARI.map(function (a) { return { id: a[0], ad: a[1], aciklama: a[2], olcu: a[3], kilit: '' }; }),
@@ -206,6 +204,14 @@
       return o;
     }
     return a.olcu;
+  }
+  function oranYazi(o) { return o === '26x10' ? '2,6:1' : o.replace('x', ':'); }
+  /** Yerin ölçüleri: [[nerede, ölçü]]. Site bandı telefonda başka şekildedir; bazı yerlerde video kutusu farklıdır. */
+  function yerOlculeri(p, a) {
+    var l = sayfaBandi(p, a) ? [['Bilgisayar', a.olcu], ['Telefon', '16x9']] : [['', a.olcu]];
+    var v = alanOlcu({ tur: 'video', asil: [] }, p, a);
+    if (v !== a.olcu) l.push(['Video', v]);
+    return l;
   }
   function slaytBaglantisi(k, i) { return (k.tur === 'slider' && k.asil[i] && k.asil[i].baglanti) || k.baglanti; }
   function sayfaBandi(p, a) { return p.tip === 'site' && a.bicim === 'bant'; }
@@ -540,7 +546,7 @@
     DONEMLER: DONEMLER, donemBul: donemBul, donemAnahtar: donemAnahtar, donemAdi: donemAdi, donemDizi: donemDizi,
     parcalar: parcalar, yerSayisi: yerSayisi,
     TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, ogeOlculeri: ogeOlculeri, ogeHedefleri: ogeHedefleri, herOlcudenYer: herOlcudenYer, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
-    OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
+    OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, oranYazi: oranYazi, yerOlculeri: yerOlculeri, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     DIS_PROJELER: DIS_PROJELER, projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
   };

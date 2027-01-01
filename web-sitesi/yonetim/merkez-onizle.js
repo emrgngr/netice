@@ -91,6 +91,11 @@ window.MerkezOnizle = function (M) {
     if (alan === 'acilis') { var p = el('div', 'oz-perde'), y = yer(); if (oran > 1) y.style.width = '92%'; p.appendChild(y); s.appendChild(p); }
     return s;
   }
+  /** Reklam yerleri listesi için SepetMix ekranının küçültülmüş hâli. */
+  function sepetKucuk(alan) {
+    var k = el('span', 'yr yr-tel yr-canli'), s = sepetEkran(alan, { tur: 'bos' }); s.setAttribute('aria-hidden', 'true');
+    k.appendChild(s); k.appendChild(el('em', '', 'Telefon')); return k;
+  }
   function siteEkran(p, cihaz, alan, i) {
     var a = C.alanBul(p, alan), sayfa = alan.replace(/_(ust|orta|alt|yapiskan|kose)$/, ''), f = el('iframe', 'oz-site');
     var tam = function (u) { return !u || /^(blob|data|https):/.test(u) ? u : C.RAW + 'reklam/site_' + u; };
@@ -136,7 +141,7 @@ window.MerkezOnizle = function (M) {
       if (a && a.kilit) not = a.kilit;
       M.$$('[data-cihaz]', kap).forEach(function (b) { if (b.tagName === 'BUTTON') { b.setAttribute('aria-pressed', String(b.dataset.cihaz === c)); b.disabled = p.tip === 'sepetmix' && b.dataset.cihaz === 'pc'; } });
       M.$$('.oz-liste button', kap).forEach(function (b) { var bu_ = +b.dataset.n === su; if (bu_) { b.setAttribute('aria-current', 'true'); b.scrollIntoView({ block: 'nearest' }); } else b.removeAttribute('aria-current'); });
-      M.$('select', kap).value = su; M.$('#oz-not', kap).textContent = not; M.$('#oz-alt', kap).textContent = p.ad + ' · ' + ad(y) + (a && a.aciklama ? ' · ' + a.aciklama : '');
+      M.$('select', kap).value = su; M.$('#oz-not', kap).textContent = not; M.$('#oz-alt', kap).textContent = p.ad + ' · ' + ad(y) + (a && a.aciklama ? ' · ' + a.aciklama : '') + (a ? ' · ' + C.yerOlculeri(p, a).map(function (x) { var u = C.OLCULER[x[1]]; return (x[0] ? x[0] + ' ' : '') + C.oranYazi(x[1]) + ' (' + u.en + '×' + u.boy + ')'; }).join(', ') : '');
       zamanlar.forEach(clearInterval); zamanlar = []; sahne.innerHTML = '<div class="oz-bekle">Hazırlanıyor…</div>'; sahne.dataset.cihaz = c; sigdir();
       Promise.resolve().then(y.icerik).then(function (i) {
         if (!kap || bu !== sira) return;
@@ -172,5 +177,5 @@ window.MerkezOnizle = function (M) {
   /** Projenin kendi panelinden girilmiş kayıt (M.projeKayitlari satırı). */
   function eski(p, r, sec) { ac(r.ad, r.alanlar.map(function (a) { return { p: p.id, alan: a, icerik: function () { return icerik(p, r.ham, a); } }; }), Math.max(0, r.alanlar.indexOf(sec))); }
   function yer(p, alan) { ac('Reklam yeri', p.alanlar.map(function (a) { return { p: p.id, alan: a.id, icerik: function () { return { tur: 'bos' }; } }; }), p.alanlar.map(function (a) { return a.id; }).indexOf(alan)); }
-  return { kampanya: kampanya, eski: eski, yer: yer, kapat: kapat, acik: function () { return !!kap; } };
+  return { sepetKucuk: sepetKucuk, kampanya: kampanya, eski: eski, yer: yer, kapat: kapat, acik: function () { return !!kap; } };
 };

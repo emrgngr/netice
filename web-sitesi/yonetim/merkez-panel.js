@@ -90,26 +90,27 @@ window.MerkezPanel = function (M) {
     var say = p.alanlar.filter(function (a) { return dolu[a.id]; }).length;
     kap.innerHTML = '<div class="ry-suzgec">' + M.PROJELER.map(function (x) { return '<button class="ry-cip rm-logolu" type="button" data-yp="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + M.nisan(x) + esc(x.ad) + '<span class="n">' + x.alanlar.length + '</span></button>'; }).join('') + '</div>' +
       '<div class="ry-kart"><div class="rm-arac"><input type="search" id="yer-ara" placeholder="Yer ara" aria-label="Yer ara" value="' + esc(yerSuz.ara) + '"><div class="ry-suzgec">' + [['', 'Hepsi', p.alanlar.length], ['dolu', 'Dolu', say], ['bos', 'Boş', p.alanlar.length - say]].map(function (x) { return '<button class="ry-cip" type="button" data-yd="' + x[0] + '" aria-pressed="' + (yerSuz.durum === x[0]) + '">' + x[1] + '<span class="n">' + x[2] + '</span></button>'; }).join('') + '</div></div>' +
-      '<div class="ry-doluluk"><div class="ry-doluluk-cubuk"><i style="width:' + 100 * say / p.alanlar.length + '%"></i></div><span>' + p.alanlar.length + ' yerin ' + say + ' tanesinde reklam var.</span></div><div id="yer-liste" class="rm-yerlistesi"></div></div>';
+      '<div class="ry-doluluk"><div class="ry-doluluk-cubuk"><i style="width:' + 100 * say / p.alanlar.length + '%"></i></div><span>' + p.alanlar.length + ' yerin ' + say + ' tanesinde reklam var.</span></div><div class="ry-suzgec yr-suz"><span>Orana göre:</span>' + [['', 'Hepsi', p.alanlar.length]].concat(Object.keys(C.OLCULER).map(function (o) { return [o, C.oranYazi(o), p.alanlar.filter(function (a) { return a.olcu === o; }).length]; }).filter(function (x) { return x[2]; })).map(function (x) { return '<button class="ry-cip" type="button" data-yo="' + x[0] + '" aria-pressed="' + ((yerSuz.olcu || '') === x[0]) + '">' + x[1] + '<span class="n">' + x[2] + '</span></button>'; }).join('') + '</div><div id="yer-liste" class="rm-yerlistesi"></div></div>';
     function liste() {
       var ara = yerSuz.ara.toLocaleLowerCase('tr');
-      var l = p.alanlar.filter(function (a) { return (!yerSuz.durum || !!dolu[a.id] === (yerSuz.durum === 'dolu')) && (!ara || (a.ad + ' ' + a.aciklama).toLocaleLowerCase('tr').indexOf(ara) >= 0); });
+      var l = p.alanlar.filter(function (a) { return (!yerSuz.olcu || a.olcu === yerSuz.olcu) && (!yerSuz.durum || !!dolu[a.id] === (yerSuz.durum === 'dolu')) && (!ara || (a.ad + ' ' + a.aciklama).toLocaleLowerCase('tr').indexOf(ara) >= 0); });
       $('#yer-liste', kap).innerHTML = l.length ? l.map(function (a) {
-        var d = dolu[a.id] || [], y = ((window.ReklamYerleri || {})[p.id] || {}).tel, r = y && y[a.id], u = C.OLCULER[a.olcu];
-        // Küçük ekran: reklamın sayfadaki yeri görünecek biçimde kırpılır.
-        var resim = r ? '<span class="rm-minik" style="background-image:url(yer/' + p.id + '_tel_' + a.id.replace(/\//g, '_') + '.webp?v=' + window.ReklamYerleri.surum + ');background-position:0 ' + Math.max(0, Math.min(100, 100 * (r[1] + r[3] / 2 - 0.25) / 0.5)) + '%"></span>' : '<span class="rm-minik bos">' + M.nisan(p) + '</span>';
-        return '<article class="rm-yerkart" data-alan="' + esc(a.id) + '"><button type="button" class="rm-minik-dugme" data-yer-on aria-label="' + esc(a.ad) + ' önizlemesi">' + resim + '</button><div class="rm-yerbilgi"><b>' + esc(a.ad) + '</b><small>' + esc(a.aciklama || '') + '</small><small>' + u.ad + ' · ' + u.en + '×' + u.boy + ' · görsel, slider ya da video</small>' +
+        var d = dolu[a.id] || [], ekran = window.YerResim.ekranlar(p.id, a.id);
+        var resim = '<span class="yr-sahne">' + (ekran || (p.tip === 'sepetmix' ? '' : M.nisan(p))) + '</span>';
+        return '<article class="rm-yerkart" data-alan="' + esc(a.id) + '"><button type="button" class="rm-minik-dugme" data-yer-on aria-label="' + esc(a.ad) + ' önizlemesi">' + resim + '</button><div class="rm-yerbilgi"><b>' + esc(a.ad) + '</b><small>' + esc(a.aciklama || '') + '</small><div class="yr-olculer">' + C.yerOlculeri(p, a).map(function (x) { var u = C.OLCULER[x[1]]; return window.YerResim.olcu(x[0], C.oranYazi(x[1]), u.en, u.boy); }).join('') + '</div>' +
           (d.length ? '<div class="rm-yerler">' + d.slice(0, 3).map(function (r2, i) { return '<button type="button" class="rm-yer rm-yerbag" style="--renk:' + p.renk + '" data-dolu="' + i + '">' + esc(r2.ad) + '</button>'; }).join('') + (d.length > 3 ? '<span class="rm-yer" style="--renk:' + p.renk + '">+' + (d.length - 3) + '</span>' : '') + '</div>' : '') + '</div>' +
           (a.kilit ? '<span class="ry-ipucu" title="' + esc(a.kilit) + '">Şimdilik kapalı</span>' : '<button class="btn ' + (d.length ? 'ghost' : 'primary') + '" type="button" data-yer-ekle>Reklam ekle</button>') + '</article>';
       }).join('') : '<div class="ry-bos">Bu süzgece uyan yer yok.</div>';
       $$('.rm-yerkart', kap).forEach(function (el) {
+        if (p.tip === 'sepetmix') $('.yr-sahne', el).appendChild(M.onizle.sepetKucuk(el.dataset.alan));
         var id = el.dataset.alan, ek = $('[data-yer-ekle]', el);
         $('[data-yer-on]', el).onclick = function () { if (dolu[id]) M.kayitOnizle(p, dolu[id][0], id); else M.onizle.yer(p, id); };
         $$('[data-dolu]', el).forEach(function (b) { b.onclick = function () { M.kayitOnizle(p, dolu[id][+b.dataset.dolu], id); }; });
         if (ek) ek.onclick = function () { var h = {}; h[p.id] = [id]; M.duzenleyici(null, { hedefler: h }); };
       });
     }
-    $$('[data-yp]', kap).forEach(function (b) { b.onclick = function () { yerSuz.proje = b.dataset.yp; yerler(kap); }; });
+    $$('[data-yp]', kap).forEach(function (b) { b.onclick = function () { yerSuz.proje = b.dataset.yp; yerSuz.olcu = ''; yerler(kap); }; });
+    $$('[data-yo]', kap).forEach(function (b) { b.onclick = function () { yerSuz.olcu = b.dataset.yo; yerler(kap); }; });
     $$('[data-yd]', kap).forEach(function (b) { b.onclick = function () { yerSuz.durum = b.dataset.yd; yerler(kap); }; });
     $('#yer-ara', kap).oninput = function (e) { yerSuz.ara = e.target.value; liste(); };
     liste();

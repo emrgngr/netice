@@ -6,7 +6,12 @@
 .nr-reklam:hover { transform: translateY(-2px); box-shadow: 0 26px 60px -30px rgba(6, 44, 34, .55); }
 .nr-reklam a { color: inherit; text-decoration: none; display: block; }
 .nr-reklam img, .nr-reklam video { display: block; width: 100%; height: auto; }
-.nr-bicim-bant .nr-gorsel-ic img { max-height: 340px; object-fit: cover; }
+.nr-reklam picture { position: relative; display: block; overflow: hidden; height: 100%; }
+.nr-reklam picture img { position: relative; object-fit: contain; }
+.nr-bicim-bant picture img { max-height: 340px; }
+.nr-bicim-serit picture img { max-height: 128px; }
+.nr-slider picture img { height: 100%; }
+.nr-sigdi::before { content: ""; position: absolute; inset: -24px; background: var(--nr-zemin) center / cover; filter: blur(18px) brightness(.85); }
 .nr-etiket {
   position: absolute; top: 8px; left: 8px; z-index: 3; pointer-events: none;
   font: 600 .6rem/1 var(--body, system-ui); letter-spacing: .08em; text-transform: uppercase;
