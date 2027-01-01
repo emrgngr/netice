@@ -2,6 +2,152 @@
  "surum": 1,
  "kampanyalar": [
   {
+   "id": "ommyd5sovis2",
+   "ad": "Çook Tatlı Hayat_ Lezzetli Keşifler-3",
+   "tanitilan": "cook",
+   "tur": "gorsel",
+   "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+   "dugme": "",
+   "kod": "",
+   "baslangic": "",
+   "bitis": "",
+   "dil": "tr",
+   "diller": [],
+   "sure": 4,
+   "gecis": "kaydir",
+   "ortakGecis": false,
+   "ses": "sessiz",
+   "tekrar": true,
+   "zemin": "#000000",
+   "gunler": [],
+   "saat": null,
+   "gunlukSinir": 0,
+   "oncelik": "normal",
+   "cihaz": "hepsi",
+   "geriSayim": false,
+   "aktif": true,
+   "hedefler": {
+    "cook": [],
+    "netice": [
+     "ana_sayfa/kart",
+     "ana_sayfa/serit",
+     "sinav/kart",
+     "sinav/serit"
+    ],
+    "sepetmix": [
+     "vitrin",
+     "ana_ici",
+     "liste_arasi",
+     "urun_ici"
+    ],
+    "site": [
+     "index_ust",
+     "index_alt",
+     "ozellikler_ust",
+     "indir_ust"
+    ],
+    "berrak": [
+     "ana_sayfa/kart",
+     "onbellek/kart",
+     "rapor/kart",
+     "kutu/serit"
+    ],
+    "kolluk": [
+     "konu/kart",
+     "sonuc/kart",
+     "profil/kart",
+     "hap/hap_kart"
+    ],
+    "sinav": [
+     "ana_sayfa/kart",
+     "konu/kart",
+     "sonuc/kart",
+     "hap/hap_kart"
+    ]
+   },
+   "asil": [
+    {
+     "yol": "reklam/site_merkez/ommyd5sovis2_myd61xjr_asil0.jpg",
+     "en": 1122,
+     "boy": 1402,
+     "boyut": 506491
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd5sovis2_myd61xjr_asil1.jpg",
+     "en": 2172,
+     "boy": 724,
+     "boyut": 440328
+    },
+    {
+     "yol": "reklam/site_merkez/ommyd5sovis2_myd61xjr_asil2.jpg",
+     "en": 1672,
+     "boy": 941,
+     "boyut": 424566
+    }
+   ],
+   "uyar": {},
+   "dosya": {
+    "16x9": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_16x9_0.jpg"
+    ],
+    "5x1": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_5x1_0.jpg"
+    ],
+    "4x1": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_4x1_0.jpg"
+    ],
+    "3x1": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_3x1_0.jpg"
+    ],
+    "12x5": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_12x5_0.jpg"
+    ],
+    "2x1": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_2x1_0.jpg"
+    ],
+    "4x5": [
+     "reklam/site_merkez/ommyd5sovis2_myd61xjr_4x5_0.jpg"
+    ]
+   },
+   "poster": "",
+   "imza": {
+    "16x9": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil2.jpg\",\"kirp\"]]",
+    "5x1": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil1.jpg\",\"sigdir\"]]",
+    "4x1": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil1.jpg\",\"sigdir\"]]",
+    "3x1": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil1.jpg\",\"kirp\"]]",
+    "12x5": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil1.jpg\",\"sigdir\"]]",
+    "2x1": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil2.jpg\",\"kirp\"]]",
+    "4x5": "[[\"reklam/site_merkez/ommyd5sovis2_myd61xjr_asil0.jpg\",\"kirp\"]]"
+   },
+   "cook": {},
+   "sonuc": {
+    "netice": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "sinav": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "kolluk": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "berrak": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "site": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    },
+    "sepetmix": {
+     "ok": false,
+     "hata": "Yarım kaldı"
+    }
+   }
+  },
+  {
    "id": "ommyd5moq5dy",
    "ad": "Netice Sınav_ Hedefine Ulaş-3",
    "tanitilan": "sinav",
@@ -483,5 +629,5 @@
    }
   }
  ],
- "guncelleme": "2027-01-01T15:38:19.118Z"
+ "guncelleme": "2027-01-01T15:47:41.217Z"
 }
