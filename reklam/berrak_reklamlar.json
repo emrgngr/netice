@@ -1,0 +1,129 @@
+{
+ "surum": 2,
+ "guncelleme": "2027-01-01T08:00:00.000Z",
+ "ayarlar": {
+  "istatistik": true
+ },
+ "reklamlar": [
+  {
+   "id": "b0101neticek",
+   "ad": "Netice · kart",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_netice_kart.jpg",
+   "baglanti": "https://www.neticeoptik.com/",
+   "bicim": "kart",
+   "sayfalar": [
+    "ana_sayfa",
+    "onbellek",
+    "rapor"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "b0101sinavk",
+   "ad": "Netice Sınav · kart",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_sinav_kart.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "bicim": "kart",
+   "sayfalar": [
+    "ana_sayfa",
+    "onbellek",
+    "rapor"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "b0101kollukk",
+   "ad": "Netice Kolluk · kart",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_kolluk_kart.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-kolluk",
+   "bicim": "kart",
+   "sayfalar": [
+    "ana_sayfa",
+    "onbellek",
+    "rapor"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "b0101netices",
+   "ad": "Netice · serit",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_netice_serit.jpg",
+   "baglanti": "https://www.neticeoptik.com/",
+   "bicim": "serit",
+   "sayfalar": [
+    "kutu"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "b0101sinavs",
+   "ad": "Netice Sınav · serit",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_sinav_serit.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "bicim": "serit",
+   "sayfalar": [
+    "kutu"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  },
+  {
+   "id": "b0101kolluks",
+   "ad": "Netice Kolluk · serit",
+   "tur": "gorsel",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/berrak_medya/b0101_kolluk_serit.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-kolluk",
+   "bicim": "serit",
+   "sayfalar": [
+    "kutu"
+   ],
+   "aktif": true,
+   "sure": 12,
+   "diller": [
+    "tr"
+   ],
+   "ulkeler": [
+    "TR"
+   ]
+  }
+ ]
+}
