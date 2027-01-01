@@ -102,6 +102,24 @@ class _SettingsPageState extends State<SettingsPage> {
         ),
         Panel(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            title(Icons.event_repeat_rounded, 'Zamanlanmış bakım'),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final e in const {'hafta': 'Her pazartesi', 'ay': 'Her ayın biri', '': 'Kapalı'}.entries)
+                Choice(e.value, s.prefs.schedule == e.key, () async {
+                  final ok = await s.setSchedule(e.key);
+                  if (!context.mounted) return;
+                  toast(context, !ok
+                      ? 'Zamanlama kurulamadı. Kurumunuzun güvenlik ayarı engellemiş olabilir.'
+                      : e.key.isEmpty ? 'Zamanlanmış bakım kapatıldı.' : 'Zamanlanmış bakım kuruldu.');
+                }),
+            ]),
+            const SizedBox(height: 12),
+            Text('Günü gelince saat 12.00\'de program açılır, bilgisayara bakar ve bulduklarını gösterir. Bilgisayar kapalıysa sonraki açılışta bakar. Kendiliğinden hiçbir şey silinmez.',
+                style: ts(13, c.sub)),
+          ]),
+        ),
+        Panel(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             title(Icons.account_balance_rounded, 'Rapor bilgileri'),
             field('Kurum adı', 'Raporun başında yazar, boş bırakılabilir', org),
             field('Bilgisayarın adı ya da yeri', 'Örnek: Bilgisayar laboratuvarı, 12 numara', device),
@@ -114,7 +132,8 @@ class _SettingsPageState extends State<SettingsPage> {
             for (final t in const [
               'Windows ve program dosyaları',
               'Kayıt defteri (yalnız siz bir başlangıç programını açıp kapatınca tek işaret yazılır)',
-              'Şifreler, tarayıcı geçmişi ve açık oturumlar',
+              'Şifreler ve tarayıcı geçmişi',
+              'Açık oturumlar (yalnız siz bir sitenin çerezini seçip silerseniz kapanır)',
               'Yalnız bulutta duran dosyalar',
               'Taramadan sonra değişmiş dosyalar',
               'Bir dosyanın son kalan kopyası',

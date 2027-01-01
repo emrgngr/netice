@@ -12,7 +12,9 @@ import '../../core/native.dart';
 import '../../core/phone_library.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import 'phone_guide.dart';
 import 'phone_lists.dart';
+import 'phone_shrink.dart';
 import 'phone_swipe.dart';
 import 'phone_tools.dart';
 
@@ -185,6 +187,7 @@ class _PhoneHomeState extends State<PhoneHome> {
                 ),
               ),
             if (s != null) _map(c, s),
+            if (s != null) ..._tips(c, s),
             _head(c, 'Fotoğraf ve videolar'),
             _swipe(c, s),
             const SizedBox(height: 12),
@@ -200,6 +203,9 @@ class _PhoneHomeState extends State<PhoneHome> {
               _shots(c, 'film', Icons.movie_rounded, 'Büyük videolar', '30 MB\'tan büyükler', s, s?.videos,
                   s == null ? '' : '${count(s.videos.length)} video',
                   () => ShotListPage('Büyük videolar', 'En büyükler üstte', s!.videos, lib)),
+              _card(c, 'kucult', Icons.compress_rounded, 'Videoları küçült',
+                  s == null ? 'Silmeden yer açın' : '${count(ShrinkTo.hd.worth(s.all).length)} video küçülebilir',
+                  s == null ? null : _gain(s), busy ? null : s == null ? _scan : _gain(s) == 0 ? null : () => _shrink(s)),
               _shots(c, 'ekran', Icons.screenshot_rounded, 'Ekran görüntüleri', 'Unutulanlar', s, s?.screenshots,
                   s == null ? '' : '${count(s.screenshots.length)} görüntü',
                   () => ShotListPage('Ekran görüntüleri', 'En eskiler üstte', s!.screenshots, lib)),
@@ -231,6 +237,8 @@ class _PhoneHomeState extends State<PhoneHome> {
             ]),
             _head(c, 'Telefonunuz'),
             CardGrid(minWidth: 150, maxColumns: 3, gap: 12, children: [
+              _card(c, 'oneri', Icons.lightbulb_rounded, 'Bir daha dolmasın', 'Çerez, sohbet ve kamera ayarları için kısa yollar.', null,
+                  () => _show(const GuidePage())),
               _card(c, 'durum', Icons.monitor_heart_rounded, 'Telefon durumu', 'Pil, sıcaklık, bellek ve öneriler.', null,
                   () => _show(StatusPage(lib, disk))),
               _card(c, 'rapor', Icons.history_rounded, 'Geçmiş', month > 0 ? 'Bu ay ${bytes(month)} yer açtınız.' : 'Ne zaman, ne kadar yer açtınız?', null,
@@ -255,6 +263,56 @@ class _PhoneHomeState extends State<PhoneHome> {
         ),
       ),
     );
+  }
+
+  int _gain(PhoneScan s) => ShrinkTo.hd.worth(s.all).fold(0, (a, v) => a + v.size - ShrinkTo.hd.estimate(v.seconds));
+
+  Future<void> _shrink(PhoneScan s) => _open('Küçültülen videolar', ShrinkPage(s.all.where((x) => x.video).toList(), lib));
+
+  /// Taramada bulunanlardan en çok yer açacak dört iş, büyükten küçüğe.
+  List<Widget> _tips(C c, PhoneScan s) {
+    int sum(Iterable<Shot> l) => l.fold(0, (a, b) => a + b.size);
+    final l = [
+      (Icons.movie_rounded, 'Büyük videolara bakın', '${count(s.videos.length)} video en çok yeri kaplıyor.', sum(s.videos),
+          () => _open('Büyük videolar', ShotListPage('Büyük videolar', 'En büyükler üstte', s.videos, lib))),
+      (Icons.compress_rounded, 'Videoları küçültün', 'Silmeye kıyamadıklarınız için. Görüntü biraz yumuşar.', _gain(s), () => _shrink(s)),
+      (Icons.copy_rounded, 'Aynı fotoğrafların fazlasını silin', 'Birebir kopyalar, birer tanesi kalır.', sum(s.same.expand((g) => g.skip(1))),
+          () => _open('Aynı fotoğraflar', SimilarPage(s.same, lib, exact: true))),
+      (Icons.photo_library_rounded, 'Seri çekimlerden birini seçin', '${count(s.similar.length)} grupta birbirine benzeyen kareler var.',
+          sum(s.similar.expand((g) => g.skip(1))), () => _open('Benzer fotoğraflar', SimilarPage(s.similar, lib))),
+      if (_android)
+        (Icons.forum_rounded, 'WhatsApp medyasını ayıklayın', 'Gruplardan gelen ve unutulan fotoğraf ve videolar.', sum(s.chat),
+            () => _open('WhatsApp medyası', ShotListPage('WhatsApp medyası', 'En büyükler üstte', s.chat, lib,
+                note: 'Silinen fotoğraf ve videolar WhatsApp sohbetinde de açılmaz.'))),
+      (Icons.screenshot_rounded, 'Eski ekran görüntülerini silin', '${count(s.screenshots.length)} ekran görüntüsü birikmiş.', sum(s.screenshots),
+          () => _open('Ekran görüntüleri', ShotListPage('Ekran görüntüleri', 'En eskiler üstte', s.screenshots, lib))),
+    ].where((t) => t.$4 >= 20 << 20).toList()
+      ..sort((a, b) => b.$4.compareTo(a.$4));
+    if (l.isEmpty) return const [];
+    return [
+      _head(c, 'Yer açma önerileri'),
+      for (final (i, t) in l.take(4).indexed)
+        Padding(
+          padding: EdgeInsets.only(top: i == 0 ? 0 : 10),
+          child: Panel(
+            padding: const EdgeInsets.all(15), onTap: busy ? null : t.$5,
+            child: Row(children: [
+              IconDisc(t.$1, size: 46),
+              const SizedBox(width: 13),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(t.$2, style: ts(15, c.ink, FontWeight.w800, 1.3)),
+                  const SizedBox(height: 2),
+                  Text(t.$3, style: ts(13, c.sub, FontWeight.w500, 1.35)),
+                  const SizedBox(height: 8),
+                  Pill('En çok ${bytes(t.$4)}'),
+                ]),
+              ),
+              Icon(Icons.arrow_forward_rounded, color: c.em, size: 20),
+            ]),
+          ),
+        ),
+    ];
   }
 
   bool get _android => Platform.isAndroid || widget.library != null;

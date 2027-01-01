@@ -5,6 +5,7 @@ import '../../core/app_state.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'box_page.dart';
+import 'cookies_page.dart';
 import 'files_page.dart';
 import 'home_page.dart';
 import 'junk_page.dart';
@@ -13,12 +14,12 @@ import 'report_page.dart';
 import 'settings_page.dart';
 import 'tools_pages.dart';
 
-/// Sayfa sırası; menü ve yönlendirmeler bu numaraları kullanır.
-const pHome = 0, pJunk = 1, pFiles = 2, pMap = 3, pPrograms = 4, pStartup = 5, pStatus = 6, pBox = 7, pReport = 8, pSettings = 9;
+export '../../core/app_state.dart' show pHome, pJunk, pBox, pReport;
 
 const pages = [
   ('Ana sayfa', Icons.home_rounded),
   ('Önbellek temizliği', Icons.auto_awesome),
+  ('Çerezler', Icons.cookie_rounded),
   ('Dosyalarım', Icons.folder_copy_rounded),
   ('Disk haritası', Icons.dashboard_rounded),
   ('Programlar', Icons.apps_rounded),
@@ -39,7 +40,11 @@ class DesktopShell extends StatefulWidget {
 
 class _DesktopShellState extends State<DesktopShell> {
   late int page = widget.initial;
-  void go(int i) => setState(() => page = i);
+  int tab = 0;
+  void go(int i, [int t = 0]) => setState(() {
+        page = i;
+        tab = t;
+      });
 
   @override
   Widget build(BuildContext context) {
@@ -55,7 +60,8 @@ class _DesktopShellState extends State<DesktopShell> {
               builder: (_, _) => switch (page) {
                 pHome => HomePage(s, go),
                 pJunk => JunkPage(s, go),
-                pFiles => FilesPage(s, go),
+                pCookies => CookiesPage(s),
+                pFiles => FilesPage(s, go, initialTab: tab),
                 pMap => MapPage(s),
                 pPrograms => ProgramsPage(s),
                 pStartup => StartupPage(s),

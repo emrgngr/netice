@@ -47,9 +47,14 @@ class _FilesPageState extends State<FilesPage> {
     if (mounted && s.files != null) setState(() => shown = 60);
   }
 
+  /// Çöp belgelerde seçili tür; boşsa hepsi.
+  String kind = '';
+  List<FoundFile> _list(FileScan f) =>
+      tab == 1 ? f.large : tab == 2 ? f.old : [for (final d in f.junkDocs) if (kind.isEmpty || d.kind == kind) d.file];
+
   int get _size {
     final f = s.files!;
-    final list = tab == 0 ? f.duplicates.expand((d) => d.files) : (tab == 1 ? f.large : f.old);
+    final list = tab == 0 ? f.duplicates.expand((d) => d.files) : _list(f);
     return list.where((x) => selected.contains(x.path)).fold(0, (a, b) => a + b.size);
   }
 
@@ -69,8 +74,8 @@ class _FilesPageState extends State<FilesPage> {
     if (!ok || !mounted) return;
     final MoveResult r = tab == 0
         ? s.moveCopies(selected)
-        : s.moveFiles([for (final x in tab == 1 ? f.large : f.old) if (selected.contains(x.path)) x],
-            tab == 1 ? 'Büyük dosyalar' : 'Eski indirilenler');
+        : s.moveFiles([for (final x in _list(f)) if (selected.contains(x.path)) x],
+            tab == 1 ? 'Büyük dosyalar' : tab == 2 ? 'Eski indirilenler' : 'Çöp belgeler');
     setState(selected.clear);
     toast(context,
         '${count(r.moved)} dosya kutuya taşındı (${bytes(r.size)}).'
@@ -164,24 +169,26 @@ class _FilesPageState extends State<FilesPage> {
       ('Aynı dosyalar', f.duplicates.length, f.duplicates.fold(0, (a, b) => a + b.waste)),
       ('Büyük dosyalar', f.large.length, sum(f.large)),
       ('Eski indirilenler', f.old.length, sum(f.old)),
+      ('Çöp belgeler', f.junkDocs.length, sum([for (final d in f.junkDocs) d.file])),
       ('Boş klasörler', f.emptyDirs.length, 0),
     ];
     return [
       const SizedBox(height: 20),
-      CardGrid(minWidth: 205, children: [
-        for (var i = 0; i < 4; i++)
+      CardGrid(minWidth: 190, maxColumns: 5, children: [
+        for (var i = 0; i < 5; i++)
           Panel(
             selected: tab == i, padding: const EdgeInsets.all(18),
             onTap: () => setState(() {
               tab = i;
               shown = 60;
+              kind = '';
               selected.clear();
             }),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(tabs[i].$1, style: ts(14.5, tab == i ? c.em : c.sub, FontWeight.w700)),
               const SizedBox(height: 4),
-              Text(i == 3 ? count(tabs[i].$2) : bytes(tabs[i].$3), style: ts(24, c.ink, FontWeight.w800, 1.2)),
-              Text(i == 0 ? '${count(tabs[i].$2)} dosyanın fazla kopyası' : i == 3 ? 'klasör' : '${count(tabs[i].$2)} dosya',
+              Text(i == 4 ? count(tabs[i].$2) : bytes(tabs[i].$3), style: ts(24, c.ink, FontWeight.w800, 1.2)),
+              Text(i == 0 ? '${count(tabs[i].$2)} dosyanın fazla kopyası' : i == 4 ? 'klasör' : '${count(tabs[i].$2)} dosya',
                   style: ts(13, c.sub)),
             ]),
           ),
@@ -196,6 +203,7 @@ class _FilesPageState extends State<FilesPage> {
         0 => _copies(c, f),
         1 => _files(f.large, 'Bu boyutta dosya yok', 'Sınırı küçültüp yeniden tarayabilirsiniz.'),
         2 => _files(f.old, 'Eski indirilen yok', 'İndirilenler klasörünüz güncel görünüyor.'),
+        3 => _junkDocs(c, f),
         _ => _emptyDirs(c, f),
       },
     ];
@@ -274,7 +282,40 @@ class _FilesPageState extends State<FilesPage> {
   String _short(String folder) =>
       p.isWithin(s.places.home, folder) ? p.relative(folder, from: s.places.home) : folder;
 
-  List<Widget> _files(List<FoundFile> list, String none, String noneText) {
+  List<Widget> _junkDocs(C c, FileScan f) {
+    if (f.junkDocs.isEmpty) {
+      return const [EmptyNote('cop', Icons.check_circle_rounded, 'Çöp belge yok', 'Kurulum artığı, yarım kalmış indirme ya da boş belge bulunmadı.')];
+    }
+    final kinds = [for (final k in JunkDoc.names.keys) if (f.junkDocs.any((d) => d.kind == k)) k];
+    final list = _list(f);
+    return [
+      Panel(
+        color: c.emSoft, padding: const EdgeInsets.all(18),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('İşi bitmiş görünen dosyalar. Saklamak istediğiniz bir kurulum dosyası varsa işaretlemeyin. Seçtikleriniz önce geri getirme kutusuna gider.',
+              style: ts(14.5, c.ink, FontWeight.w600)),
+          const SizedBox(height: 14),
+          Wrap(spacing: 9, runSpacing: 9, crossAxisAlignment: WrapCrossAlignment.center, children: [
+            for (final k in ['', ...kinds])
+              Choice(k.isEmpty ? 'Hepsi' : '${JunkDoc.names[k]} (${count(f.junkDocs.where((d) => d.kind == k).length)})', kind == k,
+                  () => setState(() {
+                        kind = k;
+                        selected.clear();
+                      })),
+            FilledButton(
+                onPressed: () => setState(() => selected
+                  ..clear()
+                  ..addAll([for (final x in list) x.path])),
+                child: const Text('Listedekileri seç')),
+          ]),
+        ]),
+      ),
+      const SizedBox(height: 14),
+      ..._files(list, '', '', {for (final d in f.junkDocs) d.file.path: d.kind}),
+    ];
+  }
+
+  List<Widget> _files(List<FoundFile> list, String none, String noneText, [Map<String, String> why = const {}]) {
     final c = C.of(context);
     if (list.isEmpty) return [EmptyNote('geri', Icons.check_circle_rounded, none, noneText)];
     return [
@@ -293,6 +334,12 @@ class _FilesPageState extends State<FilesPage> {
                   Text(_short(x.folder), style: ts(12.5, c.sub, FontWeight.w500, 1.3)),
                   const SizedBox(height: 3),
                   Text('${bytes(x.size)} · ${day(x.modified)}', style: ts(13, c.em, FontWeight.w800)),
+                  if (why[x.path] case final k?) ...[
+                    const SizedBox(height: 7),
+                    Pill(JunkDoc.names[k]!, color: c.goldInk, bg: c.goldSoft),
+                    const SizedBox(height: 4),
+                    Text(JunkDoc.why[k]!, style: ts(12.5, c.sub, FontWeight.w500, 1.3)),
+                  ],
                 ]),
               ),
               Column(mainAxisAlignment: MainAxisAlignment.center, children: [

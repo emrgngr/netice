@@ -25,12 +25,60 @@ class DuplicateSet {
   int get waste => size * (files.length - 1);
 }
 
+/// İşi bitmiş, unutulmuş belgeler. [kind]: kurulum | arsiv | yarim | bos | gecici
+class JunkDoc {
+  final FoundFile file;
+  final String kind;
+  const JunkDoc(this.file, this.kind);
+
+  static const names = {
+    'kurulum': 'Kurulum dosyası', 'arsiv': 'Açılmış arşiv', 'yarim': 'Yarım kalmış indirme',
+    'bos': 'İçi boş belge', 'gecici': 'Geçici artık',
+  };
+  static const why = {
+    'kurulum': 'Program kurulduktan sonra gerekmez.',
+    'arsiv': 'Yanında aynı adlı, dolu bir klasör var.',
+    'yarim': 'İndirme tamamlanmamış, dosya açılmaz.',
+    'bos': 'İçinde hiç veri yok.',
+    'gecici': 'Bir program kapanırken silmeyi unutmuş.',
+  };
+
+  static const _setup = {'.exe', '.msi', '.msix', '.msixbundle', '.appx', '.dmg', '.pkg', '.apk'};
+  static const _half = {'.crdownload', '.part', '.partial', '.opdownload', '.download'};
+  static const _zip = {'.zip', '.rar', '.7z'};
+  static const _docs = {
+    '.txt', '.rtf', '.doc', '.docx', '.odt', '.xls', '.xlsx', '.csv', '.ppt', '.pptx', '.pdf', '.udf',
+    '.jpg', '.jpeg', '.png', '.heic', '.mp3', '.m4a', '.wav', '.mp4', '.mov', '.zip', '.rar',
+  };
+
+  /// [loose]: İndirilenler ya da Masaüstü altında mı? Kurulum dosyası yalnız
+  /// oralarda aranır; başka yerde bir programın parçası olabilir.
+  static String? kindOf(String path, int size, Duration age, {required bool loose}) {
+    final name = p.basename(path).toLowerCase(), ext = p.extension(name);
+    if (age < const Duration(days: 2)) return null;
+    if (name.startsWith('~\$') || name.startsWith('.~lock.') || ext == '.tmp') return 'gecici';
+    if (name.startsWith('.')) return null;
+    if (_half.contains(ext)) return 'yarim';
+    if (size == 0) return _docs.contains(ext) ? 'bos' : null;
+    if (age < const Duration(days: 7)) return null;
+    if (loose && _setup.contains(ext)) return 'kurulum';
+    if (_zip.contains(ext)) {
+      try {
+        final d = Directory(p.withoutExtension(path));
+        if (d.existsSync() && d.listSync(followLinks: false).isNotEmpty) return 'arsiv';
+      } catch (_) {}
+    }
+    return null;
+  }
+}
+
 class FileScan {
   final int scanned, cloudSkipped;
   final List<FoundFile> large, old;
   final List<DuplicateSet> duplicates;
   final List<String> emptyDirs;
-  const FileScan(this.scanned, this.cloudSkipped, this.large, this.old, this.duplicates, this.emptyDirs);
+  final List<JunkDoc> junkDocs;
+  const FileScan(this.scanned, this.cloudSkipped, this.large, this.old, this.duplicates, this.emptyDirs, [this.junkDocs = const []]);
 }
 
 class FileScanner {
@@ -51,9 +99,10 @@ class FileScanner {
       if (guard.refuseRoot(r) == null && !top.any((t) => p.equals(t, r) || p.isWithin(t, r))) top.add(r);
     }
     final now = DateTime.now();
-    final large = <FoundFile>[], old = <FoundFile>[], empty = <String>[];
+    final large = <FoundFile>[], old = <FoundFile>[], empty = <String>[], junkDocs = <JunkDoc>[];
     final bySize = <int, List<FoundFile>>{};
     var n = 0, cloud = 0;
+    final loose = [places.downloads, for (final e in places.personal.entries) if (e.key.startsWith('Masaüstü')) e.value];
     bool enter(Directory d) {
       final name = p.basename(d.path).toLowerCase();
       return !Guard.skipDirs.contains(name) && !name.startsWith('.') && guard.canEnter(d.path);
@@ -62,7 +111,8 @@ class FileScanner {
     for (final r in top) {
       for (final f in walk(Directory(r), enter: enter)) {
         final name = p.basename(f.path).toLowerCase();
-        if (name == 'desktop.ini' || name == 'thumbs.db' || name.startsWith('.') || name.startsWith('~\$')) continue;
+        final hidden = name.startsWith('.') || name.startsWith('~\$');
+        if (name == 'desktop.ini' || name == 'thumbs.db' || (hidden && !name.startsWith('~\$') && !name.startsWith('.~lock.'))) continue;
         n++;
         if (n % 400 == 0) progress?.call(n, 'Dosyalara bakılıyor');
         if (Native.cloudOnly(f.path)) {
@@ -77,6 +127,9 @@ class FileScanner {
         }
         if (s.type != FileSystemEntityType.file) continue;
         final x = FoundFile(f.path, s.size, s.modified);
+        final k = JunkDoc.kindOf(f.path, s.size, now.difference(s.modified), loose: loose.any((d) => p.isWithin(d, f.path)));
+        if (k != null) junkDocs.add(JunkDoc(x, k));
+        if (hidden) continue;
         if (s.size >= minLarge) large.add(x);
         if (p.isWithin(places.downloads, f.path) && now.difference(s.modified) > oldAfter) old.add(x);
         // 16 KB altındaki kopyalar yer kazandırmaz, listeyi kalabalıklaştırır.
@@ -86,7 +139,8 @@ class FileScanner {
     }
     large.sort((a, b) => b.size.compareTo(a.size));
     old.sort((a, b) => b.size.compareTo(a.size));
-    return FileScan(n, cloud, large, old, _duplicates(bySize, n, progress), empty);
+    junkDocs.sort((a, b) => b.file.size.compareTo(a.file.size));
+    return FileScan(n, cloud, large, old, _duplicates(bySize, n, progress), empty, junkDocs);
   }
 
   List<DuplicateSet> _duplicates(
