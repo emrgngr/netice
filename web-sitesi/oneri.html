@@ -57,7 +57,7 @@
         </div>
         <div class="yf-iki">
           <div><label for="on-urun"><span>Ürün</span></label>
-            <select id="on-urun" name="urun" required translate="no"><option value="">—</option><option value="netice">Netice</option><option value="sinavuyg">Netice Sınav</option><option value="kolluk">Netice Kolluk</option><option value="kitabe">Netice Kitabe</option><option value="kunye">Netice Künye</option><option value="mihman">Netice Mihman</option><option value="nizam">Netice Nizam</option><option value="ekip">Netice Ekip</option></select></div>
+            <select id="on-urun" name="urun" required translate="no"><option value="">—</option><option value="netice">Netice</option><option value="sinavuyg">Netice Sınav</option><option value="kolluk">Netice Kolluk</option><option value="kitabe">Netice Kitabe</option><option value="kunye">Netice Künye</option><option value="mihman">Netice Mihman</option><option value="nizam">Netice Nizam</option><option value="ekip">Netice Ekip</option><option value="berrak">Netice Berrak</option></select></div>
           <div><label for="on-surum"><span>Sürüm (isteğe bağlı)</span></label>
             <input id="on-surum" type="text" name="surum" maxlength="20" inputmode="decimal" autocomplete="off" dir="ltr"></div>
         </div>
@@ -93,7 +93,7 @@
   var f = document.getElementById('oneri'), hata = f.querySelector('.yf-hata');
   function yazi(k) { return (f.querySelector('[data-k="' + k + '"]') || f.querySelector('[data-k="genel"]')).textContent; }
   function doldur() {
-    var m = /^#(netice|sinavuyg|sinav|kolluk|kitabe|kunye|mihman|nizam|ekip)(?:-(sorun|\d{1,4}(?:\.\d{1,4}){1,3}))?$/.exec(location.hash);
+    var m = /^#(netice|sinavuyg|sinav|kolluk|kitabe|kunye|mihman|nizam|ekip|berrak)(?:-(sorun|\d{1,4}(?:\.\d{1,4}){1,3}))?$/.exec(location.hash);
     if (!m) return;
     f.urun.value = m[1] === 'sinav' ? 'netice' : m[1];
     if (m[2] === 'sorun') f.tur.value = 'sorun'; else if (m[2]) f.surum.value = m[2];

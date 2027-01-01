@@ -154,3 +154,7 @@ test("öneri e-postası: konu, yanıt adresi ve metin", () => {
   assert.ok(m.text.includes("Liste") && m.text.includes("de"));
   assert.equal("replyTo" in suggestionMail({ ...o, eposta: "" }), false);
 });
+
+test("öneri formu: Netice Berrak kabul edilir", () => {
+  assert.equal(parseSuggestion({ tur: "oneri", urun: "berrak", metin: "Zamanlanmış temizlik eklensin" }).urun, "berrak");
+});

@@ -179,7 +179,7 @@ export function newReviewId(rand = Math.random) {
 // Yayımlanmaz; yalnız uygulama sahibi görür. E-posta isteğe bağlıdır.
 
 export const ONERI_LIMITS = { surum: 20, metin: 2000, eposta: 120 };
-export const ONERI_URUNLER = ["netice", "sinavuyg", "kolluk", "kitabe", "kunye", "mihman", "nizam", "ekip"];
+export const ONERI_URUNLER = ["netice", "sinavuyg", "kolluk", "kitabe", "kunye", "mihman", "nizam", "ekip", "berrak"];
 export const ONERI_DURUMLAR = ["yeni", "bakiliyor", "eklendi", "olmaz"];
 
 /** Biçim: {"tur":"oneri","urun":"nizam","surum":"1.8.0","metin":"…","eposta":"","dil":"tr","web":""} */
@@ -214,7 +214,7 @@ export function newSuggestionId(rand = Math.random) {
 
 const ONERI_URUN_AD = {
   netice: "Netice", sinavuyg: "Netice Sınav", kolluk: "Netice Kolluk", kitabe: "Netice Kitabe",
-  kunye: "Netice Künye", mihman: "Netice Mihman", nizam: "Netice Nizam", ekip: "Netice Ekip",
+  kunye: "Netice Künye", mihman: "Netice Mihman", nizam: "Netice Nizam", ekip: "Netice Ekip", berrak: "Netice Berrak",
 };
 
 /** Site sahibine giden e-posta. Yalnız düz metindir; konuya ziyaretçinin yazdığı ileti girmez. */

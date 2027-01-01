@@ -882,7 +882,7 @@
   }
 
   // ---------- Öneri ve sorunlar (/oneri formu) ----------
-  var ONERI_URUN = { netice: 'Netice', sinavuyg: 'Netice Sınav', kolluk: 'Netice Kolluk', kitabe: 'Netice Kitabe', kunye: 'Netice Künye', mihman: 'Netice Mihman', nizam: 'Netice Nizam', ekip: 'Netice Ekip' };
+  var ONERI_URUN = { netice: 'Netice', sinavuyg: 'Netice Sınav', kolluk: 'Netice Kolluk', kitabe: 'Netice Kitabe', kunye: 'Netice Künye', mihman: 'Netice Mihman', nizam: 'Netice Nizam', ekip: 'Netice Ekip', berrak: 'Netice Berrak' };
   var ONERI_DURUM = [['yeni', 'Yeni'], ['bakiliyor', 'Bakılıyor'], ['eklendi', 'Eklendi'], ['olmaz', 'Eklenmeyecek']];
   function oneriYeni() { return (S.oneriler || []).filter(function (o) { return o.durum === 'yeni'; }).length; }
   function oneriIste(yol, secenek) {
