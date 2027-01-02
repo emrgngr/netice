@@ -462,6 +462,24 @@
     return ['yayinda', 'Yayında'];
   }
 
+  /** Aynı reklamın yayındaki ikizi: ortak bir yerde, aynı dilde ve aynı tarihlerde; dosyası ya da adı ve bağlantısı aynı.
+   *  Dönen: null ya da {k: ikiz, yerler: {proje: [yer]}, olmayan: [yayını tamamlanmamış projeler]}. */
+  function ikizBul(k, liste, bugun) {
+    var dosyalar = function (x) { return x.asil.concat(x.diger ? x.diger.asil : []).filter(function (a) { return a.boyut; }).map(function (a) { return a.en + 'x' + a.boy + ':' + a.boyut; }); };
+    var ad = function (x) { return (x.ad || '').trim().toLocaleLowerCase('tr') + '|' + (x.baglanti || '').replace(/\/+$/, ''); };
+    var dil = function (x) { return x.dil === 'tr' ? 'tr' : (x.diller || []).slice().sort().join(); };
+    var d = dosyalar(k), out = null;
+    liste.forEach(function (x) {
+      if (out || x.id === k.id || x.siliniyor || !/^(yayinda|planli)$/.test(durum(x, bugun)[0]) || dil(x) !== dil(k)) return;
+      if ((x.bitis && k.baslangic && x.bitis < k.baslangic) || (k.bitis && x.baslangic && k.bitis < x.baslangic)) return;
+      if (!(k.ad && ad(x) === ad(k)) && !dosyalar(x).some(function (y) { return d.indexOf(y) >= 0; })) return;
+      var yerler = {};
+      Object.keys(k.hedefler).forEach(function (p) { var o = k.hedefler[p].filter(function (a) { return (x.hedefler[p] || []).indexOf(a) >= 0; }); if (o.length) yerler[p] = o; });
+      if (Object.keys(yerler).length) out = { k: x, yerler: yerler, olmayan: Object.keys(x.sonuc || {}).filter(function (p) { return !x.sonuc[p].ok; }) };
+    });
+    return out;
+  }
+
   // ---------- Toplu işlem ----------
   /** Kampanyaya toplu işlemi uygular. Dönen: {k} (değişmiş kopya) ya da {neden} (atlandı). is: baslat, durdur, bitis, ekle, cikar. */
   function topluUygula(asil, is, deger, projeler) {
@@ -546,7 +564,7 @@
     DONEMLER: DONEMLER, donemBul: donemBul, donemAnahtar: donemAnahtar, donemAdi: donemAdi, donemDizi: donemDizi,
     parcalar: parcalar, yerSayisi: yerSayisi,
     TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, ogeOlculeri: ogeOlculeri, ogeHedefleri: ogeHedefleri, herOlcudenYer: herOlcudenYer, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
-    OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, oranYazi: oranYazi, yerOlculeri: yerOlculeri, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
+    OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, oranYazi: oranYazi, ikizBul: ikizBul, yerOlculeri: yerOlculeri, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     DIS_PROJELER: DIS_PROJELER, projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
   };

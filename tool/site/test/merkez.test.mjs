@@ -162,6 +162,21 @@ test('iki içerik: her yerde seçilen içerik görünür, kimlikler çakışmaz'
   for (const id of idler) assert.equal(C.kampanyaKimligi(id), k.id);
 });
 
+test('aynı reklam ikinci kez yayınlanırken bulunur', () => {
+  const x = { ...C.yeniKampanya(), ad: 'Netice Sınav', baglanti: 'https://a.com/', asil: [{ en: 10, boy: 5, boyut: 99 }], hedefler: { netice: ['ana_sayfa/kart'], cook: ['34'] }, sonuc: { netice: { ok: true }, cook: { ok: false } } };
+  const y = (o) => ({ ...C.yeniKampanya(), id: 'omyyyyyyyyyy', ad: 'netice sınav ', baglanti: 'https://a.com', asil: [{ en: 1, boy: 1, boyut: 1 }], hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart'] }, ...o });
+  const bul = (o, l = [x]) => C.ikizBul(y(o), l, '2027-01-01');
+  assert.deepEqual(bul().yerler, { netice: ['ana_sayfa/kart'] });
+  assert.deepEqual(bul().olmayan, ['cook']);
+  assert.ok(bul({ ad: 'başka', asil: x.asil }));
+  assert.equal(bul({ ad: 'başka' }), null);
+  assert.equal(bul({ hedefler: { netice: ['sinav/kart'] } }), null);
+  assert.equal(bul({ id: x.id }), null);
+  assert.equal(bul({ dil: 'yabanci', diller: ['en'] }), null);
+  assert.equal(bul({}, [{ ...x, aktif: false }]), null);
+  assert.equal(bul({ baslangic: '2027-03-01' }, [{ ...x, bitis: '2027-02-01' }]), null);
+});
+
 test('her yerin ölçüsü yazılır: site bandı telefonda 16:9', () => {
   const site = C.projeler(globalThis.ReklamAlanlari, SITE).find((x) => x.id === 'site');
   assert.deepEqual(C.yerOlculeri(site, site.alanlar.find((a) => a.bicim === 'bant')).slice(0, 2), [['Bilgisayar', '4x1'], ['Telefon', '16x9']]);
