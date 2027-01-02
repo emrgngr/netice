@@ -1,7 +1,7 @@
 name: Reklam filmi anlatıcı sesi
 
-# Yedi ürünün fiyat vurgulu reklam filmlerinin anlatıcı sesi (2.838 karakter).
-# Kullanıcı onayı 2027-01-01 (karar kartı). Metni değişmeyen parça 'film-sesleri'nden alınır, yeniden ücretlenmez.
+# Yedi reklam filminin "-yor" geçen cümlelerinin yenisi (32 cümle, 1.734 karakter).
+# Kullanıcı onayı 2027-01-02 (karar kartı). Metni değişmeyen parça 'film-sesleri'nden alınır, yeniden ücretlenmez.
 on:
   push:
     branches: ['claude/project-thread-l8rrww']
